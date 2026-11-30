@@ -36,3 +36,4 @@ Format : `- slug | photo | page Unsplash | photographe | date`
 - conciergerie-hernandez-avis-tarifs-avignon | photo-1687285205060-c0667650d4e8 | https://unsplash.com/fr/photos/une-ville-avec-beaucoup-de-maisons-au-dessus-yAXRUOaQNdo | le Sixième Rêve | 2026-11-21
 - ncs-conciergerie-avis-tarifs-avignon | photo-1748382431173-cb8e00e3268b | https://unsplash.com/fr/photos/un-lac-calme-reflete-les-maisons-et-la-verdure-luxuriante--8hbeLWtqAA | Ryan Klaus | 2026-11-25
 - jr-properties-avis-tarifs-avignon | photo-1597821324889-8fb172b6a97a | https://unsplash.com/fr/photos/arbres-verts-sur-le-champ-dherbe-verte-sous-le-ciel-bleu-pendant-la-journee-kmnReHAl6qM | Philippe Gras | 2026-11-28
+- alb-conciergerie-avis-tarifs-avignon | photo-1772719081857-ec7f33cd6a57 | https://unsplash.com/fr/photos/toits-en-terre-cuite-sous-un-ciel-bleu-eclatant-7iCsx8dWMdk | Margit Knobloch | 2026-11-30
