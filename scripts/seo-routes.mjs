@@ -844,7 +844,7 @@ const STATIC_ROUTES = [
     priority: "0.3",
     title: "Mentions légales | Chevalier Conciergerie Avignon",
     description:
-      "Mentions légales de Chevalier Conciergerie (CHEVALIER LOCABUSINESS) — éditeur, siège social à Villeneuve-lès-Avignon, hébergeur et directeur de publication.",
+      "Mentions légales de Chevalier Conciergerie (SAS CHEVALIER CONCIERGERIE) — éditeur, siège social à Villeneuve-lès-Avignon, hébergeur et directeur de publication.",
     // Texte des robots tiré de src/data/pagesLegales.js, comme la page.
     bodyHtml: htmlLegal(MENTIONS_LEGALES, "/mentions-legales"),
     jsonLd: [breadcrumb({ name: "Mentions légales", path: "/mentions-legales" })],

@@ -7,7 +7,7 @@ const MentionsLegales = () => (
     contenu={MENTIONS_LEGALES}
     chemin="/mentions-legales"
     titre="Mentions légales | Chevalier Conciergerie Avignon"
-    description="Mentions légales de Chevalier Conciergerie (CHEVALIER LOCABUSINESS) — éditeur, siège social à Villeneuve-lès-Avignon, hébergeur et directeur de publication."
+    description="Mentions légales de Chevalier Conciergerie (SAS CHEVALIER CONCIERGERIE) — éditeur, siège social à Villeneuve-lès-Avignon, hébergeur et directeur de publication."
   />
 );
 

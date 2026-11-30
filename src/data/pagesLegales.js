@@ -7,16 +7,17 @@
   prérendu (scripts/seo-routes.mjs, via `htmlLegal`), qui sert ce même texte aux
   robots. Modifier un texte ici le change partout.
 
-  Rédaction d'octobre 2026, à faire relire par un juriste. Points encore ouverts
-  avec Victor : raison sociale (le registre Sirene indique CHEVALIER CONCIERGERIE),
-  capital social, médiateur de la consommation (MEDIATEUR, vide tant qu'il n'y a
-  pas d'adhésion).
+  Rédaction d'octobre 2026, à faire relire par un juriste. Raison sociale et
+  capital vérifiés sur le Kbis à jour au 16 février 2026 (la société s'appelait
+  CHEVALIER LOCABUSINESS à sa création). Point encore ouvert avec Victor :
+  médiateur de la consommation (MEDIATEUR, vide tant qu'il n'y a pas d'adhésion).
 */
 
 export const SOCIETE = {
-  raisonSociale: "CHEVALIER LOCABUSINESS",
+  raisonSociale: "CHEVALIER CONCIERGERIE",
   nomCommercial: "Chevalier Conciergerie",
   forme: "SAS",
+  capital: "100 €",
   siren: "995 268 802",
   siret: "995 268 802 00015",
   tva: "FR45995268802",
@@ -35,7 +36,7 @@ const S = SOCIETE;
 
 export const MENTIONS_LEGALES = {
   titre: "Mentions légales",
-  maj: "octobre 2026",
+  maj: "novembre 2026",
   sections: [
     {
       titre: "Éditeur du site",
@@ -44,7 +45,8 @@ export const MENTIONS_LEGALES = {
           dl: [
             ["Raison sociale", S.raisonSociale],
             ["Nom commercial", S.nomCommercial],
-            ["Forme", `${S.forme} (société par actions simplifiée)`],
+            ["Forme", `${S.forme} (société par actions simplifiée à associé unique)`],
+            ["Capital social", S.capital],
             ["SIREN", S.siren],
             ["SIRET", S.siret],
             ["RCS", S.rcs],
