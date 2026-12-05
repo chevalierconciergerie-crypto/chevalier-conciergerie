@@ -1441,6 +1441,30 @@
    la barre du haut où leurs pastilles de couleur parasitaient la navigation,
    et se posent au niveau de « Qui sommes-nous », là où l'on cherche à savoir
    qui est derrière. */
+/* Les quatre chiffres sous le portrait du fondateur : pas de cartes, des filets fins. */
+.chv-chiffres {
+  position: relative;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1300px;
+  margin: min(9vw, 110px) auto 0;
+  padding: 0;
+  border-top: 1px solid rgba(10, 10, 10, 0.14);
+  border-bottom: 1px solid rgba(10, 10, 10, 0.14);
+}
+.chv-chiffres li { padding: min(3.4vw, 38px) min(2vw, 24px); text-align: center; }
+.chv-chiffres li + li { border-left: 1px solid rgba(10, 10, 10, 0.14); }
+.chv-chiffres__valeur { display: block; font-family: var(--chv-titre); font-size: clamp(40px, 4.6vw, 64px); line-height: 1; color: var(--chv-noir); }
+.chv-chiffres__valeur small { font-size: 0.42em; margin-left: 2px; color: rgba(10, 10, 10, 0.5); }
+.chv-chiffres__libelle { display: block; max-width: 15em; margin: 12px auto 0; font-size: 12px; line-height: 1.45; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(10, 10, 10, 0.6); }
+@media (max-width: 760px) {
+  .chv-chiffres { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chv-chiffres li:nth-child(3) { border-left: 0; }
+  .chv-chiffres li:nth-child(n + 3) { border-top: 1px solid rgba(10, 10, 10, 0.14); }
+  .chv-chiffres li { padding: 24px 10px; }
+  .chv-chiffres__libelle { font-size: 12px; letter-spacing: 0.06em; }
+}
 .chv-suivre { margin-top: min(6vw, 64px); }
 .chv-suivre__liste {
   list-style: none;
@@ -1539,6 +1563,13 @@ main.chv > .chv-section:first-child { padding-top: max(min(11vw, 120px), calc(va
 /* ============ Nos logements ============
    Sous les avis : une grille de petites cartes, quatre par rangée sur
    ordinateur, deux sur téléphone — la liste doit tenir à huit logements et plus. */
+.chv-logements__chapeau { max-width: 640px; margin: min(3vw, 22px) auto min(6vw, 56px); text-align: center; font-size: 15px; line-height: 1.6; letter-spacing: 0.02em; color: rgba(10, 10, 10, 0.62); }
+.chv-logements__chapeau .chv-chiffre { color: var(--chv-noir); font-weight: 500; }
+.chv-logements__note, .chv-logements__ville { white-space: nowrap; }
+@media (max-width: 640px) {
+  .chv-logements__parc, .chv-logements__note { display: block; }
+  .chv-logements__point { display: none; }
+}
 .chv-logements__grille { list-style: none; max-width: 1180px; margin: 0 auto; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 40px 24px; }
 .chv-logements__grille > li { width: calc((100% - 3 * 24px) / 4); }
 .chv-carte-logement { display: block; color: var(--chv-noir); text-decoration: none; }
@@ -1634,7 +1665,9 @@ main.chv > .chv-section:first-child { padding-top: max(min(11vw, 120px), calc(va
   .chv-fiche__reservation { display: none; }
   .chv-fiche__barre { position: fixed; z-index: 50; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: rgba(248, 240, 232, 0.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-top: 1px solid rgba(10, 10, 10, 0.12); }
   .chv-fiche__barre p { margin: 0; min-width: 0; }
-  .chv-fiche__barre strong { display: block; font-family: var(--chv-titre); font-weight: 400; font-size: 19px; text-transform: uppercase; line-height: 1.1; white-space: nowrap; }
+  .chv-fiche__barre strong { display: block; font-family: var(--chv-titre); font-weight: 400; font-size: 19px; text-transform: uppercase; line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* Les noms longs (Le Belvédère des Papes) : un cran plus petit plutôt que coupés. */
+  .chv-fiche__barre strong.est-long { font-size: 16px; }
   .chv-fiche__barre span { font-size: 12px; color: rgba(10, 10, 10, 0.6); }
   .chv-fiche__barre .chv-pastille--grand { flex: none; width: auto; height: 48px; padding: 0 20px; font-size: 12px; }
   .chv-fiche__barre span { white-space: nowrap; }

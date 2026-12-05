@@ -36,7 +36,7 @@ export interface LogementVitrine {
   accroche: string;
   details: string[];
   /** Note publique de l'annonce, telle qu'affichée sur Airbnb. */
-  /** `nouveau` : moins de 3 avis, on n'affiche pas de note (comme Airbnb). */
+  /** `nouveau` : moins de 5 avis, la carte affiche « Nouveau » plutôt qu'une note. */
   note: { valeur: string; avis: number; nouveau?: boolean; categories: { nom: string; valeur: string }[] };
   /** Photo de la carte sur l'accueil (recadrée en 4:5). */
   photo: { src: string; largeur: number; hauteur: number; alt: string };
@@ -71,18 +71,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     accroche:
       "Un T3 rénové au deuxième étage, dans une rue calme du centre historique : hauts plafonds, moulures, cheminée en marbre et fenêtres sur une cour intérieure.",
     details: ["4 voyageurs", "2 chambres", "2 lits", "1 salle de bain"],
-    note: {
-      valeur: "4,77",
-      avis: 13,
-      categories: [
-        { nom: "Propreté", valeur: "4,9" },
-        { nom: "Précision", valeur: "4,9" },
-        { nom: "Arrivée", valeur: "4,8" },
-        { nom: "Communication", valeur: "4,7" },
-        { nom: "Emplacement", valeur: "5,0" },
-        { nom: "Qualité-prix", valeur: "4,8" },
-      ],
-    },
+    note: { valeur: "4,71", avis: 14, categories: [{ nom: "Propreté", valeur: "4,9" }, { nom: "Précision", valeur: "4,9" }, { nom: "Arrivée", valeur: "4,8" }, { nom: "Communication", valeur: "4,6" }, { nom: "Emplacement", valeur: "5,0" }, { nom: "Qualité-prix", valeur: "4,8" }] },
     photo: {
       src: "/logements/le-vernet/photo-table.jpg",
       largeur: 720,
@@ -247,37 +236,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "4 lits",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,79",
-    "avis": 111,
-    "nouveau": false,
-    "categories": [
-      {
-        "nom": "Propreté",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Précision",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Arrivée",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Communication",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Emplacement",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Qualité-prix",
-        "valeur": "4,8"
-      }
-    ]
-  },
+  "note": {"valeur": "4,80", "avis": 113, "nouveau": false, "categories": [{"nom": "Propreté", "valeur": "4,8"}, {"nom": "Précision", "valeur": "4,9"}, {"nom": "Arrivée", "valeur": "4,8"}, {"nom": "Communication", "valeur": "4,9"}, {"nom": "Emplacement", "valeur": "4,9"}, {"nom": "Qualité-prix", "valeur": "4,8"}]},
   "photo": {
     "src": "/logements/l-adresse/photo-carte.jpg",
     "largeur": 720,
@@ -644,37 +603,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "1 lit",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,80",
-    "avis": 20,
-    "nouveau": false,
-    "categories": [
-      {
-        "nom": "Propreté",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Précision",
-        "valeur": "4,6"
-      },
-      {
-        "nom": "Arrivée",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Communication",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Emplacement",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Qualité-prix",
-        "valeur": "4,8"
-      }
-    ]
-  },
+  "note": {"valeur": "4,79", "avis": 19, "nouveau": false, "categories": [{"nom": "Propreté", "valeur": "4,7"}, {"nom": "Précision", "valeur": "4,6"}, {"nom": "Arrivée", "valeur": "4,8"}, {"nom": "Communication", "valeur": "4,8"}, {"nom": "Emplacement", "valeur": "4,8"}, {"nom": "Qualité-prix", "valeur": "4,7"}]},
   "photo": {
     "src": "/logements/le-cornue/photo-carte.jpg",
     "largeur": 720,
@@ -858,13 +787,13 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "texte": "",
     "listes": [
       {
-        "titre": "️ couchage",
+        "titre": "Couchage",
         "elements": [
           "Chambre 1 : 1 lit double 140x190 cm, espace de rangement ,climatisation, salon"
         ]
       },
       {
-        "titre": "️ cuisine équipée",
+        "titre": "Cuisine équipée",
         "elements": [
           "Plaque de cuisson",
           "Four",
@@ -1007,37 +936,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "2 lits",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,71",
-    "avis": 125,
-    "nouveau": false,
-    "categories": [
-      {
-        "nom": "Propreté",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Précision",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Arrivée",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Communication",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Emplacement",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Qualité-prix",
-        "valeur": "4,6"
-      }
-    ]
-  },
+  "note": {"valeur": "4,71", "avis": 126, "nouveau": false, "categories": [{"nom": "Propreté", "valeur": "4,8"}, {"nom": "Précision", "valeur": "4,8"}, {"nom": "Arrivée", "valeur": "4,9"}, {"nom": "Communication", "valeur": "4,9"}, {"nom": "Emplacement", "valeur": "4,9"}, {"nom": "Qualité-prix", "valeur": "4,6"}]},
   "photo": {
     "src": "/logements/la-loge/photo-carte.jpg",
     "largeur": 720,
@@ -1428,12 +1327,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "2 lits",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,50",
-    "avis": 2,
-    "nouveau": true,
-    "categories": []
-  },
+  "note": {"valeur": "3,33", "avis": 3, "nouveau": true, "categories": []},
   "photo": {
     "src": "/logements/le-vernet-lumineux/photo-carte.jpg",
     "largeur": 720,
@@ -1726,12 +1620,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "2 lits",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,00",
-    "avis": 2,
-    "nouveau": true,
-    "categories": []
-  },
+  "note": {"valeur": "4,33", "avis": 3, "nouveau": true, "categories": []},
   "photo": {
     "src": "/logements/l-incontournable/photo-carte.jpg",
     "largeur": 720,
@@ -1877,14 +1766,14 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "texte": "",
     "listes": [
       {
-        "titre": "️ couchage",
+        "titre": "Couchage",
         "elements": [
           "Chambre 1 : 1 lit double 140x190 cm, espace de rangement, ventilateur, bureau, Une partie du plafond d'une chambre est un peu abîmé, mais cela est simplement esthétique.",
           "Chambre 2 : 1 lit double 140x190 cm, espace de rangement ,ventilateur"
         ]
       },
       {
-        "titre": "️ cuisine équipée",
+        "titre": "Cuisine équipée",
         "elements": [
           "Plaque de cuisson",
           "Four",
@@ -2044,37 +1933,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "2 lits",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,71",
-    "avis": 7,
-    "nouveau": false,
-    "categories": [
-      {
-        "nom": "Propreté",
-        "valeur": "4,7"
-      },
-      {
-        "nom": "Précision",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Arrivée",
-        "valeur": "4,4"
-      },
-      {
-        "nom": "Communication",
-        "valeur": "4,6"
-      },
-      {
-        "nom": "Emplacement",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Qualité-prix",
-        "valeur": "4,9"
-      }
-    ]
-  },
+  "note": {"valeur": "4,75", "avis": 8, "nouveau": false, "categories": [{"nom": "Propreté", "valeur": "4,6"}, {"nom": "Précision", "valeur": "4,9"}, {"nom": "Arrivée", "valeur": "4,5"}, {"nom": "Communication", "valeur": "4,6"}, {"nom": "Emplacement", "valeur": "4,9"}, {"nom": "Qualité-prix", "valeur": "4,8"}]},
   "photo": {
     "src": "/logements/la-bastide/photo-carte.jpg",
     "largeur": 720,
@@ -2315,14 +2174,14 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "texte": "Appartement chaleureux et confortable, pensé pour découvrir Villeneuve-lès-Avignon tout en profitant du calme. Capacité maximale : 4 personnes.",
     "listes": [
       {
-        "titre": "️ couchage",
+        "titre": "Couchage",
         "elements": [
           "Chambre 1 : 1 lit double 140x190 cm, espace de rangement",
           "Chambre 2 : 1 lit double 140x190 cm, espace de rangement"
         ]
       },
       {
-        "titre": "️ cuisine équipée",
+        "titre": "Cuisine équipée",
         "elements": [
           "Plaque de cuisson",
           "Four",
@@ -2439,37 +2298,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "1 lit",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,58",
-    "avis": 12,
-    "nouveau": false,
-    "categories": [
-      {
-        "nom": "Propreté",
-        "valeur": "4,4"
-      },
-      {
-        "nom": "Précision",
-        "valeur": "4,5"
-      },
-      {
-        "nom": "Arrivée",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Communication",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Emplacement",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Qualité-prix",
-        "valeur": "4,2"
-      }
-    ]
-  },
+  "note": {"valeur": "4,58", "avis": 12, "nouveau": false, "categories": [{"nom": "Propreté", "valeur": "4,4"}, {"nom": "Précision", "valeur": "4,5"}, {"nom": "Arrivée", "valeur": "4,8"}, {"nom": "Communication", "valeur": "4,8"}, {"nom": "Emplacement", "valeur": "4,8"}, {"nom": "Qualité-prix", "valeur": "4,2"}]},
   "photo": {
     "src": "/logements/l-intramuros/photo-carte.jpg",
     "largeur": 720,
@@ -2631,7 +2460,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
       "Le logement a reçu quelques petits dégâts récemment au dessus de la porte d’entrée, ce n’est rien de dangereux seulement pas esthétique."
     ],
     "titre": "Le logement",
-    "texte": "️ Coin nuit douillet avec un lit double , literie de qualité et espace séparé par une étagère design. Cuisine entièrement équipée : four, plaques, micro-ondes, machine à café, ustensiles… tout pour cuisiner comme à la maison. Espace repas lumineux avec table ronde et chaises design. Salle de bain élégante avec douche à effet pluie, faïence naturelle, et rangements . ️ Climatisation réversible pour un confort toute l’année. Équipements pratiques : fer à repasser vapeur, vaisselle, rangements, sèche-cheveux. Dans Avignon Intra muros. À quelques minutes à pied des commerces, restaurants et transports. Accès rapide au centre-ville / plage / gare / lieux touristiques. Couples ou solo travelers. Séjours pro ou week-ends détente. Voyageurs cherchant confort, calme et style. Nous restons disponibles tout au long de votre séjour pour vous conseiller et répondre à vos besoins. Ce logement est identique aux photos : ce que vous voyez, c’est ce que vous aurez !",
+    "texte": "Coin nuit douillet avec un lit double, literie de qualité et espace séparé par une étagère design. Cuisine entièrement équipée : four, plaques, micro-ondes, machine à café, ustensiles… tout pour cuisiner comme à la maison. Espace repas lumineux avec table ronde et chaises design. Salle de bain élégante avec douche à effet pluie, faïence naturelle, et rangements. Climatisation réversible pour un confort toute l’année. Équipements pratiques : fer à repasser vapeur, vaisselle, rangements, sèche-cheveux. Dans Avignon Intra muros. À quelques minutes à pied des commerces, restaurants et transports. Accès rapide au centre-ville / plage / gare / lieux touristiques. Couples ou solo travelers. Séjours pro ou week-ends détente. Voyageurs cherchant confort, calme et style. Nous restons disponibles tout au long de votre séjour pour vous conseiller et répondre à vos besoins. Ce logement est identique aux photos : ce que vous voyez, c’est ce que vous aurez !",
     "listes": [],
     "fin": []
   },
@@ -2742,12 +2571,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "1 lit",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "",
-    "avis": 0,
-    "nouveau": true,
-    "categories": []
-  },
+  "note": {"valeur": "", "avis": 0, "nouveau": true, "categories": []},
   "photo": {
     "src": "/logements/le-havre/photo-carte.jpg",
     "largeur": 720,
@@ -2990,37 +2814,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "1 lit",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,88",
-    "avis": 8,
-    "nouveau": false,
-    "categories": [
-      {
-        "nom": "Propreté",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Précision",
-        "valeur": "4,6"
-      },
-      {
-        "nom": "Arrivée",
-        "valeur": "5,0"
-      },
-      {
-        "nom": "Communication",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Emplacement",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Qualité-prix",
-        "valeur": "4,8"
-      }
-    ]
-  },
+  "note": {"valeur": "4,88", "avis": 8, "nouveau": false, "categories": [{"nom": "Propreté", "valeur": "4,8"}, {"nom": "Précision", "valeur": "4,6"}, {"nom": "Arrivée", "valeur": "5,0"}, {"nom": "Communication", "valeur": "4,8"}, {"nom": "Emplacement", "valeur": "4,9"}, {"nom": "Qualité-prix", "valeur": "4,8"}]},
   "photo": {
     "src": "/logements/la-coulisse/photo-carte.jpg",
     "largeur": 720,
@@ -3351,37 +3145,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "1 lit",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,70",
-    "avis": 50,
-    "nouveau": false,
-    "categories": [
-      {
-        "nom": "Propreté",
-        "valeur": "4,7"
-      },
-      {
-        "nom": "Précision",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Arrivée",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Communication",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Emplacement",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Qualité-prix",
-        "valeur": "4,6"
-      }
-    ]
-  },
+  "note": {"valeur": "4,70", "avis": 50, "nouveau": false, "categories": [{"nom": "Propreté", "valeur": "4,7"}, {"nom": "Précision", "valeur": "4,8"}, {"nom": "Arrivée", "valeur": "4,9"}, {"nom": "Communication", "valeur": "4,9"}, {"nom": "Emplacement", "valeur": "4,9"}, {"nom": "Qualité-prix", "valeur": "4,6"}]},
   "photo": {
     "src": "/logements/le-central/photo-carte.jpg",
     "largeur": 720,
@@ -3639,37 +3403,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "1 lit",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,36",
-    "avis": 11,
-    "nouveau": false,
-    "categories": [
-      {
-        "nom": "Propreté",
-        "valeur": "4,4"
-      },
-      {
-        "nom": "Précision",
-        "valeur": "4,6"
-      },
-      {
-        "nom": "Arrivée",
-        "valeur": "4,9"
-      },
-      {
-        "nom": "Communication",
-        "valeur": "5,0"
-      },
-      {
-        "nom": "Emplacement",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Qualité-prix",
-        "valeur": "4,4"
-      }
-    ]
-  },
+  "note": {"valeur": "4,36", "avis": 11, "nouveau": false, "categories": [{"nom": "Propreté", "valeur": "4,4"}, {"nom": "Précision", "valeur": "4,6"}, {"nom": "Arrivée", "valeur": "4,9"}, {"nom": "Communication", "valeur": "5,0"}, {"nom": "Emplacement", "valeur": "4,8"}, {"nom": "Qualité-prix", "valeur": "4,4"}]},
   "photo": {
     "src": "/logements/la-scene/photo-carte.jpg",
     "largeur": 720,
@@ -3987,37 +3721,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "1 lit",
     "1 salle de bain"
   ],
-  "note": {
-    "valeur": "4,50",
-    "avis": 4,
-    "nouveau": false,
-    "categories": [
-      {
-        "nom": "Propreté",
-        "valeur": "4,8"
-      },
-      {
-        "nom": "Précision",
-        "valeur": "5,0"
-      },
-      {
-        "nom": "Arrivée",
-        "valeur": "5,0"
-      },
-      {
-        "nom": "Communication",
-        "valeur": "5,0"
-      },
-      {
-        "nom": "Emplacement",
-        "valeur": "5,0"
-      },
-      {
-        "nom": "Qualité-prix",
-        "valeur": "4,8"
-      }
-    ]
-  },
+  "note": {"valeur": "4,50", "avis": 4, "nouveau": true, "categories": []},
   "photo": {
     "src": "/logements/le-cocon/photo-carte.jpg",
     "largeur": 720,
@@ -4141,13 +3845,13 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "texte": "Appartement chaleureux et confortable, pensé pour découvrir Avignon tout en profitant du calme. Capacité maximale : 2 personnes.",
     "listes": [
       {
-        "titre": "️ couchage",
+        "titre": "Couchage",
         "elements": [
           "Chambre 1 : 1 lit double 140x190 cm, espace de rangement"
         ]
       },
       {
-        "titre": "️ cuisine équipée",
+        "titre": "Cuisine équipée",
         "elements": [
           "Plaque de cuisson",
           "Réfrigérateur",
@@ -4281,7 +3985,1735 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "L'adresse exacte est communiquée après la réservation."
   ],
   "reservation": "https://chevalier-pms.com/shop/cmsq4m6hq000104lclqieigtl#reservation"
+},
+{
+  "slug": "le-saint-charles",
+  "nom": "Le Saint-Charles",
+  "lieu": "Avignon intra-muros",
+  "type": "Appartement entier",
+  "titrePage": "Le Saint-Charles — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie",
+  "accroche": "Un appartement de trois chambres et deux salles d'eau dans les remparts d'Avignon, ouvert sur un jardin arboré, climatisé, pour six voyageurs.",
+  "details": [
+    "6 voyageurs",
+    "3 chambres",
+    "3 lits",
+    "2 salles de bain"
+  ],
+  "note": {
+    "valeur": "4,93",
+    "avis": 44,
+    "nouveau": false,
+    "categories": [
+      {
+        "nom": "Propreté",
+        "valeur": "4,9"
+      },
+      {
+        "nom": "Précision",
+        "valeur": "4,9"
+      },
+      {
+        "nom": "Arrivée",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Communication",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Emplacement",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Qualité-prix",
+        "valeur": "4,8"
+      }
+    ]
+  },
+  "photo": {
+    "src": "/logements/le-saint-charles/photo-carte.jpg",
+    "largeur": 720,
+    "hauteur": 900,
+    "alt": "Le Saint-Charles, Avignon"
+  },
+  "mosaique": [
+    "salon-1",
+    "chambre-3-1",
+    "chambre-2-5",
+    "cuisine-1",
+    "espace-repas-2"
+  ],
+  "pieces": [
+    {
+      "piece": "Salon",
+      "photos": [
+        {
+          "fichier": "salon-1",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "salon-2",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "salon-3",
+          "largeur": 1600,
+          "hauteur": 1195
+        }
+      ],
+      "equipements": [
+        "Climatisation",
+        "Télévision",
+        "Livres et de quoi lire",
+        "Wifi"
+      ]
+    },
+    {
+      "piece": "Cuisine",
+      "photos": [
+        {
+          "fichier": "cuisine-1",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "cuisine-2",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "cuisine-3",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "cuisine-4",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "cuisine-5",
+          "largeur": 1195,
+          "hauteur": 1600
+        }
+      ],
+      "equipements": [
+        "Réfrigérateur",
+        "Four",
+        "Four à micro-ondes",
+        "Lave-vaisselle",
+        "Bouilloire électrique",
+        "Cafetière",
+        "Grille-pain",
+        "Plaques de cuisson",
+        "Cuisinière",
+        "Vaisselle et couverts",
+        "Tout le nécessaire pour cuisiner",
+        "Verres à vin"
+      ]
+    },
+    {
+      "piece": "Espace repas",
+      "photos": [
+        {
+          "fichier": "espace-repas-1",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "espace-repas-2",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "espace-repas-3",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "espace-repas-4",
+          "largeur": 1600,
+          "hauteur": 1195
+        }
+      ],
+      "equipements": [
+        "Table à manger",
+        "Climatisation"
+      ]
+    },
+    {
+      "piece": "Chambre 1",
+      "photos": [
+        {
+          "fichier": "chambre-1-1",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "chambre-1-2",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "chambre-1-3",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "chambre-1-4",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "chambre-1-5",
+          "largeur": 1600,
+          "hauteur": 1195
+        }
+      ],
+      "equipements": [
+        "Lit double",
+        "Chauffage",
+        "Cintres",
+        "Espace de rangement pour les vêtements",
+        "Linge de lit"
+      ]
+    },
+    {
+      "piece": "Chambre 2",
+      "photos": [
+        {
+          "fichier": "chambre-2-1",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-2-2",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-2-3",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "chambre-2-4",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "chambre-2-5",
+          "largeur": 1600,
+          "hauteur": 1195
+        }
+      ],
+      "equipements": [
+        "Lit double",
+        "Chauffage",
+        "Cintres",
+        "Espace de rangement pour les vêtements",
+        "Linge de lit"
+      ]
+    },
+    {
+      "piece": "Chambre 3",
+      "photos": [
+        {
+          "fichier": "chambre-3-1",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "chambre-3-2",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "chambre-3-3",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "chambre-3-4",
+          "largeur": 1195,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "chambre-3-5",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ],
+      "equipements": [
+        "Lit double",
+        "Chauffage",
+        "Cintres",
+        "Espace de rangement pour les vêtements",
+        "Linge de lit",
+        "Espace de travail dédié"
+      ]
+    },
+    {
+      "piece": "Salle de bains entière 1",
+      "photos": [
+        {
+          "fichier": "salle-de-bains-entiere-1-1",
+          "largeur": 1195,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bains-entiere-1-2",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "salle-de-bains-entiere-1-3",
+          "largeur": 1195,
+          "hauteur": 1600
+        }
+      ],
+      "equipements": [
+        "Eau chaude",
+        "Produits de base"
+      ]
+    },
+    {
+      "piece": "Salle de bains entière 2",
+      "photos": [
+        {
+          "fichier": "salle-de-bains-entiere-2-1",
+          "largeur": 1600,
+          "hauteur": 1195
+        },
+        {
+          "fichier": "salle-de-bains-entiere-2-2",
+          "largeur": 1195,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bains-entiere-2-3",
+          "largeur": 1195,
+          "hauteur": 1600
+        }
+      ],
+      "equipements": [
+        "Eau chaude",
+        "Produits de base"
+      ]
+    }
+  ],
+  "couchages": [
+    {
+      "piece": "Chambre 1",
+      "lit": "1 lit double",
+      "photo": "chambre-1-1"
+    },
+    {
+      "piece": "Chambre 2",
+      "lit": "1 lit double",
+      "photo": "chambre-2-1"
+    },
+    {
+      "piece": "Chambre 3",
+      "lit": "1 lit double",
+      "photo": "chambre-3-1"
+    }
+  ],
+  "description": {
+    "intro": [
+      "Le Saint-Charles est un appartement de 3 chambres et 2 salles d'eau, au rez-de-chaussée d'une résidence sécurisée dans les remparts d'Avignon. Le séjour s'ouvre par une grande baie vitrée sur le jardin arboré de la résidence : vous êtes au calme, à 2 minutes de la rue de la République. Salon climatisé, cuisine équipée, table pour 6, wifi et TV connectée. Gare Avignon-Centre à 6 min à pied, Palais des Papes à 10 min. Idéal pour une famille ou un groupe d'amis jusqu'à 6 personnes."
+    ],
+    "titre": "Le logement",
+    "texte": "L'appartement accueille jusqu'à 6 personnes, avec trois chambres séparées et deux salles d'eau.",
+    "listes": [
+      {
+        "titre": "Le séjour",
+        "elements": [
+          "Grande baie vitrée sur le jardin arboré de la résidence",
+          "Canapé, deux fauteuils et TV connectée",
+          "Climatisation",
+          "Grande table pour 6"
+        ]
+      },
+      {
+        "titre": "La cuisine (ouverte sur le séjour)",
+        "elements": [
+          "Plaque à induction, four, hotte, réfrigérateur, lave-vaisselle, micro-ondes",
+          "Cafetière filtre, machine à café à capsules, bouilloire, grille-pain",
+          "Vaisselle, ustensiles, huile, sel et poivre"
+        ]
+      },
+      {
+        "titre": "Les chambres",
+        "elements": [
+          "Chambre 1 : lit double, penderie, fenêtre sur la verdure",
+          "Chambre 2 : lit double, penderie et salle d'eau privative attenante",
+          "Chambre 3 : lit double, bureau, penderie et miroir sur pied"
+        ]
+      },
+      {
+        "titre": "Les salles d'eau",
+        "elements": [
+          "Salle d'eau 1 : douche à effet pluie, vasque, WC",
+          "Salle d'eau 2 (attenante à la chambre 2) : douche à effet pluie, vasque"
+        ]
+      },
+      {
+        "titre": "Linge et entretien",
+        "elements": [
+          "Draps et serviettes fournis",
+          "Lave-linge, fer à repasser, sèche-cheveux",
+          "Chauffage et ventilateurs d'appoint",
+          "Wifi dans tout l'appartement"
+        ]
+      }
+    ],
+    "fin": []
+  },
+  "equipements": [
+    {
+      "categorie": "Vues panoramiques",
+      "elements": [
+        "Vue sur le jardin"
+      ]
+    },
+    {
+      "categorie": "Salle de bain",
+      "elements": [
+        "Sèche-cheveux",
+        "Produits de nettoyage",
+        "Eau chaude"
+      ]
+    },
+    {
+      "categorie": "Chambre et linge",
+      "elements": [
+        "Lave-linge",
+        "Produits de base",
+        "Cintres",
+        "Linge de lit",
+        "Fer à repasser",
+        "Espace de rangement pour les vêtements : armoire"
+      ]
+    },
+    {
+      "categorie": "Divertissement",
+      "elements": [
+        "TV HD avec Netflix",
+        "Livres et de quoi lire"
+      ]
+    },
+    {
+      "categorie": "Famille",
+      "elements": [
+        "Lit parapluie : disponible sur demande"
+      ]
+    },
+    {
+      "categorie": "Chauffage et climatisation",
+      "elements": [
+        "Climatisation : système split sans évacuation",
+        "Ventilateurs portables",
+        "Chauffage"
+      ]
+    },
+    {
+      "categorie": "Sécurité à la maison",
+      "elements": [
+        "Détecteur de fumée"
+      ]
+    },
+    {
+      "categorie": "Internet et bureau",
+      "elements": [
+        "Wifi",
+        "Espace de travail dédié"
+      ]
+    },
+    {
+      "categorie": "Cuisine et salle à manger",
+      "elements": [
+        "Cuisine",
+        "Réfrigérateur",
+        "Four à micro-ondes",
+        "Tout le nécessaire pour cuisiner",
+        "Vaisselle et couverts",
+        "Lave-vaisselle",
+        "Cuisinière à induction Other",
+        "Four",
+        "Bouilloire électrique",
+        "Cafetière : cafetière filtre",
+        "Verres à vin",
+        "Grille-pain",
+        "Plaques de cuisson",
+        "Table à manger"
+      ]
+    },
+    {
+      "categorie": "Parking et installations",
+      "elements": [
+        "Stationnement payant dans la rue",
+        "Logement de plain-pied"
+      ]
+    },
+    {
+      "categorie": "Services",
+      "elements": [
+        "Clés remises par l'hôte"
+      ]
+    }
+  ],
+  "nonInclus": [],
+  "arrivee": "entre 17:00 et 21:00",
+  "depart": "avant 11:00",
+  "annulation": "Annulation gratuite jusqu'à 5 jours avant l'arrivée. Ensuite, 50 % du prix des nuits est remboursé, sauf la première nuit.",
+  "numeroEnregistrement": "84007001855NJ",
+  "reglement": [
+    "Jusqu'à 6 voyageurs",
+    "Pas d'animaux",
+    "Non fumeur (le vapotage et les cigarettes électroniques sont également concernés)",
+    "Pas de fête ni de soirée"
+  ],
+  "securite": [
+    "Aucun détecteur de monoxyde de carbone",
+    "Détecteur de fumée installé",
+    "Pas d'espace de stationnement sur place"
+  ],
+  "quartier": [
+    "Vous disposez de l'appartement en entier, au rez-de-chaussée d'une résidence fermée et sécurisée.",
+    "Arrivée entre 17 h et 21 h : nous vous accueillons sur place pour vous remettre les clés et vous montrer l'appartement. Départ avant 11 h.",
+    "Une arrivée plus tôt ou un départ plus tard sont possibles selon les disponibilités : demandez-nous par message.",
+    "L'adresse exacte est communiquée après la réservation."
+  ],
+  "reservation": "https://chevalier-pms.com/shop/cmwyttwdw000208jpasvo9ynx#reservation"
+},
+{
+  "slug": "le-paul-sain",
+  "nom": "Le Paul-Saïn",
+  "lieu": "Avignon intra-muros",
+  "type": "Appartement entier",
+  "titrePage": "Le Paul-Saïn — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie",
+  "accroche": "Un appartement de deux chambres climatisées entre les Halles et la place des Carmes, à huit minutes à pied du Palais des Papes, pour quatre voyageurs.",
+  "details": [
+    "4 voyageurs",
+    "2 chambres",
+    "2 lits",
+    "1 salle de bain"
+  ],
+  "note": {
+    "valeur": "",
+    "avis": 0,
+    "nouveau": true,
+    "categories": []
+  },
+  "photo": {
+    "src": "/logements/le-paul-sain/photo-carte.jpg",
+    "largeur": 720,
+    "hauteur": 900,
+    "alt": "Le Paul-Saïn, Avignon"
+  },
+  "mosaique": [
+    "espace-repas-2",
+    "chambre-2-1",
+    "espace-repas-3",
+    "salon-1",
+    "cuisine-1"
+  ],
+  "pieces": [
+    {
+      "piece": "Salon",
+      "photos": [
+        {
+          "fichier": "salon-1",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "salon-2",
+          "largeur": 1600,
+          "hauteur": 1194
+        }
+      ],
+      "equipements": [
+        "Climatisation",
+        "Télévision"
+      ]
+    },
+    {
+      "piece": "Cuisine",
+      "photos": [
+        {
+          "fichier": "cuisine-1",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "cuisine-2",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "cuisine-3",
+          "largeur": 1194,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "cuisine-4",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "cuisine-5",
+          "largeur": 1600,
+          "hauteur": 1194
+        }
+      ],
+      "equipements": [
+        "Bouilloire électrique",
+        "Cafetière",
+        "Four",
+        "Four à micro-ondes",
+        "Plaques de cuisson",
+        "Réfrigérateur",
+        "Vaisselle et couverts"
+      ]
+    },
+    {
+      "piece": "Espace repas",
+      "photos": [
+        {
+          "fichier": "espace-repas-1",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "espace-repas-2",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "espace-repas-3",
+          "largeur": 1600,
+          "hauteur": 1194
+        }
+      ],
+      "equipements": [
+        "Table à manger",
+        "Climatisation"
+      ]
+    },
+    {
+      "piece": "Chambre 1",
+      "photos": [
+        {
+          "fichier": "chambre-1-1",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-1-2",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-1-3",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-1-4",
+          "largeur": 1600,
+          "hauteur": 1194
+        }
+      ],
+      "equipements": [
+        "Lit double",
+        "Climatisation",
+        "Espace de rangement pour les vêtements",
+        "Linge de lit"
+      ]
+    },
+    {
+      "piece": "Chambre 2",
+      "photos": [
+        {
+          "fichier": "chambre-2-1",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-2-2",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-2-3",
+          "largeur": 1600,
+          "hauteur": 1194
+        }
+      ],
+      "equipements": [
+        "Lit double",
+        "Climatisation",
+        "Espace de rangement pour les vêtements",
+        "Linge de lit"
+      ]
+    },
+    {
+      "piece": "Salle de bain",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-1",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "salle-de-bain-2",
+          "largeur": 1194,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-3",
+          "largeur": 1194,
+          "hauteur": 1600
+        }
+      ],
+      "equipements": [
+        "Eau chaude"
+      ]
+    }
+  ],
+  "couchages": [
+    {
+      "piece": "Chambre 1",
+      "lit": "1 lit double",
+      "photo": "chambre-1-1"
+    },
+    {
+      "piece": "Chambre 2",
+      "lit": "1 lit double",
+      "photo": "chambre-2-1"
+    }
+  ],
+  "description": {
+    "intro": [
+      "Le Paul-Saïn est un appartement de 2 chambres au cœur de l'intra-muros, entre les Halles et la place des Carmes. Les deux chambres ont un lit double, une grande penderie et la climatisation, tout comme le séjour. Cuisine équipée séparée, salle d'eau avec douche à l'italienne, wifi et TV avec Netflix. À pied : les Halles à 4 min, le Palais des Papes à 8 min, la gare Avignon-Centre à 15 min. Idéal pour 4 voyageurs, en famille ou entre amis."
+    ],
+    "titre": "Le logement",
+    "texte": "L'appartement accueille jusqu'à 4 personnes, avec deux chambres séparées.",
+    "listes": [
+      {
+        "titre": "Le séjour",
+        "elements": [
+          "Canapé, table basse et TV avec Netflix",
+          "Table ronde pour 4",
+          "Climatisation",
+          "Grand placard de rangement"
+        ]
+      },
+      {
+        "titre": "La cuisine (séparée)",
+        "elements": [
+          "Plaque à induction, four, micro-ondes, hotte, réfrigérateur",
+          "Machine à café à capsules, bouilloire"
+        ]
+      },
+      {
+        "titre": "Les chambres",
+        "elements": [
+          "Chambre 1 : lit double, grande penderie, climatisation",
+          "Chambre 2 : lit double, grande penderie, climatisation"
+        ]
+      },
+      {
+        "titre": "La salle d'eau",
+        "elements": [
+          "Douche à l'italienne, vasque, miroir lumineux"
+        ]
+      },
+      {
+        "titre": "Linge et confort",
+        "elements": [
+          "Draps et serviettes fournis",
+          "Wifi et chauffage"
+        ]
+      }
+    ],
+    "fin": []
+  },
+  "equipements": [
+    {
+      "categorie": "Salle de bain",
+      "elements": [
+        "Eau chaude"
+      ]
+    },
+    {
+      "categorie": "Chambre et linge",
+      "elements": [
+        "Produits de base",
+        "Linge de lit",
+        "Espace de rangement pour les vêtements"
+      ]
+    },
+    {
+      "categorie": "Divertissement",
+      "elements": [
+        "TV HD avec Netflix"
+      ]
+    },
+    {
+      "categorie": "Chauffage et climatisation",
+      "elements": [
+        "Climatisation : système split sans évacuation",
+        "Chauffage"
+      ]
+    },
+    {
+      "categorie": "Internet et bureau",
+      "elements": [
+        "Wifi"
+      ]
+    },
+    {
+      "categorie": "Cuisine et salle à manger",
+      "elements": [
+        "Cuisine",
+        "Réfrigérateur",
+        "Four à micro-ondes",
+        "Vaisselle et couverts",
+        "Four",
+        "Bouilloire électrique",
+        "Cafetière",
+        "Plaques de cuisson",
+        "Table à manger"
+      ]
+    }
+  ],
+  "nonInclus": [
+    "Lave-linge"
+  ],
+  "arrivee": "à partir de 15:00",
+  "depart": "",
+  "annulation": "Annulation gratuite jusqu'à la veille de l'arrivée, 17:00. Ensuite, toutes les nuits sont remboursées sauf la première.",
+  "numeroEnregistrement": "8400700342426",
+  "reglement": [
+    "Jusqu'à 4 voyageurs"
+  ],
+  "securite": [
+    "Aucune indication de la présence d'un détecteur de monoxyde de carbone",
+    "Aucune indication de la présence d'un détecteur de fumée"
+  ],
+  "quartier": [
+    "Vous disposez de l'appartement en entier : rien n'est partagé avec d'autres voyageurs.",
+    "L'adresse exacte est communiquée après la réservation."
+  ],
+  "reservation": "https://chevalier-pms.com/shop/cmx3spchm000608jph5rc0p71#reservation"
+},
+{
+  "slug": "le-belvedere",
+  "nom": "Le Belvédère des Papes",
+  "lieu": "Avignon intra-muros",
+  "type": "Appartement entier",
+  "titrePage": "Le Belvédère des Papes — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie",
+  "accroche": "Un studio climatisé dans l'intra-muros, avec une terrasse qui donne sur le Palais des Papes, pour deux voyageurs.",
+  "details": [
+    "2 voyageurs",
+    "Studio",
+    "1 lit",
+    "1 salle de bain"
+  ],
+  "note": {
+    "valeur": "",
+    "avis": 0,
+    "nouveau": true,
+    "categories": []
+  },
+  "photo": {
+    "src": "/logements/le-belvedere/photo-carte.jpg",
+    "largeur": 720,
+    "hauteur": 900,
+    "alt": "Le Belvédère des Papes, Avignon"
+  },
+  "mosaique": ["exterieur-1", "espace-de-vie-3", "espace-de-vie-2", "exterieur-2", "espace-de-vie-1"],
+  "pieces": [
+    {
+      "piece": "Espace de vie",
+      "photos": [
+        {
+          "fichier": "espace-de-vie-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "espace-de-vie-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "espace-de-vie-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ]
+    },
+    {
+      "piece": "Cuisine",
+      "photos": [
+        {
+          "fichier": "cuisine-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "cuisine-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "cuisine-3",
+          "largeur": 1200,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Salle de bain",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-1",
+          "largeur": 1200,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Extérieur",
+      "photos": [
+        {
+          "fichier": "exterieur-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "exterieur-2",
+          "largeur": 1200,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Autres photos",
+      "photos": [
+        {
+          "fichier": "autres-photos-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "autres-photos-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    }
+  ],
+  "couchages": [],
+  "description": {
+    "intro": [
+      "Un studio climatisé au cœur de l'intra-muros d'Avignon, avec une terrasse sur les toits d'où l'on voit le Palais des Papes. Il accueille deux voyageurs : un lit, un coin cuisine et une salle de bain."
+    ],
+    "titre": "Le logement",
+    "texte": "",
+    "listes": [],
+    "fin": []
+  },
+  "equipements": [
+    {
+      "categorie": "Salle de bain",
+      "elements": [
+        "Produits de nettoyage",
+        "Eau chaude"
+      ]
+    },
+    {
+      "categorie": "Chambre et linge",
+      "elements": [
+        "Lave-linge",
+        "Produits de base",
+        "Cintres",
+        "Linge de lit",
+        "Espace de rangement pour les vêtements"
+      ]
+    },
+    {
+      "categorie": "Chauffage et climatisation",
+      "elements": [
+        "Climatisation",
+        "Chauffage"
+      ]
+    },
+    {
+      "categorie": "Sécurité à la maison",
+      "elements": [
+        "Détecteur de fumée"
+      ]
+    },
+    {
+      "categorie": "Internet et bureau",
+      "elements": [
+        "Wifi"
+      ]
+    },
+    {
+      "categorie": "Cuisine et salle à manger",
+      "elements": [
+        "Cuisine",
+        "Réfrigérateur"
+      ]
+    },
+    {
+      "categorie": "Caractéristiques de l'emplacement",
+      "elements": [
+        "Entrée privée",
+        "Laverie automatique à proximité"
+      ]
+    },
+    {
+      "categorie": "Extérieur",
+      "elements": [
+        "Mobilier d'extérieur",
+        "Espace repas en plein air"
+      ]
+    },
+    {
+      "categorie": "Services",
+      "elements": [
+        "Séjours longue durée autorisés",
+        "Service de ménage"
+      ]
+    }
+  ],
+  "nonInclus": [
+    "Télévision"
+  ],
+  "arrivee": "à partir de 15:00",
+  "depart": "",
+  "annulation": "Annulation gratuite jusqu'à la veille de l'arrivée, 17:00. Ensuite, toutes les nuits sont remboursées sauf la première.",
+  "numeroEnregistrement": "84007003529ZO",
+  "reglement": [
+    "Jusqu'à 2 voyageurs"
+  ],
+  "securite": [
+    "Aucune indication de la présence d'un détecteur de monoxyde de carbone",
+    "Détecteur de fumée installé"
+  ],
+  "quartier": [
+    "Au cœur d'Avignon intra-muros.",
+    "L'adresse exacte est communiquée après la réservation."
+  ],
+  "reservation": "https://chevalier-pms.com/shop/cmx5y6gn9000a08jgy7s0el3r#reservation"
+},
+{
+  "slug": "l-ecrin",
+  "nom": "L'Écrin",
+  "lieu": "Avignon intra-muros",
+  "type": "Appartement entier",
+  "titrePage": "L'Écrin — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie",
+  "accroche": "Un studio aux poutres apparentes et aux pierres anciennes, à deux pas de la place des Corps Saints, pour deux voyageurs.",
+  "details": [
+    "2 voyageurs",
+    "1 chambre",
+    "1 lit",
+    "1 salle de bain"
+  ],
+  "note": {
+    "valeur": "4,60",
+    "avis": 5,
+    "nouveau": false,
+    "categories": [
+      {
+        "nom": "Propreté",
+        "valeur": "4,4"
+      },
+      {
+        "nom": "Précision",
+        "valeur": "4,2"
+      },
+      {
+        "nom": "Arrivée",
+        "valeur": "4,6"
+      },
+      {
+        "nom": "Communication",
+        "valeur": "4,8"
+      },
+      {
+        "nom": "Emplacement",
+        "valeur": "4,8"
+      },
+      {
+        "nom": "Qualité-prix",
+        "valeur": "3,6"
+      }
+    ]
+  },
+  "photo": {
+    "src": "/logements/l-ecrin/photo-carte.jpg",
+    "largeur": 720,
+    "hauteur": 900,
+    "alt": "L'Écrin, Avignon"
+  },
+  "mosaique": [
+    "salon-1",
+    "salon-2",
+    "cuisine-1",
+    "salon-3",
+    "chambre-1"
+  ],
+  "pieces": [
+    {
+      "piece": "Salon",
+      "photos": [
+        {
+          "fichier": "salon-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "salon-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "salon-3",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "salon-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ]
+    },
+    {
+      "piece": "Cuisine",
+      "photos": [
+        {
+          "fichier": "cuisine-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    },
+    {
+      "piece": "Chambre",
+      "photos": [
+        {
+          "fichier": "chambre-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ],
+      "equipements": [
+        "Lit double"
+      ]
+    },
+    {
+      "piece": "Salle de bain",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    }
+  ],
+  "couchages": [
+    {
+      "piece": "Chambre",
+      "lit": "1 lit double",
+      "photo": "chambre-1"
+    }
+  ],
+  "description": {
+    "intro": [
+      "Au cœur d'Avignon, ce studio authentique séduit par ses poutres apparentes et ses belles pierres, à deux pas de la place des Corps Saints.",
+      "Le matin, votre café face à la fenêtre, avant de partir explorer la ville à pied. Le soir, vous rentrez dans un cocon calme, mais à deux pas de l'animation.",
+      "Idéal pour un couple, jusqu'à 2 voyageurs."
+    ],
+    "titre": "Le logement",
+    "texte": "Appartement chaleureux et confortable, pensé pour découvrir Avignon tout en profitant du calme. Capacité maximale : 2 personnes.",
+    "listes": [
+      {
+        "titre": "Couchage",
+        "elements": [
+          "Chambre 1 : 1 lit double 140x190 cm"
+        ]
+      },
+      {
+        "titre": "Cuisine équipée",
+        "elements": [
+          "Plaque de cuisson",
+          "Four",
+          "Réfrigérateur",
+          "Cafetière",
+          "Vaisselle et tout le nécessaire pour cuisiner"
+        ]
+      },
+      {
+        "titre": "Salle de bain",
+        "elements": [
+          "Baignoire",
+          "WC"
+        ]
+      },
+      {
+        "titre": "Linge de maison fourni",
+        "elements": [
+          "Draps, housse de couette, taies d'oreiller",
+          "Serviettes de bain",
+          "Tapis de bain",
+          "Torchon de cuisine"
+        ]
+      },
+      {
+        "titre": "Équipements",
+        "elements": [
+          "Lave-linge",
+          "Ventilateur",
+          "Ménage, lavage et blanchissage du linge inclus"
+        ]
+      }
+    ],
+    "fin": []
+  },
+  "equipements": [
+    {
+      "categorie": "Salle de bain",
+      "elements": [
+        "Baignoire",
+        "Produits de nettoyage",
+        "Eau chaude"
+      ]
+    },
+    {
+      "categorie": "Chambre et linge",
+      "elements": [
+        "Lave-linge",
+        "Linge de lit",
+        "Espace de rangement pour les vêtements"
+      ]
+    },
+    {
+      "categorie": "Chauffage et climatisation",
+      "elements": [
+        "Ventilateurs portables",
+        "Chauffage"
+      ]
+    },
+    {
+      "categorie": "Sécurité à la maison",
+      "elements": [
+        "Détecteur de fumée",
+        "Détecteur de monoxyde de carbone",
+        "Extincteur",
+        "Trousse de premiers secours"
+      ]
+    },
+    {
+      "categorie": "Internet et bureau",
+      "elements": [
+        "Wifi"
+      ]
+    },
+    {
+      "categorie": "Cuisine et salle à manger",
+      "elements": [
+        "Cuisine",
+        "Réfrigérateur",
+        "Tout le nécessaire pour cuisiner",
+        "Vaisselle et couverts",
+        "Four",
+        "Cafetière",
+        "Verres à vin",
+        "Grille-pain",
+        "Plaques de cuisson",
+        "Table à manger"
+      ]
+    },
+    {
+      "categorie": "Caractéristiques de l'emplacement",
+      "elements": [
+        "Entrée privée"
+      ]
+    },
+    {
+      "categorie": "Parking et installations",
+      "elements": [
+        "Stationnement payant à l'extérieur de la propriété",
+        "Logement de plain-pied"
+      ]
+    },
+    {
+      "categorie": "Services",
+      "elements": [
+        "Service de ménage"
+      ]
+    }
+  ],
+  "nonInclus": [
+    "Télévision",
+    "Climatisation"
+  ],
+  "arrivee": "entre 16:00 et 20:00",
+  "depart": "avant 10:00",
+  "annulation": "Annulation gratuite jusqu'à la veille de l'arrivée, 17:00. Ensuite, toutes les nuits sont remboursées sauf la première.",
+  "numeroEnregistrement": "84007003174GM",
+  "reglement": [
+    "Jusqu'à 2 voyageurs",
+    "Pas d'animaux",
+    "Non fumeur (le vapotage et les cigarettes électroniques sont également concernés)",
+    "Pas de fête ni de soirée"
+  ],
+  "securite": [
+    "Détecteur de monoxyde de carbone installé",
+    "Détecteur de fumée installé"
+  ],
+  "quartier": [
+    "Logement au rez de chaussée d'une rue calme d'Avignon. Emplacement privilégié : commerces, restaurants, théâtres et gare SNCF accessibles à pied en quelques minutes. Tout se fait sans voiture.",
+    "Stationnement : parking payant à proximité",
+    "Arrivée autonome boîte à clés : vous accédez au logement en toute autonomie, à partir de 17h.",
+    "L'adresse exacte est communiquée après la réservation."
+  ],
+  "reservation": "https://chevalier-pms.com/shop/cmtv7wx8k000604la9o9d2mcg#reservation"
+},
+{
+  "slug": "l-epi",
+  "nom": "L'Épi",
+  "lieu": "Avignon",
+  "type": "Appartement entier",
+  "titrePage": "L'Épi — Appartement à Avignon | Réservation directe | Chevalier Conciergerie",
+  "accroche": "Un studio rénové et climatisé dans une résidence sécurisée, à dix minutes des remparts, avec stationnement facile, pour deux voyageurs.",
+  "details": [
+    "2 voyageurs",
+    "Studio",
+    "1 lit",
+    "1 salle de bain"
+  ],
+  "note": {
+    "valeur": "4,67",
+    "avis": 6,
+    "nouveau": false,
+    "categories": [
+      {
+        "nom": "Propreté",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Précision",
+        "valeur": "4,5"
+      },
+      {
+        "nom": "Arrivée",
+        "valeur": "4,7"
+      },
+      {
+        "nom": "Communication",
+        "valeur": "4,3"
+      },
+      {
+        "nom": "Emplacement",
+        "valeur": "4,2"
+      },
+      {
+        "nom": "Qualité-prix",
+        "valeur": "4,7"
+      }
+    ]
+  },
+  "photo": {
+    "src": "/logements/l-epi/photo-carte.jpg",
+    "largeur": 720,
+    "hauteur": 900,
+    "alt": "L'Épi, Avignon"
+  },
+  "mosaique": [
+    "espace-de-vie-7",
+    "espace-de-vie-2",
+    "espace-de-vie-1",
+    "espace-de-vie-6",
+    "cuisine-1"
+  ],
+  "pieces": [
+    {
+      "piece": "Espace de vie",
+      "photos": [
+        {
+          "fichier": "espace-de-vie-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "espace-de-vie-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "espace-de-vie-3",
+          "largeur": 1600,
+          "hauteur": 1420
+        },
+        {
+          "fichier": "espace-de-vie-4",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "espace-de-vie-5",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "espace-de-vie-6",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "espace-de-vie-7",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ],
+      "equipements": [
+        "Lit double",
+        "Chauffage",
+        "Climatisation",
+        "Télévision",
+        "Ascenseur",
+        "Bouilloire électrique",
+        "Cintres",
+        "Cuisine",
+        "Détecteur de fumée",
+        "Eau chaude",
+        "Espace de rangement pour les vêtements",
+        "Four à micro-ondes",
+        "Laverie automatique à proximité",
+        "Linge de lit",
+        "Cafetière",
+        "Plaques de cuisson",
+        "Réfrigérateur",
+        "Stationnement gratuit dans la rue",
+        "Sèche-cheveux",
+        "Table à manger",
+        "Vaisselle et couverts",
+        "Verres à vin",
+        "Wifi",
+        "Tout le nécessaire pour cuisiner"
+      ]
+    },
+    {
+      "piece": "Cuisine",
+      "photos": [
+        {
+          "fichier": "cuisine-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "cuisine-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "cuisine-3",
+          "largeur": 1200,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Salle de bain",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "salle-de-bain-2",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-3",
+          "largeur": 1200,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Autres photos",
+      "photos": [
+        {
+          "fichier": "autres-photos-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "autres-photos-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "autres-photos-3",
+          "largeur": 1600,
+          "hauteur": 1068
+        },
+        {
+          "fichier": "autres-photos-4",
+          "largeur": 1253,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-5",
+          "largeur": 1600,
+          "hauteur": 920
+        },
+        {
+          "fichier": "autres-photos-6",
+          "largeur": 1600,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-7",
+          "largeur": 859,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-8",
+          "largeur": 1600,
+          "hauteur": 800
+        },
+        {
+          "fichier": "autres-photos-9",
+          "largeur": 1178,
+          "hauteur": 1600
+        }
+      ]
+    }
+  ],
+  "couchages": [
+    {
+      "piece": "Espace de vie",
+      "lit": "1 lit double",
+      "photo": "espace-de-vie-1"
+    }
+  ],
+  "description": {
+    "intro": [
+      "Charmant studio climatisé à Avignon situé à 10 minutes du cœur de ville.",
+      "Profitez d'un séjour tout confort dans ce studio entièrement rénové avec goût, situé dans une résidence sécurisée et parfaitement entretenue.",
+      "Que vous soyez en visite culturelle, de passage pour profiter du célèbre Festival d'Avignon ou en déplacement professionnel, ce pied-à-terre est le point de départ idéal pour découvrir la cité des Papes."
+    ],
+    "titre": "Le logement",
+    "texte": "Capacité maximale : 2 personnes Pour les séjours de moyenne durée, un ménage supplémentaire peut être organisé sur demande. Nous serons ravis de vous accueillir pour votre séjour à Avignon.",
+    "listes": [
+      {
+        "titre": "Couchage",
+        "elements": [
+          "1 lit double 140x200 cm",
+          "Espace de rangement"
+        ]
+      },
+      {
+        "titre": "Linge de maison fourni",
+        "elements": [
+          "Draps, housse de couette, taies d’oreiller",
+          "Serviettes de bain",
+          "Tapis de bain",
+          "Torchon de cuisine"
+        ]
+      },
+      {
+        "titre": "Cuisine équipée",
+        "elements": [
+          "Plaque de cuisson 2 feux",
+          "Micro-ondes",
+          "Réfrigérateur",
+          "Cafetière",
+          "Vaisselle et nécessaire pour cuisiner"
+        ]
+      },
+      {
+        "titre": "Salle de bain",
+        "elements": [
+          "Douche",
+          "WC"
+        ]
+      },
+      {
+        "titre": "Équipements",
+        "elements": [
+          "WiFi gratuit et illimité",
+          "TV",
+          "Climatisation",
+          "Les frais de ménage incluent également le lavage et le blanchissage du linge."
+        ]
+      },
+      {
+        "titre": "Règlement intérieur",
+        "elements": [
+          "Résidence calme",
+          "Fêtes et soirées interdites",
+          "Maximum 2 personnes",
+          "Logement non-fumeur et pas d'animaux",
+          "Merci de limiter le bruit après 22h"
+        ]
+      }
+    ],
+    "fin": []
+  },
+  "equipements": [
+    {
+      "categorie": "Salle de bain",
+      "elements": [
+        "Sèche-cheveux",
+        "Eau chaude"
+      ]
+    },
+    {
+      "categorie": "Chambre et linge",
+      "elements": [
+        "Sèche-linge : dans l'immeuble",
+        "Cintres",
+        "Linge de lit",
+        "Espace de rangement pour les vêtements : placard et commode"
+      ]
+    },
+    {
+      "categorie": "Divertissement",
+      "elements": [
+        "Télévision"
+      ]
+    },
+    {
+      "categorie": "Chauffage et climatisation",
+      "elements": [
+        "Climatisation",
+        "Chauffage"
+      ]
+    },
+    {
+      "categorie": "Sécurité à la maison",
+      "elements": [
+        "Caméras de surveillance extérieures présentes sur place",
+        "Détecteur de fumée"
+      ]
+    },
+    {
+      "categorie": "Internet et bureau",
+      "elements": [
+        "Wifi"
+      ]
+    },
+    {
+      "categorie": "Cuisine et salle à manger",
+      "elements": [
+        "Cuisine",
+        "Réfrigérateur",
+        "Four à micro-ondes",
+        "Tout le nécessaire pour cuisiner",
+        "Vaisselle et couverts",
+        "Bouilloire électrique",
+        "Cafetière : machine à expresso",
+        "Verres à vin",
+        "Plaques de cuisson",
+        "Table à manger"
+      ]
+    },
+    {
+      "categorie": "Caractéristiques de l'emplacement",
+      "elements": [
+        "Laverie automatique à proximité"
+      ]
+    },
+    {
+      "categorie": "Parking et installations",
+      "elements": [
+        "Stationnement gratuit dans la rue",
+        "Ascenseur"
+      ]
+    }
+  ],
+  "nonInclus": [
+    "Lave-linge"
+  ],
+  "arrivee": "entre 16:00 et 20:00",
+  "depart": "avant 10:00",
+  "annulation": "Annulation gratuite jusqu'à 5 jours avant l'arrivée. Ensuite, 50 % du prix des nuits est remboursé, sauf la première nuit.",
+  "numeroEnregistrement": "840070027212N",
+  "reglement": [
+    "Jusqu'à 2 voyageurs",
+    "Pas d'animaux",
+    "Non fumeur (le vapotage et les cigarettes électroniques sont également concernés)",
+    "Pas de fête ni de soirée"
+  ],
+  "securite": [
+    "Caméras de surveillance extérieures présentes sur place",
+    "Aucune indication de la présence d'un détecteur de monoxyde de carbone",
+    "Détecteur de fumée installé"
+  ],
+  "quartier": [
+    "Oubliez la voiture ! Tout est à portée de main :",
+    "À pied : Les remparts et la Faculté à 10 min, supermarché à 500m.",
+    "Transports : Arrêt de bus au pied de l'immeuble direction le centre-ville et proximité d'une station de location de vélos.",
+    "L'adresse exacte est communiquée après la réservation."
+  ],
+  "reservation": "https://chevalier-pms.com/shop/cmsq3zq2q000004jl7k3hu44z#reservation"
 }
 ];
 
 export const logementParSlug = (slug: string | undefined) => LOGEMENTS_VITRINE.find((l) => l.slug === slug);
+
+/*
+  L'ordre de la grille : les logements les mieux notés et les plus spacieux d'abord,
+  La Bastide (la maison de Villeneuve-lès-Avignon) dans la première rangée de deux.
+  Un logement ajouté sans être nommé ici se range à la fin, dans l'ordre du fichier.
+*/
+const ORDRE_AFFICHAGE = [
+  "le-saint-charles", "l-adresse", "le-vernet", "le-cornue",
+  "la-bastide", "la-loge", "le-paul-sain", "le-havre",
+  "le-belvedere", "le-vernet-lumineux", "l-incontournable", "l-intramuros",
+  "la-coulisse", "le-central", "l-ecrin", "la-scene",
+  "le-cocon", "l-epi",
+];
+const rang = (slug: string) => {
+  const i = ORDRE_AFFICHAGE.indexOf(slug);
+  return i === -1 ? ORDRE_AFFICHAGE.length : i;
+};
+
+/** Les logements dans l'ordre d'affichage ; `premier` passe un logement en tête (La Bastide sur la page de Villeneuve). */
+export const logementsAffiches = (premier?: string) =>
+  [...LOGEMENTS_VITRINE].sort((a, b) => {
+    if (premier && (a.slug === premier || b.slug === premier)) return a.slug === premier ? -1 : 1;
+    return rang(a.slug) - rang(b.slug);
+  });
+
+/*
+  Les chiffres du site, tirés des fiches : ils suivent tout seuls l'ajout d'un logement
+  ou la mise à jour des notes Airbnb. La moyenne est pondérée par le nombre d'avis.
+*/
+const avecAvis = LOGEMENTS_VITRINE.filter((l) => l.note.avis > 0 && l.note.valeur);
+const totalAvis = avecAvis.reduce((n, l) => n + l.note.avis, 0);
+const sommeNotes = avecAvis.reduce((n, l) => n + parseFloat(l.note.valeur.replace(",", ".")) * l.note.avis, 0);
+export const CHIFFRES_LOGEMENTS = {
+  logements: LOGEMENTS_VITRINE.length,
+  avis: totalAvis,
+  /** Arrondie au dixième, comme sur Airbnb. */
+  moyenne: Math.round((sommeNotes / Math.max(1, totalAvis)) * 10) / 10,
+};

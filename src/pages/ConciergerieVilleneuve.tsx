@@ -22,6 +22,7 @@ const ConciergerieVilleneuve = () => (
         "Côté démarches, Villeneuve — que la commune orthographie elle-même Villeneuve lez Avignon — est aujourd'hui plus simple qu'Avignon. La déclaration se fait auprès du service Police Administrative de la mairie, 2 rue de la République, avec le formulaire Cerfa 14004. La commune ne publie pas de régime d'autorisation de changement d'usage, contrairement à Avignon depuis le 1er janvier 2026 : un propriétaire du Gard échappe donc à la démarche la plus longue. La taxe de séjour reste due, collectée par l'hébergeur pour chaque personne de plus de 18 ans et par nuitée. Le cadre évolue commune par commune : nous le vérifions avant chaque mise en ligne.",
       ],
     }}
+    logementEnTete="la-bastide"
     stats={{
       avgNightPrice: "85€",
       occupancyRate: "72%",

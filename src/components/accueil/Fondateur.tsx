@@ -1,6 +1,8 @@
 import { useT } from "@/i18n/langue";
 import { CITATION_FONDATEUR, TEXTE_TV_SUD, RESEAUX } from "@/data/accueil";
-import { Etiquette, MotifEventail, Revele, TitreAnime } from "./Primitives";
+import { AVIS_TOTAL_GOOGLE } from "@/data/avis";
+import { CHIFFRES_LOGEMENTS } from "@/data/logementsVitrine";
+import { ChiffreDefile, Etiquette, MotifEventail, Revele, TitreAnime } from "./Primitives";
 
 /* Le nom du compte, écrit sous le logo : on sait où on va avant de cliquer. */
 const COMPTES: Record<string, string> = {
@@ -47,6 +49,30 @@ const Fondateur = ({ commeH1 = false }: { commeH1?: boolean }) => {
         </figure>
       </Revele>
     </div>
+
+    {/*
+      Le parc en quatre chiffres, sous le portrait : ce qu'un propriétaire veut
+      savoir avant d'appeler. Tous sont vérifiables : les logements et les avis
+      viennent des fiches (src/data/logementsVitrine.ts), la note Google de avis.ts.
+    */}
+    <Revele as="ul" className="chv-chiffres" delai={120}>
+      <li>
+        <span className="chv-chiffres__valeur"><ChiffreDefile valeur={CHIFFRES_LOGEMENTS.logements} /></span>
+        <span className="chv-chiffres__libelle">{t("logements gérés")}</span>
+      </li>
+      <li>
+        <span className="chv-chiffres__valeur"><ChiffreDefile valeur={CHIFFRES_LOGEMENTS.avis} /></span>
+        <span className="chv-chiffres__libelle">{t("avis voyageurs sur Airbnb")}</span>
+      </li>
+      <li>
+        <span className="chv-chiffres__valeur">{CHIFFRES_LOGEMENTS.moyenne.toFixed(1).replace(".", ",")}<small>/5</small></span>
+        <span className="chv-chiffres__libelle">{t("note moyenne des voyageurs")}</span>
+      </li>
+      <li>
+        <span className="chv-chiffres__valeur">5,0<small>/5</small></span>
+        <span className="chv-chiffres__libelle">{t("sur Google")} ({AVIS_TOTAL_GOOGLE} {t("avis")})</span>
+      </li>
+    </Revele>
 
     {/*
       Les réseaux, au niveau de « Qui sommes-nous » : c'est là qu'on cherche à

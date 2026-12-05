@@ -245,6 +245,23 @@ function readLocalMeta(file, key) {
 
 // Les pages fixes. `title` / `description` doivent rester alignés sur le <Helmet>
 // de la page correspondante dans src/pages/.
+/*
+  Les logements de l'accueil, pour le HTML lu par les robots : Le Vernet (route écrite
+  plus bas) puis les fiches de scripts/logements-seo.json. Les chiffres (avis, note
+  moyenne pondérée) sont relus dans src/data/logementsVitrine.ts, comme l'accueil les calcule.
+*/
+const FICHES_SEO = JSON.parse(readFileSync(path.join(root, "scripts/logements-seo.json"), "utf8"));
+const NOTES_LOGEMENTS = [...readFileSync(path.join(root, "src/data/logementsVitrine.ts"), "utf8")
+  .matchAll(/"?note"?\s*:\s*\{\s*"?valeur"?\s*:\s*"([^"]*)",\s*"?avis"?\s*:\s*(\d+)/g)]
+  .map((m) => ({ valeur: parseFloat(m[1].replace(",", ".")) || 0, avis: Number(m[2]) }));
+const AVIS_LOGEMENTS = NOTES_LOGEMENTS.reduce((n, x) => n + (x.valeur ? x.avis : 0), 0);
+const MOYENNE_LOGEMENTS = (Math.round((NOTES_LOGEMENTS.reduce((n, x) => n + x.valeur * x.avis, 0) / Math.max(1, AVIS_LOGEMENTS)) * 10) / 10)
+  .toFixed(1).replace(".", ",");
+const LISTE_LOGEMENTS_HTML = [
+  `<li><a href="/logements/le-vernet">Le Vernet</a> — Avignon intra-muros · 4 voyageurs · 2 chambres</li>`,
+  ...FICHES_SEO.map((f) => `<li><a href="${f.path}">${f.title.split(" — ")[0]}</a> — ${f.description}</li>`),
+].join("\n        ");
+
 const STATIC_ROUTES = [
   {
     path: "/",
@@ -298,9 +315,10 @@ const STATIC_ROUTES = [
       secteur Gard et Vaucluse. » — Félicien Arnoux</p></blockquote>
 
       <h2>Nos logements</h2>
+      <p>${FICHES_SEO.length + 1} logements gérés à Avignon et à Villeneuve-lès-Avignon, notés
+      ${MOYENNE_LOGEMENTS} sur 5 en moyenne sur ${AVIS_LOGEMENTS} avis Airbnb, à réserver en direct.</p>
       <ul>
-        <li><a href="/logements/le-vernet">Le Vernet</a> — Avignon intra-muros · 4 voyageurs · 2 chambres
-        · note de 4,77 sur 5 (13 avis Airbnb)</li>
+        ${LISTE_LOGEMENTS_HTML}
       </ul>
 
       <h2>Le fondateur</h2>
@@ -914,6 +932,27 @@ const SEO_EN = {
     "A renovated two-bedroom flat on the second floor, on a quiet street in the historic centre: high ceilings, mouldings, a marble fireplace and windows over an inner courtyard.",
   "location appartement Avignon intra-muros, appartement Avignon centre historique, location saisonnière Avignon, réservation directe Avignon, T3 Avignon 4 personnes":
     "Avignon old town flat rental, Avignon historic centre apartment, Avignon holiday rental, book direct Avignon, two-bedroom flat Avignon",
+  // Fiches ajoutées le 5 déc. 2026
+  "Le Saint-Charles — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie":
+    "Le Saint-Charles — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
+  "Un appartement de trois chambres et deux salles d'eau dans les remparts d'Avignon, ouvert sur un jardin arboré, climatisé, pour six voyageurs.":
+    "A three-bedroom, two-shower-room flat within Avignon's walls, opening onto a leafy garden, air-conditioned, for six guests.",
+  "Le Paul-Saïn — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie":
+    "Le Paul-Saïn — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
+  "Un appartement de deux chambres climatisées entre les Halles et la place des Carmes, à huit minutes à pied du Palais des Papes, pour quatre voyageurs.":
+    "A flat with two air-conditioned bedrooms between Les Halles and Place des Carmes, an eight-minute walk from the Palais des Papes, for four guests.",
+  "Le Belvédère des Papes — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie":
+    "Le Belvédère des Papes — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
+  "Un studio climatisé dans l'intra-muros, avec une terrasse qui donne sur le Palais des Papes, pour deux voyageurs.":
+    "An air-conditioned studio in the old town, with a terrace looking towards the Palais des Papes, for two guests.",
+  "L'Écrin — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie":
+    "L'Écrin — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
+  "Un studio aux poutres apparentes et aux pierres anciennes, à deux pas de la place des Corps Saints, pour deux voyageurs.":
+    "A studio with exposed beams and old stone walls, a stone's throw from Place des Corps Saints, for two guests.",
+  "L'Épi — Appartement à Avignon | Réservation directe | Chevalier Conciergerie":
+    "L'Épi — Flat in Avignon | Direct booking | Chevalier Conciergerie",
+  "Un studio rénové et climatisé dans une résidence sécurisée, à dix minutes des remparts, avec stationnement facile, pour deux voyageurs.":
+    "A renovated, air-conditioned studio in a secure residence, ten minutes from the ramparts, with easy parking, for two guests.",
   // Titres
   "Conciergerie Avignon | Gestion Locative & Sous-location | Chevalier Conciergerie":
     "Property Management Avignon | Guaranteed Rent & Holiday Lets | Chevalier Conciergerie",

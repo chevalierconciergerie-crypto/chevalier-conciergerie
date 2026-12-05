@@ -306,7 +306,7 @@ function Fiche({ logement: l }: { logement: LogementVitrine }) {
 
         <div className="chv-fiche__barre">
           <p>
-            <strong>{l.nom}</strong>
+            <strong className={l.nom.length > 18 ? "est-long" : undefined}>{l.nom}</strong>
             <span>
               {l.note.nouveau ? t("Nouveau") : `★ ${l.note.valeur} · ${l.note.avis} ${t("avis")}`}
             </span>

@@ -11,6 +11,9 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { ScrollAnimate } from "@/hooks/useScrollAnimation";
+import { LogementsAccueil } from "@/components/accueil/Logements";
+import { CHIFFRES_LOGEMENTS } from "@/data/logementsVitrine";
+import { AVIS_TOTAL_GOOGLE } from "@/data/avis";
 
 interface LocalSeoPageProps {
   city: string;
@@ -26,8 +29,9 @@ interface LocalSeoPageProps {
     paragraphs: string[];
   };
   /**
-   * Chiffres de marché. Facultatif : une page ne doit afficher que des chiffres dont
-   * la source est vérifiable. Sans source, on omet le bloc plutôt que d'inventer.
+   * Chiffres de marché, repris en texte dans le prérendu (scripts/seo-routes.mjs).
+   * Leur présence affiche aussi, sous la couverture, le bandeau des chiffres de
+   * l'entreprise (logements, avis, notes) et la grille des logements.
    */
   stats?: {
     avgNightPrice: string;
@@ -45,6 +49,8 @@ interface LocalSeoPageProps {
    * façon d'obtenir des résultats enrichis sur une requête locale.
    */
   faq: { question: string; answer: string }[];
+  /** Logement placé en tête de la grille : La Bastide, la maison de Villeneuve-lès-Avignon. */
+  logementEnTete?: string;
 }
 
 const LocalSeoPage = ({
@@ -61,6 +67,7 @@ const LocalSeoPage = ({
   neighborhoods,
   whyUs,
   faq,
+  logementEnTete,
 }: LocalSeoPageProps) => {
   const services = [
     "Création et optimisation d'annonce",
@@ -135,33 +142,37 @@ const LocalSeoPage = ({
                     <Link to="/contact">Estimation gratuite</Link>
                   </Button>
                   <Button variant="outline-light" size="xl" asChild>
-                    <a href="https://wa.me/33651873736">Nous appeler</a>
+                    <a href="https://wa.me/33651873736">WhatsApp</a>
                   </Button>
                 </div>
               </div>
             </div>
           </section>
 
-          {/* Stats — omises quand la page n'a pas de chiffres sourcés */}
+          {/*
+            Les chiffres de l'entreprise, tirés des fiches des logements et des avis Google.
+            Les chiffres en couleur « gold-ink » : « gold » est devenu blanc pur, réservé aux
+            fonds sombres (il rendait ce bandeau invisible sur fond blanc).
+          */}
           {stats && (
           <section className="py-12 bg-background border-b border-border/50">
             <div className="container mx-auto px-6">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
                 <div className="text-center">
-                  <p className="font-serif text-3xl md:text-4xl font-bold text-gold">{stats.avgNightPrice}</p>
-                  <p className="font-sans text-xs text-muted-foreground mt-1 tracking-wide uppercase">Prix moyen/nuit</p>
+                  <p className="font-serif text-3xl md:text-4xl font-bold text-gold-ink">{CHIFFRES_LOGEMENTS.logements}</p>
+                  <p className="font-sans text-xs text-muted-foreground mt-1 tracking-wide uppercase">Logements gérés</p>
                 </div>
                 <div className="text-center">
-                  <p className="font-serif text-3xl md:text-4xl font-bold text-gold">{stats.occupancyRate}</p>
-                  <p className="font-sans text-xs text-muted-foreground mt-1 tracking-wide uppercase">Taux d'occupation</p>
+                  <p className="font-serif text-3xl md:text-4xl font-bold text-gold-ink">{CHIFFRES_LOGEMENTS.avis}</p>
+                  <p className="font-sans text-xs text-muted-foreground mt-1 tracking-wide uppercase">Avis voyageurs Airbnb</p>
                 </div>
                 <div className="text-center">
-                  <p className="font-serif text-3xl md:text-4xl font-bold text-gold">{stats.avgMonthlyRevenue}</p>
-                  <p className="font-sans text-xs text-muted-foreground mt-1 tracking-wide uppercase">Revenu moyen/mois</p>
+                  <p className="font-serif text-3xl md:text-4xl font-bold text-gold-ink">{CHIFFRES_LOGEMENTS.moyenne.toFixed(1).replace(".", ",")}/5</p>
+                  <p className="font-sans text-xs text-muted-foreground mt-1 tracking-wide uppercase">Note moyenne Airbnb</p>
                 </div>
                 <div className="text-center">
-                  <p className="font-serif text-3xl md:text-4xl font-bold text-gold">{stats.managedProperties}</p>
-                  <p className="font-sans text-xs text-muted-foreground mt-1 tracking-wide uppercase">Biens gérés</p>
+                  <p className="font-serif text-3xl md:text-4xl font-bold text-gold-ink">5,0/5</p>
+                  <p className="font-sans text-xs text-muted-foreground mt-1 tracking-wide uppercase">Google, {AVIS_TOTAL_GOOGLE} avis</p>
                 </div>
               </div>
             </div>
@@ -328,6 +339,13 @@ const LocalSeoPage = ({
               </div>
             </div>
           </section>
+
+          {/* Les logements que nous gérons, dans la grille de l'accueil (nouveau design, d'où le .chv). */}
+          {stats && (
+            <div className="chv">
+              <LogementsAccueil premier={logementEnTete} />
+            </div>
+          )}
 
           {/* FAQ locale — alimente le schéma FAQPage propre à la commune */}
           <section className="py-20 bg-secondary">
