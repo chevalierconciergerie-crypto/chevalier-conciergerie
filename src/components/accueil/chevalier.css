@@ -1561,8 +1561,11 @@ main.chv > .chv-section:first-child { padding-top: max(min(11vw, 120px), calc(va
 }
 
 /* ============ Nos logements ============
-   Sous les avis : une grille de petites cartes, quatre par rangée sur
-   ordinateur, deux sur téléphone — la liste doit tenir à huit logements et plus. */
+   Sous les avis, les cartes des annonces dessinées comme sur Airbnb (6 déc. 2026, mesurées
+   sur airbnb.fr) : une seule photo à coins arrondis de 20 px, « Coup de cœur voyageurs »
+   posé dessus, puis le type et la ville avec la note à droite, le nom et les chambres en
+   gris, en 15 px. Quatre par rangée sur grand écran, une seule sur téléphone (photo presque
+   carrée), les six premières puis « Afficher les 18 logements ». */
 .chv-logements__chapeau { max-width: 640px; margin: min(3vw, 22px) auto min(6vw, 56px); text-align: center; font-size: 15px; line-height: 1.6; letter-spacing: 0.02em; color: rgba(10, 10, 10, 0.62); }
 .chv-logements__chapeau .chv-chiffre { color: var(--chv-noir); font-weight: 500; }
 .chv-logements__note, .chv-logements__ville { white-space: nowrap; }
@@ -1570,30 +1573,30 @@ main.chv > .chv-section:first-child { padding-top: max(min(11vw, 120px), calc(va
   .chv-logements__parc, .chv-logements__note { display: block; }
   .chv-logements__point { display: none; }
 }
-.chv-logements__grille { list-style: none; max-width: 1180px; margin: 0 auto; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 40px 24px; }
-.chv-logements__grille > li { width: calc((100% - 3 * 24px) / 4); }
-.chv-carte-logement { display: block; color: var(--chv-noir); text-decoration: none; }
-.chv-carte-logement__photo { display: block; aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: #e8ded4; }
-.chv-carte-logement__photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.2s var(--chv-ease); }
-.chv-carte-logement:hover .chv-carte-logement__photo img { transform: scale(1.04); }
-.chv-carte-logement:focus-visible { outline: 2px solid var(--chv-cuivre-fonce); outline-offset: 4px; border-radius: 8px; }
-.chv-carte-logement__haut { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: 14px; }
-.chv-carte-logement__nom { font-family: var(--chv-titre); font-size: 21px; line-height: 1.15; }
-.chv-carte-logement__note { flex: none; font-size: 13px; }
-.chv-carte-logement__ligne { display: block; margin-top: 3px; font-size: 14px; line-height: 1.45; color: rgba(10, 10, 10, 0.6); }
-@media (max-width: 900px) {
-  .chv-logements__grille > li { width: calc((100% - 2 * 24px) / 3); }
+.chv-logements__grille { list-style: none; max-width: 1240px; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 24px; }
+.chv-carte-logement { display: block; color: #222222; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.chv-carte-logement:focus-visible { outline: 2px solid #222222; outline-offset: 4px; border-radius: 20px; }
+.chv-carte-logement__photo { position: relative; display: block; aspect-ratio: 20 / 19; border-radius: 20px; overflow: hidden; background: #ebebeb; }
+.chv-carte-logement__photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.chv-carte-logement__badge { position: absolute; top: 12px; left: 12px; max-width: calc(100% - 24px); padding: 5px 10px; border-radius: 999px; background: #ffffff; color: #222222; font-size: 13px; line-height: 18px; font-weight: 600; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.18); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.chv-carte-logement__texte { display: block; margin-top: 10px; font-size: 15px; line-height: 19px; }
+.chv-carte-logement__ligne { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-weight: 600; color: #222222; }
+.chv-carte-logement__type { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chv-carte-logement__note { display: inline-flex; align-items: center; gap: 4px; flex: none; font-weight: 500; }
+.chv-carte-logement__gris { display: block; margin-top: 1px; color: #6a6a6a; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chv-visuel-cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.chv-logements__plus { display: none; margin: 32px 0 0; }
+.chv-logements__plus button { width: 100%; padding: 13px 23px; border: 1px solid #222222; border-radius: 8px; background: #ffffff; color: #222222; font: inherit; font-size: 16px; line-height: 20px; font-weight: 600; cursor: pointer; }
+@media (max-width: 1199px) {
+  .chv-logements__grille { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-@media (max-width: 640px) {
-  .chv-logements__grille { gap: 28px 14px; }
-  .chv-logements__grille > li { width: calc((100% - 14px) / 2); }
-  .chv-carte-logement__haut { margin-top: 10px; }
-  .chv-carte-logement__nom { font-size: 17px; }
-  .chv-carte-logement__note { font-size: 12px; }
-  .chv-carte-logement__ligne { font-size: 12.5px; }
+@media (max-width: 899px) {
+  .chv-logements__grille { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 16px; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .chv-carte-logement__photo img { transition: none; }
+@media (max-width: 559px) {
+  .chv-logements__grille { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .chv-logements__grille:not(.est-complete) > .chv-carte-logement--suite { display: none; }
+  .chv-logements__plus { display: block; }
 }
 
 /* Repris par la fiche d'un logement */

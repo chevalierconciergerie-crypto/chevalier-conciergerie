@@ -38,6 +38,8 @@ export interface LogementVitrine {
   /** Note publique de l'annonce, telle qu'affichée sur Airbnb. */
   /** `nouveau` : moins de 5 avis, la carte affiche « Nouveau » plutôt qu'une note. */
   note: { valeur: string; avis: number; nouveau?: boolean; categories: { nom: string; valeur: string }[] };
+  /** « Coup de cœur voyageurs » sur Airbnb : badge sur la carte et encadré en tête de fiche. */
+  coupDeCoeur?: boolean;
   /** Photo de la carte sur l'accueil (recadrée en 4:5). */
   photo: { src: string; largeur: number; hauteur: number; alt: string };
   /** Les cinq photos de la mosaïque en tête de fiche, la première en grand. */
@@ -60,6 +62,13 @@ export interface LogementVitrine {
 }
 
 export const dossierLogement = (slug: string) => `/logements/${slug}`;
+/** La ville, comme sur les cartes Airbnb : « Avignon » pour tout ce qui est dans Avignon. */
+export const villeDe = (l: LogementVitrine) => (l.lieu.startsWith("Avignon") ? "Avignon" : l.lieu);
+/** Le type, en entier (« Appartement entier ») et en court (« Appartement ») pour les cartes. */
+export const typeDe = (l: LogementVitrine) => l.type ?? "Appartement entier";
+export const typeCourt = (l: LogementVitrine) => typeDe(l).split(" ")[0];
+/** « 4,80 » en français, « 4.80 » en anglais. */
+export const chiffreNote = (v: string, langue: "fr" | "en") => (langue === "en" ? v.replace(",", ".") : v);
 export const photoPleine = (slug: string, f: string) => `/logements/${slug}/photos/${f}.jpg`;
 export const vignette = (slug: string, f: string) => `/logements/${slug}/vignettes/${f}.jpg`;
 
@@ -227,6 +236,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
   },
 {
   "slug": "l-adresse",
+  "coupDeCoeur": true,
   "nom": "L'Adresse",
   "lieu": "Avignon intra-muros",
   "accroche": "Un appartement de 70 m² dans un immeuble bourgeois du quartier des Halles, au calme sur cour, à cinq minutes du Palais des Papes.",
@@ -1620,7 +1630,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "2 lits",
     "1 salle de bain"
   ],
-  "note": {"valeur": "4,33", "avis": 3, "nouveau": true, "categories": []},
+  "note": {"valeur": "4,00", "avis": 4, "nouveau": true, "categories": []},
   "photo": {
     "src": "/logements/l-incontournable/photo-carte.jpg",
     "largeur": 720,
@@ -3988,6 +3998,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
 },
 {
   "slug": "le-saint-charles",
+  "coupDeCoeur": true,
   "nom": "Le Saint-Charles",
   "lieu": "Avignon intra-muros",
   "type": "Appartement entier",
