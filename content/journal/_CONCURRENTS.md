@@ -62,7 +62,7 @@ Recherches complémentaires du 2026-12-07 (« conciergerie airbnb avignon », «
 
 - [ ] CAL Conciergerie Avignon Locations | cal-locations.fr | Avignon, Villeneuve-lès-Avignon, Les Angles (d'après l'extrait de recherche) | « conciergerie location saisonnière Villeneuve-lès-Avignon Les Angles » : 3e résultat | 2026-12-07 — **reporté le 2026-12-07** : le domaine ne répond pas (aucune résolution DNS). À rouvrir plus tard.
 - [x] Serena Place | serenaplace.fr | 30 km autour d'Avignon (dont Villeneuve-lès-Avignon et Les Angles) et 30 km autour de Martigues | même recherche : 4e résultat | 2026-12-07 — SERENA PLACE, SAS, SIREN 989 631 445, créée le 2025-07-23, siège à Vedène, active. Publié le 2026-12-07 : /blog/serena-place-avis-tarifs-avignon
-- [ ] LD Prestige Conciergerie | ld-prestige-conciergerie.fr | Avignon, Les Angles, Villeneuve-lès-Avignon (d'après l'extrait de recherche) | même recherche : 6e résultat | 2026-12-07 — site en ligne (HTTP 200), société à vérifier.
+- [x] LD Prestige Conciergerie | ld-prestige-conciergerie.fr | Avignon et 35 km autour, dont Villeneuve-lès-Avignon et Les Angles | même recherche : 6e résultat | 2026-12-07 — DEPOORTER LINDA, entreprise individuelle, SIREN 952 565 059, créée le 2023-05-25, Avignon, active. Publié le 2026-12-09 : /blog/ld-prestige-conciergerie-avis-tarifs-avignon
 - [ ] WeHost | wehost.fr/conciergerie-airbnb/avignon | Avignon (réseau national) | « gestion location courte durée Avignon conciergerie tarifs commission » : 9e résultat | 2026-12-07 — site en ligne (HTTP 200), société à vérifier.
 
 ---
@@ -312,3 +312,17 @@ Recherches complémentaires du 2026-12-07 (« conciergerie airbnb avignon », «
 - https://recherche-entreprises.api.gouv.fr/search?q=989631445 — SERENA PLACE, SAS (5710), SIREN 989 631 445, créée le 2025-07-23, active, NAF 96.09Z, siège 234 avenue de la Libération, 84270 Vedène.
 - Non communiqué sur son site : définition exacte des « revenus générés » (avant ou après commissions des plateformes) ; prix du ménage facturé au voyageur ; frais de mise en place (photos et vidéos présentées comme incluses) ; plateformes nommément ; durée d'engagement et préavis ; délai de reversement ; sous-location (non mentionnée) ; estimation en ligne (aucune) ; carte professionnelle (non abordée).
 - Fiche Google Business : non consultée.
+
+Recherches complémentaires du 2026-12-09 (« conciergerie airbnb avignon », « sous-location airbnb avignon conciergerie loyer garanti », « conciergerie Les Angles Gard location saisonnière ») : aucune nouvelle conciergerie active sur les trois communes et disposant d'un site officiel (Sud Conciergerie apparaît, mais à Orange, Les Angles non citée). CAL Locations et Capsule Corp, Clef en Main (sans réponse) et Merci Conciergerie (404) rouverts sans succès le 2026-12-09. **Après LD Prestige, seul WeHost reste directement traitable.**
+
+### LD Prestige Conciergerie (consultées le 2026-12-09)
+
+- https://www.ld-prestige-conciergerie.fr/ — « Entreprise de conciergerie à Avignon » ; conciergerie, blanchisserie et location saisonnière, pour particuliers et professionnels ; « Demander un devis gratuit » ; fondatrice Linda Depoorter, expérience dans la restauration ; zone : « Avignon et dans un rayon de 35 km autour de » Les Angles, Le Pontet, Rognonas, Pujaut, Carpentras, Arles, Barbentane, Morières-lès-Avignon, Vedène, Villeneuve-lès-Avignon, Châteaurenard, Sorgues. (Bouton « Laissez un avis » : aucun avis repris.)
+- https://www.ld-prestige-conciergerie.fr/conciergerie — formule complète (ménage, supervision des check-ins et check-out, remise de clés, problèmes techniques, blanchisserie et linge de maison) ; gestion partielle (au choix : ménage, linge, « gestion des locations sur les plateformes ») ; aide personnelle sur mesure, ponctuelle ou régulière.
+- https://www.ld-prestige-conciergerie.fr/blanchisserie — lavage, repassage, nettoyage à sec ; location de draps et de serviettes ; nettoyage du linge de lit et de bain ; collecte et livraison à domicile.
+- https://www.ld-prestige-conciergerie.fr/nos-locations — appartements, studios et lofts à Avignon ; « Découvrez prochainement les descriptifs de nos résidences ».
+- https://www.ld-prestige-conciergerie.fr/reservation-et-infos — formulaire ; du lundi au samedi de 8 h à 19 h ; 84000 Avignon.
+- https://www.ld-prestige-conciergerie.fr/mentions-legales — DEPOORTER LINDA, entrepreneur individuel, 12 avenue Chevalier de Folard, 84000 Avignon, SIREN 952565059, directrice de la publication Linda Depoorter, hébergeur OVH, site réalisé par Local.fr ; médiateur de la consommation non renseigné.
+- https://recherche-entreprises.api.gouv.fr/search?q=952565059 — LINDA DEPOORTER, entreprise individuelle (1000), créée le 2023-05-25, active, NAF 81.21Z, 12 avenue Chevalier de Folard, 84000 Avignon.
+- Non communiqué sur son site : tout tarif (commission, base, HT/TTC, gestion partielle, ménage, linge, blanchisserie, collecte) ; qui paie le ménage ; frais de mise en place ; plateformes nommément ; création d'annonce et fixation des prix (non détaillées dans la formule complète) ; engagement, préavis, reversement ; sous-location (non mentionnée) ; carte professionnelle (non abordée).
+- Fiche Google Business : non consultée (lien maps.app.goo.gl présent sur le site).
