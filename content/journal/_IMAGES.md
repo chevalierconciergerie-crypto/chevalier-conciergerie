@@ -41,3 +41,4 @@ Format : `- slug | photo | page Unsplash | photographe | date`
 - mado-home-services-avis-tarifs-avignon | photo-1606796913825-2b02883605e9 | https://unsplash.com/fr/photos/linge-de-lit-blanc-pres-de-lusine-verte-gSOdp7YlgNQ | Susan Wilkinson | 2026-12-04
 - serena-place-avis-tarifs-avignon | photo-1717172804115-93d97c59a18e | https://unsplash.com/fr/photos/un-grand-champ-de-plantes-vertes-avec-une-maison-au-loin-eyqzXh5unoc | Gwyn Hay | 2026-12-07
 - ld-prestige-conciergerie-avis-tarifs-avignon | photo-1598450894972-add5e4e11c8b | https://unsplash.com/fr/photos/maisons-en-beton-brun-et-blanc-BxFZ1At43As | Frédéric Barriol | 2026-12-09
+- wehost-avis-tarifs-avignon | photo-1640641805484-6527cd03461d | https://unsplash.com/fr/photos/un-pont-qui-se-trouve-au-dessus-dun-plan-deau-vthDXddN-OU | Q | 2026-12-11
