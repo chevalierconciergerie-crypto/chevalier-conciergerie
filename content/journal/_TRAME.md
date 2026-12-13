@@ -1,120 +1,81 @@
 # Trame éditoriale du Blog
 
-Spécification suivie par la routine de publication. Ce fichier commence par `_` :
-il est ignoré par le chargeur d'articles et n'est jamais publié.
+Suivie par la routine de publication. Ce fichier commence par `_` : jamais publié.
+Version du 2026-12-13 : articles de fond et d'actualité. L'ancienne trame à 8 sections fixes
+ne sert plus ; les rares comparatifs gardent le plan décrit dans la consigne de la routine.
 
-Structure reprise du blog de Le Chenal de Méry, analysée section par section. Elle
-n'est pas décorative : les H2 formulés en questions et le bloc FAQ final sont ce que
-les moteurs IA (ChatGPT, Perplexity, Google AI Overviews) extraient et citent le plus
-volontiers. On garde le squelette, on change le métier.
-
----
+Principe : un propriétaire pose une question, l'article y répond tout de suite, avec des faits
+datés et vérifiables. C'est ce que Google classe et ce que les assistants IA citent.
+On écrit pour des lecteurs ; il n'existe pas de version « pour les robots ».
 
 ## Frontmatter obligatoire
 
 ```yaml
 ---
-title: "Sujet : bénéfice concret à Avignon"
-description: "1 à 2 phrases, 150-160 caractères, avec le mot-clé principal."
+title: "La question ou le sujet, avec les mots que les gens tapent"
+description: "150-160 caractères : la réponse en bref, avec le mot-clé principal."
 date: AAAA-MM-JJ
-category: Conciergerie | Sous-location | Rentabilité | Réglementation | Avignon
+category: Réglementation | Fiscalité | Rentabilité | Gestion | Avignon | Sous-location | Conciergerie
+image: /journal/<slug>.jpg
 author: Victor Chevalier
-keywords: [mot-clé principal, variante, variante longue traîne]
+keywords: [mot-clé principal, variante, question longue]
 ---
 ```
 
-Ajouter `draft: true` pour qu'un article ne soit pas publié.
+`updated: AAAA-MM-JJ` s'ajoute quand un article existant est corrigé. `draft: true` empêche la publication.
 
----
+## Le plan
 
-## Le squelette, dans l'ordre
+1. **Titre** : la question telle qu'elle est posée, 70 caractères au plus. « à Avignon » seulement
+   si la réponse dépend vraiment de la ville.
+2. **Réponse courte**, premier paragraphe : 40 à 60 mots, compréhensibles sans lire la suite,
+   avec le chiffre, la date ou la règle qui compte. Pas d'accroche, pas de « dans cet article ».
+3. **Ligne de vérification** en italique : « Informations vérifiées le JJ mois AAAA sur [sources]. »
+4. **Un tableau** quand il y a quelque chose à comparer, à dater ou à chiffrer (3 à 6 lignes).
+5. **5 à 7 sections H2**, formulées comme les questions qui viennent ensuite. La première phrase de
+   chaque section répond ; le reste explique. L'ordre suit le raisonnement du lecteur : il change
+   d'un article à l'autre. Listes numérotées pour les démarches.
+6. **Le cas d'Avignon** : au moins une section ou un passage concret (règle de la ville, quartier,
+   Festival, bâti ancien). Pour Aix ou Montpellier, le cas de cette ville.
+7. **Ce que cela change avec une conciergerie** : un seul passage, court et factuel.
+8. **FAQ « Questions fréquentes »** : 4 questions écrites comme à l'oral, différentes des H2,
+   réponses de 2 à 4 phrases. Elle alimente le schéma `FAQPage`.
+9. **Clôture** : deux phrases au plus, avec un lien [Nous contacter](/contact) et un lien
+   [Retour au Blog](/blog).
 
-### 1. Titre H1 (le `title` du frontmatter)
+## Ce qui rend l'article citable
 
-Format : **`[Sujet] : [bénéfice concret ou précision chiffrée] [+ localisation]`**
-
-Le deux-points est la signature du format. La seconde moitié doit lever une objection
-ou donner une précision utile, pas répéter la première.
-
-- ✅ « Conciergerie Airbnb à Avignon : ce que couvre vraiment une commission »
-- ❌ « Tout savoir sur la conciergerie » — vague, non localisé, non cité
-
-### 2. Introduction — environ 90 mots
-
-Trois mouvements, sans titre :
-
-1. **L'accroche** : le problème concret du lecteur, formulé en une phrase.
-2. **La réponse** : ce dont parle l'article, nommé sans détour.
-3. **La promesse de couverture** : ce que l'article va donner (« ce que ça coûte,
-   ce que ça change, et pour qui c'est fait »).
-
-### 3. Tableau comparatif — juste après l'intro
-
-3 à 4 colonnes, 3 à 5 lignes. Placé haut, avant le premier H2.
-
-C'est le bloc le plus repris par les moteurs IA : données structurées, comparables,
-extractibles telles quelles.
-
-### 4. Les sections H2 — 7 à 8, dans cet ordre
-
-Pas de H3. Le rythme vient des listes à puces, pas de l'imbrication.
-
-| # | Rôle | Formulation type |
-|---|---|---|
-| 1 | Définition | « Qu'est-ce qu'une [X] ? » |
-| 2 | Détail concret, attentes | « Ce que ça couvre exactement » |
-| 3 | Positionnement comparatif | « [X] ou [Y] : que choisir ? » |
-| 4 | **Prix, sans détour** | « Combien coûte [X] ? » |
-| 5 | Options, services en plus | « Ajouter [Y] à votre [X] » |
-| 6 | Segmentation du lectorat | « Pour qui est faite [X] ? » |
-| 7 | Passage à l'action | « Prendre rendez-vous à Avignon » |
-| 8 | Élargissement | « Pour aller plus loin » |
-
-La section 4 n'est jamais esquivée. Transparence chiffrée ou fourchette honnête —
-l'évitement se voit et coûte la citation.
-
-### 5. FAQ — « Questions fréquentes »
-
-**4 paires question/réponse.** Question en gras ou en H3, réponse en 2 à 4 phrases.
-
-Bloc obligatoire : il alimente le schéma `FAQPage` généré automatiquement au build,
-et c'est la portion la plus fréquemment citée par les assistants IA.
-
-Les questions doivent être écrites comme un client les poserait à voix haute, pas
-comme un rédacteur SEO les taperait.
-
-### 6. Clôture
-
-Trois éléments :
-
-1. Un sous-titre mobilisateur et court (leur équivalent : « À vous d'embarquer »)
-2. Deux liens : un vers [Nous contacter](/contact), un vers [Retour au Blog](/blog)
-3. Une accroche finale d'une ligne, avec un chiffre si possible
-
----
+- **Sources officielles cliquables** : 2 à 5 liens externes (service-public, Légifrance, impots.gouv,
+  ville, centre d'aide de la plateforme), placés sur l'affirmation qu'ils prouvent. Une règle ou un
+  montant sans source ouverte le jour même ne s'écrit pas.
+- **Chiffres datés** : « depuis le 13 octobre 2026 », jamais « récemment ».
+- **Le texte officiel avant les blogs** : quand les sites privés se contredisent, on cite la loi, ou
+  on écrit que le point n'est pas tranché.
+- **Notre expérience**, uniquement à partir de faits déjà publiés sur le site (exemple chiffré de
+  `/conciergerie`, fiches `/logements`). Aucune anecdote, aucun client, aucun chiffre inventé.
+- **Sujet couvert en entier** : traiter aussi les 4 ou 5 questions voisines, ou renvoyer vers
+  l'article du blog qui y répond.
 
 ## Règles transverses
 
-**Longueur** : 1 500 à 1 900 mots. En dessous de 1 200, l'article ne se positionne pas.
+**Longueur** : 1 200 à 1 700 mots. On s'arrête quand la question est traitée.
 
-**Liens internes** : 8 à 10 dans le corps, en ancres contextuelles. Cibles prioritaires :
-`/conciergerie`, `/sous-location`, `/estimation-sous-location`, `/contact`,
-`/conciergerie-avignon`, `/conciergerie-villeneuve-les-avignon`, `/conciergerie-les-angles`,
-et les autres articles du Blog.
+**Liens internes** : 5 à 8, en ancres descriptives. Toujours un lien vers la page de ville concernée
+(`/conciergerie-avignon`, `/conciergerie-aix-en-provence`, `/conciergerie-montpellier`…) dans la
+première moitié, et 2 à 4 vers des articles de fond proches.
 
-**Ton** : vouvoiement, expert local qui démystifie. Phrases courtes alternées avec du
-détail explicatif. Vendeur sans être insistant. Des chiffres précis plutôt que des
-adjectifs.
+**Pas de doublon** : si un article publié répond déjà à la question, changer d'angle ou passer au
+sujet suivant. Deux pages sur la même question se gênent dans Google.
+
+**Ton** : vouvoiement, français neutre et professionnel, phrases complètes. Des faits plutôt que des
+adjectifs. Ni slogan, ni phrase d'effet, ni emoji.
 
 **Interdits** :
-- Promettre un rendement ou un taux d'occupation chiffré comme une garantie
-- Énoncer une règle fiscale ou d'urbanisme précise sans la présenter comme variable
-  et à vérifier en mairie
-- Compter la taxe de séjour comme un revenu — c'est un montant collecté puis reversé,
-  jamais un produit
-- Les emoji en guise d'icônes
-- Réécrire un avis client ou une capture de plateforme
+- promettre un rendement, un revenu ou un taux d'occupation ;
+- présenter la taxe de séjour comme un revenu ;
+- présenter un projet de loi comme une règle en vigueur ;
+- réécrire un avis client ou une capture de plateforme.
 
-**Mention de prudence** : tout article touchant à la fiscalité, à l'urbanisme ou au
-rendement se termine par une note en italique rappelant que les règles varient et
-évoluent.
+**Mention de prudence** : tout article sur la fiscalité, le droit ou l'urbanisme se termine par une
+note en italique rappelant que les règles évoluent et que la mairie, l'administration ou un
+professionnel fait foi.

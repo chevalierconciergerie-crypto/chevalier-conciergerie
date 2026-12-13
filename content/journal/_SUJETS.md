@@ -1,37 +1,75 @@
 # File des sujets du Blog
 
-Fichier ignoré par le chargeur d'articles (il commence par `_`). La routine de publication
-prend le premier sujet non coché, rédige l'article selon `_TRAME.md`, puis coche la case
-et renseigne le slug. Un sujet = un article = une intention de recherche.
+Fichier de travail de la routine de publication (il commence par `_` : jamais publié).
+Remis en service le 2026-12-13 : Victor arrête la série de comparatifs (22 publiés) et veut
+des articles de fond et d'actualité, qui répondent aux questions que les propriétaires se posent.
 
-Sujets existants à ne pas dupliquer : voir les fichiers `content/journal/2026-*.md`.
+Un sujet = une question = un article. La routine prend le premier sujet non coché dont la
+condition est remplie, le rédige selon `_TRAME.md`, puis coche la case avec la date et le slug.
 
-## À rédiger (par ordre de priorité)
+## Pourquoi ce changement (Search Console, 12 sept. au 11 déc. 2026)
 
-- [ ] Combien coûte le ménage d'une location courte durée à Avignon, rotation par rotation
-- [ ] Linge de maison en location saisonnière : quantités, rotation, qui s'en occupe
-- [ ] Arrivée autonome : boîte à clés, serrure connectée, ce qui fonctionne en intra-muros
-- [ ] Fixer le prix de sa nuitée à Avignon : méthode, saisonnalité, durée minimale
-- [ ] Saisonnalité à Avignon : mois par mois, ce qui change pour un propriétaire
-- [ ] Micro-BIC ou régime réel pour un meublé de tourisme : ce qui change, à vérifier avec un comptable
-- [ ] Assurance du propriétaire pour une location saisonnière : ce qu'il faut vérifier
-- [ ] Copropriété et location courte durée : règlement, voisinage, ce que dit la loi
-- [ ] Photos d'annonce : ce qui fait réserver un appartement à Avignon
-- [ ] Gérer un avis négatif sur Airbnb ou Booking : méthode et exemples de réponses
-- [ ] Studio, T2 ou T3 : quel logement fonctionne le mieux en location courte durée à Avignon
-- [ ] Louer à Villeneuve-lès-Avignon : ce qui diffère d'Avignon intra-muros
-- [ ] Louer aux Angles : clientèle, saisonnalité, formule de gestion
-- [ ] Location courte durée ou location longue durée : comparer sur un même logement
-- [ ] Équiper un meublé de tourisme : liste complète et budget réaliste
-- [ ] Voyageurs d'affaires, touristes, festivaliers : comprendre la clientèle d'Avignon
-- [ ] Décorer et meubler pour la location courte durée : ce qui compte vraiment
-- [ ] Que faire en cas de dégât ou de locataire problématique : procédure pas à pas
-- [ ] Calendrier iCal et doubles réservations : comment synchroniser plusieurs plateformes
-- [ ] Annonce Airbnb : rédiger le titre et la description qui convertissent
+| Famille | Articles | Affichages Google | Clics Google | Affichages dans l'IA de Google |
+|---|---|---|---|---|
+| Articles de fond | 20 | 4 747 | 36 | 398 |
+| Comparatifs | 22 | 522 | 14 | 40 |
+
+Les comparatifs sont plus récents, l'écart est donc un peu grossi ; mais « Caution et dommages »
+(16 octobre) fait à lui seul 1 092 affichages Google et 164 dans l'IA, plus que tous les comparatifs.
+
+## Équilibre à tenir
+
+- Sur 6 articles : environ 3 questions pratiques, 2 sujets locaux, 1 actualité.
+- Jamais deux articles de la même famille (fiscalité, règles, ménage, annonce…) à la suite,
+  sauf actualité.
+- Comparatifs : au plus 1 sur 10 articles, et seulement pour une conciergerie NOUVELLE
+  (voir `_CONCURRENTS.md`).
+
+## À rédiger, dans l'ordre
+
+Format : `- [ ] Question | angle | indices de demande | sources de départ | condition`
+Les sources de départ sont des pistes : la routine les rouvre et vérifie chaque chiffre.
+
+- [ ] Festival d'Avignon 2027 : quelles dates, et quand ouvrir son calendrier de location ? | dates officielles puis rétroplanning du propriétaire mois par mois, durée minimale, arrivées et départs. Ne pas refaire l'article `festival-avignon-louer-son-bien-en-juillet` (obligations et formule de gestion) : le lier, et y mettre à jour les deux passages sur les dates | suggestions Google « festival d'avignon 2027 dates », « festival avignon location » | festival-avignon.com (3 au 24 juillet 2027, programme dévoilé le 9 avril 2027), ici.fr du 10/12/2026 (In et Off aux mêmes dates) | —
+- [ ] Commission Airbnb à 15,5 % : combien touche vraiment le propriétaire ? | ce qui a changé le 13 octobre 2026, calcul avant/après sur une nuitée, TVA sur la commission, effet sur les recettes à déclarer en micro-BIC, différence avec la commission d'une conciergerie | Search Console « quelle est la commission de airbnb pour les propriétaires », « quels sont les frais airbnb pour les propriétaires » | centre d'aide Airbnb, toutsurmesfinances.com (MAJ 28/10/2026), lechotouristique.com | —
+- [ ] Combien coûte le ménage d'un Airbnb, et qui le paie ? | prix selon la surface, ce que comprend un passage, frais affichés au voyageur, cas d'Avignon en juillet | Search Console « tarif ménage conciergerie », « tarif femme de ménage airbnb », « nettoyage airbnb avignon » | Insee, Urssaf, grilles publiques ; notre règle : ménage refacturé au voyageur | —
+- [ ] Une copropriété peut-elle interdire Airbnb ? | majorité des deux tiers, clause d'habitation bourgeoise, résidence principale, que faire avant d'acheter intra-muros | suggestions « interdiction airbnb copropriété majorité », « conseil constitutionnel » | conseil-constitutionnel.fr décision 2025-1186 QPC du 19 mars 2026, Légifrance, quechoisir.org | —
+- [ ] Location à Aix-en-Provence sur Airbnb : quelles règles ? | enregistrement, changement d'usage, plafond de jours propres à Aix ; lien vers /conciergerie-aix-en-provence (page en position 10) | suggestion « airbnb aix en provence réglementation » ; 249 affichages de la page | site officiel de la ville d'Aix, service-public.gouv.fr | —
+- [ ] Numéro d'enregistrement d'un meublé de tourisme : comment l'obtenir et que risque-t-on sans lui ? | état réel du téléservice national à la date de l'article, règle d'Avignon depuis le 1er janvier 2026, ce que font Airbnb et Booking. Ne pas refaire `declarer-location-saisonniere-avignon` : le lier | suggestions « obligation numéro d'enregistrement meublé de tourisme », « mai 2026 » | service-public.gouv.fr F2056, entreprises.gouv.fr, avignon.fr | —
+- [ ] Boîte à clés ou serrure connectée : que choisir pour un Airbnb en centre ancien ? | ce qui est autorisé sur une façade ou dans des parties communes, accord de copropriété, pannes, coût | suggestions « boîte à clé airbnb interdit », « copropriété », « serrure connectée airbnb prix » | ville d'Avignon, service-public, fabricants | —
+- [ ] Budget 2027 : qu'est-ce qui change pour la location meublée et Airbnb ? | uniquement ce qui est définitivement voté : amortissement au réel, micro-BIC, locations déjà en cours | suggestions « loi finance 2027 airbnb », « fiscalité airbnb 2027 » | Légifrance, impots.gouv.fr, economie.gouv.fr | SEULEMENT quand la loi de finances est promulguée ; sinon passer au suivant
+- [ ] Location saisonnière à Avignon en 2027 : ce qui change pour les propriétaires | récapitulatif daté : enregistrement, changement d'usage, taxe de séjour, plateformes, calendrier de l'année | actualité de janvier | avignon.fr (tarifs de taxe de séjour votés le 30 juin 2026), service-public | à partir du 1er janvier 2027
+- [ ] Location à Montpellier sur Airbnb : quelles règles ? | même plan que pour Aix ; lien vers /conciergerie-montpellier (487 affichages, position 14) | suggestions « airbnb montpellier réglementation », « airbnb résidence secondaire montpellier » | montpellier.fr, service-public | —
+- [ ] Airbnb transmet-il vos revenus aux impôts ? | ce que les plateformes déclarent chaque janvier, ce que vous devez reporter, écarts fréquents | actualité de janvier | impots.gouv.fr, centre d'aide Airbnb | à partir du 4 janvier 2027
+- [ ] Peut-on louer sur Airbnb quand on est locataire ? | accord écrit du propriétaire, risques, différence avec la sous-location professionnelle à loyer fixe | suggestions « louer sur airbnb en étant locataire », Search Console « sous location avignon » (position 9) | service-public, Légifrance | —
+- [ ] Quel DPE faut-il pour louer un meublé de tourisme ? | calendrier exact, logement nouvellement proposé ou déjà loué, changement d'usage, échéance de 2034 | suggestions « dpe location saisonnière 2026 », « dpe g location saisonnière » | Légifrance (loi du 19 novembre 2024), service-public. Les sites privés se contredisent : seul le texte compte | —
+- [ ] Comment fixer le prix d'une nuit à Avignon ? | méthode, saisonnalité, durée minimale, erreurs ; aucun revenu promis | suggestion « comment fixer le prix d'une nuit airbnb » | office de tourisme, Insee, centre d'aide Airbnb | —
+- [ ] Changer de conciergerie : préavis, annonce et avis, comment faire ? | ce qui se récupère, ce qui se perd, ordre des étapes | suggestion « changer de conciergerie airbnb » | centre d'aide Airbnb (co-hôtes, transfert), service-public | —
+- [ ] Installer une climatisation à Avignon intra-muros : quelles autorisations ? | secteur protégé, accord de copropriété, unité extérieure, solutions possibles | suggestions « airbnb climatisation » ; sujet local très peu traité | avignon.fr (urbanisme), service-public, culture.gouv.fr | à partir du 1er février 2027
+- [ ] Bail mobilité ou Airbnb hors saison : que choisir ? | durée, dépôt de garantie, locataires concernés, articulation avec la saison et le Festival | suggestions « bail mobilité airbnb », « bail mobilité conditions » | service-public F34759 | —
+- [ ] Assurance : que faut-il pour louer son logement en courte durée ? | propriétaire non occupant, responsabilité civile, limites d'AirCover. Compléter l'article `caution-dommages-location-saisonniere`, sans le refaire | suggestion « assurance airbnb propriétaire », questions longues de la Search Console | service-public, centre d'aide Airbnb, France Assureurs | —
+- [ ] Airbnb ou Booking : où publier son logement ? | commissions, clientèle, caution, annulation, gestion des deux calendriers | suggestion « louer sur airbnb ou booking » | centres d'aide des deux plateformes | —
+- [ ] Location saisonnière et TVA : le propriétaire doit-il la facturer ? | critères, services para-hôteliers, TVA sur les factures de conciergerie | Search Console « tva conciergerie airbnb » ; suggestions « tva location saisonnière bofip » | bofip.impots.gouv.fr, impots.gouv.fr | —
+- [ ] CFE et location saisonnière : qui doit payer, et combien ? | exonérations, première année, cas d'Avignon | suggestions « montant cfe location saisonnière » | impots.gouv.fr, service-public | —
+- [ ] Location courte durée ou longue durée : comparer sur un même logement | méthode de calcul complète, sans revenu promis | suggestion « airbnb ou location longue durée » | Insee, Anil, service-public | —
+- [ ] Où acheter à Avignon pour louer en courte durée ? | intra-muros, gares, Barthelasse, Villeneuve, Les Angles ; contraintes d'autorisation avant le prix | suggestion « investir immobilier avignon » | avignon.fr, notaires, DVF | —
+- [ ] Draps et serviettes en location saisonnière : combien de jeux, achat ou location ? | quantités par lit, coût par rotation, blanchisserie | suggestions « airbnb linge fourni », « gestion linge airbnb » | fabricants, loueurs de linge | —
+- [ ] Répondre à un avis négatif sur Airbnb : méthode et exemples | délais, ce qui est supprimable, modèles de réponses fictifs et présentés comme tels | suggestions « supprimer avis négatif airbnb » | centre d'aide Airbnb | —
+- [ ] Comment devenir Superhost, et est-ce utile ? | critères chiffrés, calendrier des évaluations, cas d'une annonce gérée par une conciergerie | suggestions « conditions superhost airbnb » | centre d'aide Airbnb | —
+- [ ] Quel titre pour une annonce Airbnb à Avignon ? | longueur, mots qui servent, exemples avant/après | suggestions « exemple titre annonce airbnb », « meilleur titre » | centre d'aide Airbnb | —
+- [ ] Mois par mois, qui voyage à Avignon ? | saisonnalité, clientèles, ce que le propriétaire adapte | sujet local | Vaucluse Provence Attractivité, office de tourisme, Insee | —
+- [ ] Bruit et voisinage : que risque un propriétaire en location courte durée ? | trouble anormal de voisinage, règlement de copropriété, prévention | suggestion « trouble voisinage airbnb » | service-public, Légifrance | —
+- [ ] Punaises de lit dans un Airbnb : que faire et qui paie ? | premières 24 h, voyageur, plateforme, traitement | suggestion « location vacances punaise de lit » | Anses, service-public, centre d'aide Airbnb | —
+- [ ] Déclarer ses revenus Airbnb : quelle case, quel régime ? | pas à pas de la campagne de déclaration 2027 | suggestion « louer sur airbnb impôt » | impots.gouv.fr | à partir du 1er avril 2027
+
+## Sujets à ne pas traiter sans l'accord de Victor
+
+- Carte professionnelle (loi Hoguet, « carte G ») : ne rien affirmer sur Chevalier Conciergerie.
+- Encore un article sur le prix d'une conciergerie : `tarif-conciergerie-airbnb` existe déjà
+  (2 122 affichages, position 23). Un doublon lui nuirait, c'est lui qu'il faut enrichir.
 
 ## Publiés
 
-(la routine déplace ici chaque sujet traité, avec la date et le slug)
 - [x] Taxe de séjour à Avignon : qui la collecte, comment la reverser, ce qu'elle n'est pas — 2026-10-14, slug `taxe-de-sejour-avignon`
 - [x] Caution et dommages en location saisonnière : ce que la plateforme couvre et ce qu'elle ne couvre pas — 2026-10-16, slug `caution-dommages-location-saisonniere`
 - [x] Autorisation de changement d'usage à Avignon : démarche, délais, pièces à fournir — 2026-10-19, slug `autorisation-changement-usage-avignon`

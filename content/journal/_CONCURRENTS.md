@@ -1,5 +1,10 @@
 # File d'attente des comparatifs concurrents
 
+> **Série terminée le 2026-12-13 (décision de Victor).** 22 comparatifs publiés. Les lignes non cochées
+> ci-dessous ne sont plus à traiter. Un comparatif ne se fait que pour une conciergerie nouvelle, encore
+> absente de ce fichier, avec un site officiel en ligne et une société active, et au plus 1 article sur 10.
+> La file active est `_SUJETS.md`.
+
 Fichier de travail de la routine de publication (ignoré par le chargeur d'articles,
 car il commence par `_`). Une ligne par conciergerie active sur Avignon,
 Villeneuve-lès-Avignon et Les Angles, dans l'ordre de leur apparition dans les
