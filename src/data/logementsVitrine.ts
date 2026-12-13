@@ -5693,7 +5693,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
   "lieu": "Avignon intra-muros",
   "type": "Appartement entier",
   "titrePage": "Le Guillaume Puy — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie",
-  "accroche": "Un appartement en souplex aux murs de pierre, très frais l'été, au cœur de l'intra-muros d'Avignon, pour deux voyageurs.",
+  "accroche": "Un appartement de charme en souplex, aux pierres apparentes et au sol en travertin, au cœur de l'intra-muros d'Avignon, pour deux voyageurs.",
   "details": [
     "2 voyageurs",
     "1 chambre",
@@ -5710,91 +5710,180 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "src": "/logements/le-guillaume-puy/photo-carte.jpg",
     "largeur": 720,
     "hauteur": 900,
-    "alt": "Le Guillaume Puy, Avignon"
+    "alt": "Le salon du Guillaume Puy, avec son mur en pierres apparentes"
   },
-  "mosaique": ["chambre-1", "salon-1", "kitchenette-1", "salon-2", "salle-de-bain-1"],
+  "mosaique": [
+    "salon-vue-fenetre",
+    "chambre-lit-et-fauteuil",
+    "cuisine-vue-d-ensemble",
+    "salle-d-eau-vue-d-ensemble",
+    "escalier-en-pierre"
+  ],
   "pieces": [
-    {
-      "piece": "Chambre",
-      "photos": [
-        {
-          "fichier": "chambre-1",
-          "largeur": 1600,
-          "hauteur": 1200
-        }
-      ],
-      "equipements": [
-        "Lit double",
-        "Chauffage",
-        "Cintres",
-        "Linge de lit",
-        "Espace de rangement pour les vêtements",
-        "Fer à repasser",
-        "Lit parapluie",
-        "Oreillers et couvertures supplémentaires",
-        "Produits de base"
-      ]
-    },
     {
       "piece": "Salon",
       "photos": [
         {
-          "fichier": "salon-1",
+          "fichier": "salon-vue-fenetre",
           "largeur": 1600,
-          "hauteur": 1200
+          "hauteur": 1194
         },
         {
-          "fichier": "salon-2",
+          "fichier": "salon-canape",
           "largeur": 1600,
-          "hauteur": 1200
+          "hauteur": 1199
+        },
+        {
+          "fichier": "salon-coin-tv",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "salon-vers-la-cuisine",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "niche-etageres",
+          "largeur": 1195,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "niche-et-escalier",
+          "largeur": 1200,
+          "hauteur": 1600
         }
       ],
       "equipements": [
-        "Livres et de quoi lire",
         "Télévision",
+        "Livres et de quoi lire",
         "Chauffage"
       ]
     },
     {
-      "piece": "Kitchenette",
+      "piece": "Cuisine",
       "photos": [
         {
-          "fichier": "kitchenette-1",
+          "fichier": "cuisine-vue-d-ensemble",
           "largeur": 1600,
           "hauteur": 1200
+        },
+        {
+          "fichier": "cuisine-table-dressee",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "coin-repas",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "cuisine-evier-et-cafe",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "cuisine-plaque",
+          "largeur": 1195,
+          "hauteur": 1600
         }
       ],
       "equipements": [
-        "Bouilloire électrique",
-        "Cafetière",
+        "Plaques de cuisson",
+        "Four",
+        "Réfrigérateur",
         "Congélateur",
+        "Cafetière",
+        "Café",
+        "Bouilloire électrique",
         "Grille-pain",
-        "Verres à vin"
+        "Vaisselle et couverts",
+        "Verres à vin",
+        "Table à manger"
+      ]
+    },
+    {
+      "piece": "Chambre",
+      "photos": [
+        {
+          "fichier": "chambre-lit-et-fauteuil",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-lit-de-face",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-lit-et-escalier",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-vue-d-ensemble",
+          "largeur": 1600,
+          "hauteur": 1201
+        },
+        {
+          "fichier": "chambre-armoire-et-bureau",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "chambre-vue-du-lit",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "escalier-en-pierre",
+          "largeur": 1200,
+          "hauteur": 1600
+        }
+      ],
+      "equipements": [
+        "Lit double",
+        "Linge de lit",
+        "Oreillers et couvertures supplémentaires",
+        "Espace de rangement pour les vêtements",
+        "Cintres",
+        "Fer à repasser",
+        "Chauffage",
+        "Lit parapluie",
+        "Produits de base"
       ]
     },
     {
       "piece": "Salle de bain",
       "photos": [
         {
-          "fichier": "salle-de-bain-1",
+          "fichier": "salle-d-eau-vue-d-ensemble",
           "largeur": 1600,
-          "hauteur": 1200
+          "hauteur": 1194
+        },
+        {
+          "fichier": "salle-d-eau-douche",
+          "largeur": 1195,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-d-eau-vasque",
+          "largeur": 1600,
+          "hauteur": 1194
+        },
+        {
+          "fichier": "salle-d-eau-detail",
+          "largeur": 1600,
+          "hauteur": 1194
         }
       ],
       "equipements": [
-        "Chauffage",
-        "Gel douche",
-        "Sèche-cheveux"
-      ]
-    },
-    {
-      "piece": "Autres photos",
-      "photos": [
-        {
-          "fichier": "autres-photos-1",
-          "largeur": 1358,
-          "hauteur": 1600
-        }
+        "Douche",
+        "Eau chaude",
+        "Sèche-cheveux",
+        "Shampoing",
+        "Gel douche"
       ]
     }
   ],
@@ -5802,35 +5891,74 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     {
       "piece": "Chambre",
       "lit": "1 lit double",
-      "photo": "chambre-1"
+      "photo": "chambre-lit-et-fauteuil"
     }
   ],
   "description": {
     "intro": [
-      "Profitez d'un bel appartement en souplex, cosy, en plein cœur de ville.",
-      "Idéalement situé en intra-muros, vous pourrez profiter à pied de tous les atouts d'Avignon : restaurants, théâtres, boutiques et monuments."
+      "Le Guillaume Puy est un appartement de charme pour deux, au cœur de l'intra-muros : mur en pierres apparentes, sol en travertin et chambre en souplex, naturellement fraîche l'été.",
+      "À pied : la place des Carmes à 3 min, les Halles à 8 min, le Palais des Papes à 12 min. Idéal pour un séjour en couple."
     ],
     "titre": "Le logement",
-    "texte": "Appartement atypique en souplex, très frais l'été grâce aux murs en pierre.",
+    "texte": "L'appartement accueille 2 personnes. Il est en souplex : le salon et la cuisine donnent sur la rue, la chambre se trouve au niveau inférieur, où l'on descend par un escalier tournant.",
     "listes": [
       {
-        "titre": "À votre disposition",
+        "titre": "Le salon",
         "elements": [
-          "Wifi et télévision",
-          "Machine Nespresso et bouilloire",
-          "Linge de lit, serviettes et peignoirs",
-          "Lit de bébé si besoin"
+          "Mur en pierres apparentes et fenêtre sur la rue",
+          "Canapé, tables basses et TV",
+          "Livres à disposition"
+        ]
+      },
+      {
+        "titre": "La cuisine, ouverte sur le salon",
+        "elements": [
+          "Plaque de cuisson, four, hotte, réfrigérateur et congélateur",
+          "Machine Nespresso avec café, bouilloire, grille-pain",
+          "Vaisselle, couverts et verres à vin",
+          "Table bistrot pour 2"
+        ]
+      },
+      {
+        "titre": "La chambre, au niveau inférieur",
+        "elements": [
+          "Lit double et lampes de chevet",
+          "Grande armoire avec miroir, tablette murale et fauteuil",
+          "Petite fenêtre en hauteur",
+          "Second escalier, en pierre ancienne"
+        ]
+      },
+      {
+        "titre": "La salle d'eau",
+        "elements": [
+          "Douche en travertin avec pommeau à effet pluie",
+          "Vasque et miroir",
+          "Sèche-cheveux, gel douche et shampoing"
+        ]
+      },
+      {
+        "titre": "Linge et confort",
+        "elements": [
+          "Draps, serviettes et peignoirs fournis",
+          "Wifi et chauffage",
+          "Pas de climatisation : les murs en pierre gardent la fraîcheur l'été, et des ventilateurs sont à votre disposition",
+          "Fer à repasser, lit parapluie sur demande"
         ]
       }
     ],
-    "fin": []
+    "fin": [
+      "L'escalier tournant ne convient pas aux personnes à mobilité réduite.",
+      "Pas de place de stationnement privée : dans les rues voisines, il est payant en semaine."
+    ]
   },
   "equipements": [
     {
       "categorie": "Salle de bain",
       "elements": [
         "Sèche-cheveux",
-        "Gel douche"
+        "Shampoing",
+        "Gel douche",
+        "Eau chaude"
       ]
     },
     {
@@ -5881,18 +6009,29 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
       "categorie": "Cuisine et salle à manger",
       "elements": [
         "Cuisine",
+        "Réfrigérateur",
         "Congélateur",
-        "Bouilloire électrique",
+        "Four",
+        "Plaques de cuisson",
         "Cafetière : machine à expresso",
-        "Verres à vin",
+        "Café",
+        "Bouilloire électrique",
         "Grille-pain",
-        "Café"
+        "Vaisselle et couverts",
+        "Verres à vin",
+        "Table à manger"
       ]
     },
     {
       "categorie": "Caractéristiques de l'emplacement",
       "elements": [
         "Laverie automatique à proximité"
+      ]
+    },
+    {
+      "categorie": "Parking et installations",
+      "elements": [
+        "Stationnement payant dans la rue"
       ]
     },
     {
@@ -5907,7 +6046,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "Lave-linge",
     "Climatisation"
   ],
-  "arrivee": "à partir de 16:00",
+  "arrivee": "entre 16:00 et 20:00",
   "depart": "avant 10:00",
   "annulation": "Annulation gratuite jusqu'à 5 jours avant l'arrivée. Ensuite, 50 % du prix des nuits est remboursé, sauf la première nuit.",
   "numeroEnregistrement": "840072426317U",
@@ -5923,7 +6062,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "Détecteur de fumée installé"
   ],
   "quartier": [
-    "Au cœur d'Avignon intra-muros.",
+    "Le Guillaume Puy se trouve dans l'est de l'intra-muros, à 3 minutes de la place des Carmes. Les Halles, le marché couvert d'Avignon, et les terrasses de la place Pie sont à 8 minutes. La rue des Teinturiers, avec son canal et ses roues à aubes, est à 9 minutes.",
     "L'adresse exacte est communiquée après la réservation."
   ],
   "reservation": "https://chevalier-pms.com/shop/cmxhqgkfd000g08jkurbop5gh#reservation"

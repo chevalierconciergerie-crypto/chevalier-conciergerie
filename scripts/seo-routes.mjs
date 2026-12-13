@@ -947,8 +947,8 @@ const SEO_EN = {
     "An air-conditioned studio in the old town, with a terrace looking towards the Palais des Papes, for two guests.",
   "Le Guillaume Puy — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie":
     "Le Guillaume Puy — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
-  "Un appartement en souplex aux murs de pierre, très frais l'été, au cœur de l'intra-muros d'Avignon, pour deux voyageurs.":
-    "A lower-ground-floor flat with stone walls that stays cool in summer, in the heart of Avignon's walled city, for two guests.",
+  "Un appartement de charme en souplex, aux pierres apparentes et au sol en travertin, au cœur de l'intra-muros d'Avignon, pour deux voyageurs.":
+    "A charming split-level flat with exposed stone and travertine floors, in the heart of Avignon's walled city, for two guests.",
   "L'Écrin — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie":
     "L'Écrin — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
   "Un studio aux poutres apparentes et aux pierres anciennes, à deux pas de la place des Corps Saints, pour deux voyageurs.":
