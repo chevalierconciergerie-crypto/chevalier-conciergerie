@@ -2281,5 +2281,101 @@ export const INFOS_AIRBNB: Record<string, InfosAirbnb> = {
     "lng": 5.2202145
    }
   ]
+ },
+ "le-guillaume-puy": {
+  "airbnb": "1199064805489396374",
+  "position": {
+   "lat": 43.9501,
+   "lng": 4.8142
+  },
+  "repartition": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "coupDeCoeur": false,
+  "pointsForts": [],
+  "trajets": [
+   {
+    "id": "palais",
+    "lieu": {
+     "fr": "Palais des Papes",
+     "en": "Palais des Papes"
+    },
+    "type": "monument",
+    "mode": "pied",
+    "minutes": 12,
+    "km": 0.8,
+    "lat": 43.9507081,
+    "lng": 4.8076851
+   },
+   {
+    "id": "pont",
+    "lieu": {
+     "fr": "Pont d'Avignon",
+     "en": "Pont d'Avignon"
+    },
+    "type": "pont",
+    "mode": "pied",
+    "minutes": 15,
+    "km": 1.1,
+    "lat": 43.9537488,
+    "lng": 4.8050933
+   },
+   {
+    "id": "halles",
+    "lieu": {
+     "fr": "Les Halles d'Avignon",
+     "en": "Les Halles food market"
+    },
+    "type": "marche",
+    "mode": "pied",
+    "minutes": 8,
+    "km": 0.5,
+    "lat": 43.9476394,
+    "lng": 4.810267
+   },
+   {
+    "id": "gare",
+    "lieu": {
+     "fr": "Gare d'Avignon Centre",
+     "en": "Avignon Centre station"
+    },
+    "type": "gare",
+    "mode": "pied",
+    "minutes": 21,
+    "km": 1.5,
+    "lat": 43.941688,
+    "lng": 4.8052782
+   },
+   {
+    "id": "tgv",
+    "lieu": {
+     "fr": "Gare d'Avignon TGV",
+     "en": "Avignon TGV station"
+    },
+    "type": "train",
+    "mode": "voiture",
+    "minutes": 15,
+    "km": 8.2,
+    "lat": 43.9218326,
+    "lng": 4.7857609
+   },
+   {
+    "id": "aeroport",
+    "lieu": {
+     "fr": "Aéroport Marseille Provence",
+     "en": "Marseille Provence Airport"
+    },
+    "type": "avion",
+    "mode": "voiture",
+    "minutes": 59,
+    "km": 83.0,
+    "lat": 43.4434016,
+    "lng": 5.2202145
+   }
+  ]
  }
 };

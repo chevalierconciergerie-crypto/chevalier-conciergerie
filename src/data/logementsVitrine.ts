@@ -5686,6 +5686,247 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "L'adresse exacte est communiquée après la réservation."
   ],
   "reservation": "https://chevalier-pms.com/shop/cmsq3zq2q000004jl7k3hu44z#reservation"
+},
+{
+  "slug": "le-guillaume-puy",
+  "nom": "Le Guillaume Puy",
+  "lieu": "Avignon intra-muros",
+  "type": "Appartement entier",
+  "titrePage": "Le Guillaume Puy — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie",
+  "accroche": "Un appartement en souplex aux murs de pierre, très frais l'été, au cœur de l'intra-muros d'Avignon, pour deux voyageurs.",
+  "details": [
+    "2 voyageurs",
+    "1 chambre",
+    "1 lit",
+    "1 salle de bain"
+  ],
+  "note": {
+    "valeur": "",
+    "avis": 0,
+    "nouveau": true,
+    "categories": []
+  },
+  "photo": {
+    "src": "/logements/le-guillaume-puy/photo-carte.jpg",
+    "largeur": 720,
+    "hauteur": 900,
+    "alt": "Le Guillaume Puy, Avignon"
+  },
+  "mosaique": ["chambre-1", "salon-1", "kitchenette-1", "salon-2", "salle-de-bain-1"],
+  "pieces": [
+    {
+      "piece": "Chambre",
+      "photos": [
+        {
+          "fichier": "chambre-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ],
+      "equipements": [
+        "Lit double",
+        "Chauffage",
+        "Cintres",
+        "Linge de lit",
+        "Espace de rangement pour les vêtements",
+        "Fer à repasser",
+        "Lit parapluie",
+        "Oreillers et couvertures supplémentaires",
+        "Produits de base"
+      ]
+    },
+    {
+      "piece": "Salon",
+      "photos": [
+        {
+          "fichier": "salon-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "salon-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ],
+      "equipements": [
+        "Livres et de quoi lire",
+        "Télévision",
+        "Chauffage"
+      ]
+    },
+    {
+      "piece": "Kitchenette",
+      "photos": [
+        {
+          "fichier": "kitchenette-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ],
+      "equipements": [
+        "Bouilloire électrique",
+        "Cafetière",
+        "Congélateur",
+        "Grille-pain",
+        "Verres à vin"
+      ]
+    },
+    {
+      "piece": "Salle de bain",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ],
+      "equipements": [
+        "Chauffage",
+        "Gel douche",
+        "Sèche-cheveux"
+      ]
+    },
+    {
+      "piece": "Autres photos",
+      "photos": [
+        {
+          "fichier": "autres-photos-1",
+          "largeur": 1358,
+          "hauteur": 1600
+        }
+      ]
+    }
+  ],
+  "couchages": [
+    {
+      "piece": "Chambre",
+      "lit": "1 lit double",
+      "photo": "chambre-1"
+    }
+  ],
+  "description": {
+    "intro": [
+      "Profitez d'un bel appartement en souplex, cosy, en plein cœur de ville.",
+      "Idéalement situé en intra-muros, vous pourrez profiter à pied de tous les atouts d'Avignon : restaurants, théâtres, boutiques et monuments."
+    ],
+    "titre": "Le logement",
+    "texte": "Appartement atypique en souplex, très frais l'été grâce aux murs en pierre.",
+    "listes": [
+      {
+        "titre": "À votre disposition",
+        "elements": [
+          "Wifi et télévision",
+          "Machine Nespresso et bouilloire",
+          "Linge de lit, serviettes et peignoirs",
+          "Lit de bébé si besoin"
+        ]
+      }
+    ],
+    "fin": []
+  },
+  "equipements": [
+    {
+      "categorie": "Salle de bain",
+      "elements": [
+        "Sèche-cheveux",
+        "Gel douche"
+      ]
+    },
+    {
+      "categorie": "Chambre et linge",
+      "elements": [
+        "Produits de base",
+        "Cintres",
+        "Linge de lit",
+        "Oreillers et couvertures supplémentaires",
+        "Fer à repasser",
+        "Espace de rangement pour les vêtements"
+      ]
+    },
+    {
+      "categorie": "Divertissement",
+      "elements": [
+        "Télévision",
+        "Livres et de quoi lire"
+      ]
+    },
+    {
+      "categorie": "Famille",
+      "elements": [
+        "Lit parapluie : disponible sur demande"
+      ]
+    },
+    {
+      "categorie": "Chauffage et climatisation",
+      "elements": [
+        "Ventilateurs portables",
+        "Chauffage radiant"
+      ]
+    },
+    {
+      "categorie": "Sécurité à la maison",
+      "elements": [
+        "Détecteur de fumée",
+        "Trousse de premiers secours"
+      ]
+    },
+    {
+      "categorie": "Internet et bureau",
+      "elements": [
+        "Wifi"
+      ]
+    },
+    {
+      "categorie": "Cuisine et salle à manger",
+      "elements": [
+        "Cuisine",
+        "Congélateur",
+        "Bouilloire électrique",
+        "Cafetière : machine à expresso",
+        "Verres à vin",
+        "Grille-pain",
+        "Café"
+      ]
+    },
+    {
+      "categorie": "Caractéristiques de l'emplacement",
+      "elements": [
+        "Laverie automatique à proximité"
+      ]
+    },
+    {
+      "categorie": "Services",
+      "elements": [
+        "Arrivée autonome",
+        "Boîte à clé sécurisée"
+      ]
+    }
+  ],
+  "nonInclus": [
+    "Lave-linge",
+    "Climatisation"
+  ],
+  "arrivee": "à partir de 16:00",
+  "depart": "avant 10:00",
+  "annulation": "Annulation gratuite jusqu'à 5 jours avant l'arrivée. Ensuite, 50 % du prix des nuits est remboursé, sauf la première nuit.",
+  "numeroEnregistrement": "840072426317U",
+  "reglement": [
+    "Jusqu'à 2 voyageurs",
+    "Pas d'animaux",
+    "Non fumeur (le vapotage et les cigarettes électroniques sont également concernés)",
+    "Pas de fête ni de soirée",
+    "Photographie commerciale autorisée (inclut les tournages à des fins commerciales)"
+  ],
+  "securite": [
+    "Aucune indication de la présence d'un détecteur de monoxyde de carbone",
+    "Détecteur de fumée installé"
+  ],
+  "quartier": [
+    "Au cœur d'Avignon intra-muros.",
+    "L'adresse exacte est communiquée après la réservation."
+  ],
+  "reservation": "https://chevalier-pms.com/shop/cmxhqgkfd000g08jkurbop5gh#reservation"
 }
 ];
 
@@ -5699,7 +5940,7 @@ export const logementParSlug = (slug: string | undefined) => LOGEMENTS_VITRINE.f
 const ORDRE_AFFICHAGE = [
   "le-saint-charles", "l-adresse", "le-vernet", "le-cornue",
   "la-bastide", "la-loge", "le-paul-sain", "le-havre",
-  "le-belvedere", "le-vernet-lumineux", "l-incontournable", "l-intramuros",
+  "le-belvedere", "le-guillaume-puy", "le-vernet-lumineux", "l-incontournable", "l-intramuros",
   "la-coulisse", "le-central", "l-ecrin", "la-scene",
   "le-cocon", "l-epi",
 ];
