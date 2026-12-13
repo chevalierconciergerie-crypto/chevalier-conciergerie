@@ -945,8 +945,8 @@ const SEO_EN = {
     "Le Belvédère des Papes — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
   "Un studio climatisé dans l'intra-muros, avec une terrasse qui donne sur le Palais des Papes, pour deux voyageurs.":
     "An air-conditioned studio in the old town, with a terrace looking towards the Palais des Papes, for two guests.",
-  "Le Guillaume Puy — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie":
-    "Le Guillaume Puy — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
+  "Les Carmes — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie":
+    "Les Carmes — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
   "Un appartement de charme en souplex, aux pierres apparentes et au sol en travertin, au cœur de l'intra-muros d'Avignon, pour deux voyageurs.":
     "A charming split-level flat with exposed stone and travertine floors, in the heart of Avignon's walled city, for two guests.",
   "L'Écrin — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie":

@@ -5689,10 +5689,10 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
 },
 {
   "slug": "le-guillaume-puy",
-  "nom": "Le Guillaume Puy",
+  "nom": "Les Carmes",
   "lieu": "Avignon intra-muros",
   "type": "Appartement entier",
-  "titrePage": "Le Guillaume Puy — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie",
+  "titrePage": "Les Carmes — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie",
   "accroche": "Un appartement de charme en souplex, aux pierres apparentes et au sol en travertin, au cœur de l'intra-muros d'Avignon, pour deux voyageurs.",
   "details": [
     "2 voyageurs",
@@ -5710,7 +5710,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "src": "/logements/le-guillaume-puy/photo-carte.jpg",
     "largeur": 720,
     "hauteur": 900,
-    "alt": "Le salon du Guillaume Puy, avec son mur en pierres apparentes"
+    "alt": "Le salon des Carmes, avec son mur en pierres apparentes"
   },
   "mosaique": [
     "salon-vue-fenetre",
@@ -5896,7 +5896,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
   ],
   "description": {
     "intro": [
-      "Le Guillaume Puy est un appartement de charme pour deux, au cœur de l'intra-muros : mur en pierres apparentes, sol en travertin et chambre en souplex, naturellement fraîche l'été.",
+      "Les Carmes est un appartement de charme pour deux, au cœur de l'intra-muros : mur en pierres apparentes, sol en travertin et chambre en souplex, naturellement fraîche l'été.",
       "À pied : la place des Carmes à 3 min, les Halles à 8 min, le Palais des Papes à 12 min. Idéal pour un séjour en couple."
     ],
     "titre": "Le logement",
@@ -6062,7 +6062,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "Détecteur de fumée installé"
   ],
   "quartier": [
-    "Le Guillaume Puy se trouve dans l'est de l'intra-muros, à 3 minutes de la place des Carmes. Les Halles, le marché couvert d'Avignon, et les terrasses de la place Pie sont à 8 minutes. La rue des Teinturiers, avec son canal et ses roues à aubes, est à 9 minutes.",
+    "Le logement se trouve dans l'est de l'intra-muros, à 3 minutes de la place des Carmes. Les Halles, le marché couvert d'Avignon, et les terrasses de la place Pie sont à 8 minutes. La rue des Teinturiers, avec son canal et ses roues à aubes, est à 9 minutes.",
     "L'adresse exacte est communiquée après la réservation."
   ],
   "reservation": "https://chevalier-pms.com/shop/cmxhqgkfd000g08jkurbop5gh#reservation"
