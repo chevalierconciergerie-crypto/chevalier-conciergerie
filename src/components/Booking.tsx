@@ -37,8 +37,8 @@ const Booking = () => {
                     <p className="font-sans text-muted-foreground text-sm mb-2">
                       Du lundi au samedi, 9h - 19h
                     </p>
-                    <a href="https://wa.me/33651873736" className="font-sans text-gold font-medium hover:underline">
-                      +33 6 51 87 37 36
+                    <a href="tel:+33783198341" className="font-sans text-gold font-medium hover:underline">
+                      +33 7 83 19 83 41
                     </a>
                   </div>
                 </div>

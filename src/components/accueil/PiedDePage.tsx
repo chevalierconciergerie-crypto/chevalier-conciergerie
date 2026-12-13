@@ -78,7 +78,7 @@ const PiedDePage = () => {
           {t("Conciergerie et sous-location de meublés de tourisme à Avignon, Villeneuve-lès-Avignon et Les Angles.")}
         </p>
         <div className="chv-pied__contact">
-          <a href={TELEPHONE.lien} target="_blank" rel="noopener">WhatsApp {TELEPHONE.international}</a>
+          <a href={TELEPHONE.lien}>{TELEPHONE.international}</a>
           <a href={COURRIEL.lien}>{COURRIEL.affiche}</a>
           <address>{LEGAL.adresse}</address>
         </div>

@@ -942,6 +942,7 @@ export const EN: Record<string, string> = {
   "Dates, prix et paiement sécurisé à l'étape suivante.": "Dates, price and secure payment on the next step.",
   "Une question avant de réserver ?": "A question before booking?",
   "Écrivez-nous sur WhatsApp": "Message us on WhatsApp",
+  "ou appelez le": "or call",
   "Annulation gratuite": "Free cancellation",
   "commentaire": "review",
   "Appartement": "Flat",

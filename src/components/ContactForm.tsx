@@ -9,7 +9,7 @@ import { track } from "@vercel/analytics";
 import { useToast } from "@/hooks/use-toast";
 
 const EMAIL = "contact@chevalier-conciergerie.com";
-const TEL = "+33651873736";
+const TEL = "+33783198341";
 
 const ContactForm = () => {
   const { toast } = useToast();

@@ -86,7 +86,7 @@ const LocalSeoPage = ({
     "name": `Chevalier Conciergerie - ${city}`,
     "description": metaDescription,
     "url": `https://chevalier-conciergerie.com/${slug}`,
-    "telephone": "+33651873736",
+    "telephone": "+33783198341",
     "email": "contact@chevalier-conciergerie.com",
     "address": {
       "@type": "PostalAddress",

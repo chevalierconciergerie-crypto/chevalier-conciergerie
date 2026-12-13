@@ -96,7 +96,7 @@ export function CarteReservation({ logement: l }: { logement: LogementVitrine })
   );
 }
 
-/** Sous la carte : une question, sur WhatsApp. */
+/** Sous la carte : une question, sur WhatsApp ou par téléphone. */
 export function QuestionHote({ logement }: { logement: LogementVitrine }) {
   const t = useT();
   return (
@@ -104,8 +104,9 @@ export function QuestionHote({ logement }: { logement: LogementVitrine }) {
       {t("Une question avant de réserver ?")}
       <br />
       <a href={lienWhatsApp(`${t("Bonjour, j'ai une question sur le logement")} ${logement.nom}.`)} target="_blank" rel="noopener">
-        {t("Écrivez-nous sur WhatsApp")} · {TELEPHONE.affiche}
-      </a>
+        {t("Écrivez-nous sur WhatsApp")}
+      </a>{" "}
+      {t("ou appelez le")} <a href={TELEPHONE.lien}>{TELEPHONE.affiche}</a>
     </p>
   );
 }

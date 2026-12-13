@@ -24,7 +24,7 @@ export const SOCIETE = {
   rcs: "Nîmes",
   ape: "6820A",
   adresse: "5 Lotissement Les Cades, 30400 Villeneuve-lès-Avignon, France",
-  telephone: "+33 6 51 87 37 36",
+  telephone: "+33 7 83 19 83 41",
   courriel: "contact@chevalier-conciergerie.com",
   directeur: "Victor Chevalier, président",
 };
@@ -53,7 +53,7 @@ export const MENTIONS_LEGALES = {
             ["TVA intracommunautaire", S.tva],
             ["Code APE", `${S.ape} (location de logements)`],
             ["Siège social", S.adresse],
-            ["WhatsApp", S.telephone],
+            ["Téléphone", S.telephone],
             ["Courriel", S.courriel],
             ["Directeur de la publication", S.directeur],
           ],

@@ -194,10 +194,10 @@ export default function FormulaireEstimation() {
         <div className="chv-formulaire chv-formulaire--merci">
           <span className="chv-merci__icone" aria-hidden="true"><Check size={30} strokeWidth={2.2} /></span>
           <h2>Merci, votre demande est bien arrivée.</h2>
-          <p>Nous étudions votre logement et revenons vers vous sous 48 h. Pour aller plus vite, écrivez-nous sur WhatsApp.</p>
+          <p>Nous étudions votre logement et revenons vers vous sous 48 h. Pour aller plus vite, appelez-nous.</p>
           <div className="chv-merci__actions">
-            <a href={TELEPHONE.lien} target="_blank" rel="noopener" className="chv-pastille chv-pastille--grand">
-              WhatsApp · {TELEPHONE.affiche}
+            <a href={TELEPHONE.lien} className="chv-pastille chv-pastille--grand">
+              Appeler le {TELEPHONE.affiche}
             </a>
             <Link to="/" className="chv-lien-retour">Retour à l'accueil</Link>
           </div>
@@ -340,7 +340,7 @@ export default function FormulaireEstimation() {
             <p className="chv-formulaire__message" role="alert">
               {message}
               {etat === "erreur" && (
-                <> Vous pouvez aussi nous écrire à <a href={COURRIEL.lien}>{COURRIEL.affiche}</a> ou sur WhatsApp au <a href={TELEPHONE.lien} target="_blank" rel="noopener">{TELEPHONE.affiche}</a>.</>
+                <> Vous pouvez aussi nous écrire à <a href={COURRIEL.lien}>{COURRIEL.affiche}</a> ou nous appeler au <a href={TELEPHONE.lien}>{TELEPHONE.affiche}</a>.</>
               )}
             </p>
           )}
