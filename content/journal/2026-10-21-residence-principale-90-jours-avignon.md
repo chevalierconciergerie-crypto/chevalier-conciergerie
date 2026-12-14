@@ -67,7 +67,7 @@ Si vous confiez votre logement à une conciergerie, le plafond devient un param�
 
 - **Un décompte unique** de toutes les réservations, quelle que soit la plateforme d'origine.
 - **Un blocage du calendrier** fixé avant le plafond, avec une marge décidée avec vous.
-- **Un arbitrage sur les dates.** Avec 90 jours seulement, chaque jour compte. Il est souvent plus judicieux de réserver vos jours aux périodes les plus demandées, comme [le Festival d'Avignon](/blog/festival-avignon-louer-son-bien-en-juillet), plutôt que de les consommer en début d'année.
+- **Un arbitrage sur les dates.** Avec 90 jours seulement, chaque jour compte. Il est souvent plus judicieux de réserver vos jours aux périodes les plus demandées, comme [le Festival d'Avignon, du 3 au 24 juillet en 2027](/blog/festival-avignon-2027-dates-location), plutôt que de les consommer en début d'année.
 - **Un historique conservé**, prêt à être transmis si la mairie demande le nombre de jours loués.
 
 La taxe de séjour reste à part : elle est collectée auprès du voyageur puis reversée à la collectivité. Elle n'entre ni dans vos revenus ni dans le calcul de la commission.

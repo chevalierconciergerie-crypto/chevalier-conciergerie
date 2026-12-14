@@ -2,6 +2,7 @@
 title: "Changement d'usage à Avignon : démarche, délais et pièces à fournir"
 description: "Changement d'usage à Avignon : qui doit le demander, le seuil de 70 nuitées, les pièces du dossier, les délais d'instruction et la durée de l'autorisation."
 date: 2026-10-19
+updated: 2026-12-14
 category: Réglementation
 image: /journal/autorisation-changement-usage-avignon.jpg
 author: Victor Chevalier
@@ -50,7 +51,7 @@ Une fois le dossier déposé, le règlement organise l'instruction en plusieurs 
 - **Vous disposez à votre tour d'un mois** pour fournir les pièces demandées. Sans réponse complète dans ce délai, vous êtes réputé avoir renoncé, et la demande est tacitement rejetée.
 - **En l'absence de décision expresse** à l'issue du délai d'instruction, le demandeur peut se prévaloir d'une autorisation tacite.
 
-La durée exacte du délai d'instruction est fixée par le règlement : demandez-la à la Direction des Permis et Contrôles au moment du dépôt, et comptez dans tous les cas plusieurs semaines. Déposer en mai pour louer en juillet, c'est prendre un risque inutile, surtout si vous visez [le Festival d'Avignon](/blog/festival-avignon-louer-son-bien-en-juillet).
+L'article 8 du règlement fixe le délai d'instruction à **deux mois** à partir d'un dossier complet. Déposer en mai pour louer en juillet, c'est prendre un risque inutile, surtout si vous visez [le Festival d'Avignon](/blog/festival-avignon-louer-son-bien-en-juillet).
 
 Une fois accordée, l'autorisation vaut **trois ans** à compter de sa notification. Elle **n'est pas renouvelable tacitement** : il faut refaire une demande à l'échéance. Elle est **personnelle et non transmissible**, ce qui compte en cas de vente du logement ou de changement d'exploitant. Elle est enfin accordée sous réserve des droits des tiers, notamment du règlement de copropriété.
 

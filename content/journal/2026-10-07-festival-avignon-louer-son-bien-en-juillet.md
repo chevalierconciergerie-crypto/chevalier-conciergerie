@@ -2,6 +2,7 @@
 title: "Festival d'Avignon : louer son bien en juillet"
 description: "Festival d'Avignon : ce qu'un propriétaire doit régler avant juillet, de l'enregistrement au calendrier, au ménage et à la formule de gestion."
 date: 2026-10-07
+updated: 2026-12-14
 category: Avignon
 image: /journal/festival-avignon-louer-son-bien-en-juillet.jpg
 author: Victor Chevalier
@@ -24,7 +25,7 @@ Ce tableau ne dit pas combien vous gagnerez : personne ne peut honnêtement le p
 
 L'édition 2026, la 80e, s'est tenue du **4 au 25 juillet** pour le Festival In comme pour le Off. C'était la deuxième année consécutive où les deux partagent exactement les mêmes dates, après des décennies où ils étaient décalés. Pour un propriétaire, cela a une conséquence simple : la période de forte demande n'est plus étalée sur un mois, elle tient en trois semaines.
 
-Les dates de l'édition suivante ne se déduisent pas de celles-ci : consultez les sites officiels du Festival avant de fixer votre calendrier. Ce qu'il faut retenir, c'est le principe. Les voyageurs qui viennent pour les spectacles réservent en avance, et un logement dont le calendrier n'est ouvert qu'au printemps rate une partie de cette demande.
+L'édition 2027 aura lieu du **3 au 24 juillet 2027**, là encore pour le In comme pour le Off. Notre article sur [les dates du Festival 2027 et l'ouverture du calendrier de location](/blog/festival-avignon-2027-dates-location) donne le planning mois par mois. Les voyageurs qui viennent pour les spectacles réservent en avance, et un logement dont le calendrier n'est ouvert qu'au printemps rate une partie de cette demande.
 
 ## Ce que le Festival change pour un logement à louer
 
@@ -40,7 +41,7 @@ Nous ne publions aucun taux d'occupation moyen pour juillet : il dépend de l'ad
 
 Depuis le **1er janvier 2026**, louer un meublé de tourisme à Avignon suppose une déclaration soumise à enregistrement. Le numéro d'enregistrement à 13 chiffres qui en résulte doit figurer sur l'annonce. Ce n'est pas une formalité propre au Festival : elle s'applique à toute location de courte durée, y compris si vous ne louez qu'en juillet.
 
-Pour tout logement qui n'est pas votre résidence principale, s'ajoute une **autorisation temporaire de changement d'usage**. Pour une résidence principale, la ville a abaissé le plafond de location à **90 jours par année civile**, contre 120 au niveau national. Ces règles sont issues de la délibération du conseil municipal du 22 février 2025 et des informations publiées par la ville ; elles évoluent, et c'est la mairie qui fait foi pour votre situation.
+Pour un logement qui n'est pas votre résidence principale, s'ajoute une **autorisation temporaire de changement d'usage** dès que vous le louez plus de 70 jours par année civile. Pour une résidence principale, la ville a abaissé le plafond de location à **90 jours par année civile**, contre 120 au niveau national. Ces règles sont issues de la délibération du conseil municipal du 22 février 2025 et des informations publiées par la ville ; elles évoluent, et c'est la mairie qui fait foi pour votre situation.
 
 Reste la **taxe de séjour**. Elle est collectée auprès du voyageur puis reversée à la collectivité : ce n'est pas un revenu, et elle ne doit pas figurer dans votre calcul de rentabilité. Nous détaillons les trois démarches dans notre article sur [la déclaration d'une location saisonnière à Avignon](/blog/declarer-location-saisonniere-avignon), et la méthode pour ne pas fausser vos chiffres dans celui sur [la rentabilité réelle](/blog/calculer-rentabilite-reelle-location-courte-duree).
 
@@ -89,7 +90,7 @@ Si vous hésitez encore entre les deux formules, notre comparatif [conciergerie 
 ## Questions fréquentes
 
 **Quand a lieu le Festival d'Avignon ?**
-L'édition 2026 s'est tenue du 4 au 25 juillet, pour le In comme pour le Off. Les dates de l'édition suivante sont publiées par les organisateurs : vérifiez-les sur les sites officiels avant d'ouvrir votre calendrier.
+L'édition 2026 s'est tenue du 4 au 25 juillet, pour le In comme pour le Off. L'édition 2027 se tiendra du 3 au 24 juillet, également pour les deux festivals.
 
 **Dois-je déclarer mon logement si je ne le loue que pendant le Festival ?**
 Oui, le principe est le même : un meublé de tourisme loué à Avignon doit être déclaré et enregistré, quelle que soit la durée de location. Pour une résidence principale, un plafond de 90 jours par année civile s'applique à Avignon. Ces règles évoluant, faites confirmer votre situation par la mairie.
