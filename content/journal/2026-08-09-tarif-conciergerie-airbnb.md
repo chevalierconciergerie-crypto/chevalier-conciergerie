@@ -2,6 +2,7 @@
 title: "Tarif conciergerie Airbnb : 25 % HT, sans commission"
 description: "Tarif conciergerie Airbnb et location saisonnière : 25 % HT du net perçu, sans commission sur la réservation directe. Tableaux de prix détaillés et exemples chiffrés."
 date: 2026-08-09
+updated: 2026-12-16
 category: Conciergerie
 image: /journal/reel-tarif.webp
 author: Victor Chevalier
@@ -81,7 +82,7 @@ Ce qu'il n'y a pas : pas d'abonnement, pas de frais de dossier, pas de frais de 
 
 ## Réservation directe sans commission : ce que ça change sur le net
 
-Sur Airbnb ou Booking, la plateforme prélève sa propre commission (de l'ordre de 15 % côté hôte, davantage côté voyageur) **avant** que notre pourcentage ne s'applique. Sur la **réservation directe**, cette couche disparaît : le voyageur réserve sur le site du logement, nous ne prenons **aucune commission supplémentaire** et notre rémunération reste 25 % HT du net.
+Sur Airbnb ou Booking, la plateforme prélève sa propre commission (sur Airbnb, [15,5 % hors TVA, à la charge du propriétaire depuis le 13 octobre 2026](/blog/commission-airbnb-proprietaire)) **avant** que notre pourcentage ne s'applique. Sur la **réservation directe**, cette couche disparaît : le voyageur réserve sur le site du logement, nous ne prenons **aucune commission supplémentaire** et notre rémunération reste 25 % HT du net.
 
 Le calcul est simple : à prix de nuitée identique, le net qui vous revient est plus élevé en direct qu'en passant par une plateforme. C'est l'intérêt du canal, et c'est pour cela que nous poussons chaque bien à l'avoir en complément des plateformes. Pour la mise en pratique à Avignon, le détail est sur notre [tarif conciergerie Airbnb à Avignon](/conciergerie-avignon). Pour Villeneuve, voir le [tarif conciergerie location saisonnière à Villeneuve-lès-Avignon](/conciergerie-villeneuve-les-avignon). Pour la rive gardoise, la [conciergerie aux Angles](/conciergerie-les-angles) applique la même grille.
 

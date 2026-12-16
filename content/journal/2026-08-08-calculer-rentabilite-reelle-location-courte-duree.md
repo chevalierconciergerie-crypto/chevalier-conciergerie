@@ -13,7 +13,7 @@ keywords: [rentabilité location courte durée Avignon, revenus Airbnb Avignon, 
 | Poste | Location longue durée | Location courte durée |
 |---|---|---|
 | Revenu brut annuel | Loyer × 12 | Nuitées vendues × prix moyen |
-| Commission plateforme | Aucune | À déduire du brut |
+| Commission plateforme | Aucune | À déduire du brut ([15,5 % hors TVA sur Airbnb](/blog/commission-airbnb-proprietaire)) |
 | Ménage et blanchisserie | Aucun | À chaque départ |
 | Charges d'énergie | Souvent au locataire | À votre charge |
 | Vacance locative | Faible | Forte saisonnalité |

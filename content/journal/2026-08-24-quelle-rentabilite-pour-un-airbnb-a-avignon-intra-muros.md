@@ -2,6 +2,7 @@
 title: "Rentabilité Airbnb Avignon intra-muros : studio ou T2"
 description: "Rentabilité d'un Airbnb à Avignon intra-muros, studio ou T2 : estimation chiffrée du revenu net réel, après commissions, ménage, taxe de séjour et impôts. Notre calcul."
 date: 2026-08-24
+updated: 2026-12-16
 category: Rentabilité
 image: /journal/quelle-rentabilite-pour-un-airbnb-a-avignon-intra-muros.jpg
 author: Victor Chevalier
@@ -67,7 +68,7 @@ Ces deux exemples confirment un écart de rentabilité au m² en faveur du studi
 Une location courte durée non déclarée ou mal classée à Avignon peut voir sa rentabilité amputée par une amende ou une requalification fiscale. Avant tout calcul de rentabilité, trois points sont à vérifier :
 
 - **La déclaration en mairie** : tout meublé de tourisme à Avignon doit être déclaré et obtenir un numéro d'enregistrement, affiché sur l'annonce.
-- **Le classement meublé de tourisme** : il conditionne l'abattement fiscal LMNP à 71 % au lieu de 50 % en micro-BIC — un levier de rentabilité souvent ignoré des calculateurs génériques.
+- **Le classement meublé de tourisme** : il conditionne l'abattement fiscal LMNP à 50 % au lieu de 30 % en micro-BIC — un levier de rentabilité souvent ignoré des calculateurs génériques.
 - **Les règles de changement d'usage** : pour une résidence secondaire louée en courte durée intra-muros, des autorisations spécifiques peuvent s'appliquer selon la zone ; un point à vérifier avant de lancer son annonce.
 
 Ces démarches sont intégrées dans notre accompagnement en [conciergerie à Avignon](/conciergerie-avignon), pour éviter qu'un défaut de déclaration ne vienne rogner un rendement par ailleurs correct.

@@ -2,6 +2,7 @@
 title: "Classement meublé de tourisme : étoiles à Avignon"
 description: "Classement meublé de tourisme à Avignon : barème, coût, durée, et l'abattement fiscal qui passe de 30 % à 50 % pour un logement classé. Le vrai calcul de rentabilité."
 date: 2026-08-09
+updated: 2026-12-16
 category: Réglementation
 image: /journal/reel-classement.webp
 author: Victor Chevalier
@@ -104,7 +105,7 @@ Non, il est facultatif. La déclaration en mairie, elle, est obligatoire pour to
 Entre 150 et 300 € TTC pour la visite d'un organisme accrédité, valable cinq ans. Soit 30 à 60 € par an une fois la dépense étalée.
 
 **Quel abattement fiscal pour un meublé de tourisme classé ?**
-50 % en micro-BIC pour un meublé classé, contre 30 % pour un meublé non classé, depuis le 1er janvier 2025. Le plafond de recettes du régime micro-BIC est de 77 700 € pour un meublé classé.
+50 % en micro-BIC pour un meublé classé, contre 30 % pour un meublé non classé, depuis le 1er janvier 2025. Le plafond de recettes du régime micro-BIC est de 83 600 € pour un meublé classé au titre des revenus de 2026 (77 700 € pour ceux de 2025).
 
 **Combien d'étoiles faut-il pour bénéficier de l'abattement de 50 % ?**
 Une seule suffit. L'avantage fiscal est identique de 1 à 5 étoiles : les étoiles supplémentaires jouent sur le prix que vous pouvez demander et sur votre visibilité, pas sur l'impôt.
