@@ -44,3 +44,4 @@ Format : `- slug | photo | page Unsplash | photographe | date`
 - wehost-avis-tarifs-avignon | photo-1640641805484-6527cd03461d | https://unsplash.com/fr/photos/un-pont-qui-se-trouve-au-dessus-dun-plan-deau-vthDXddN-OU | Q | 2026-12-11
 - festival-avignon-2027-dates-location | photo-1748382431001-7a51be98eece | https://unsplash.com/fr/photos/les-details-architecturaux-dun-grand-batiment-historique-se-dressent-kN5nr2ymy_0 | Ryan Klaus | 2026-12-14
 - commission-airbnb-proprietaire | photo-1743487014165-c26c868b8186 | https://unsplash.com/fr/photos/cle-de-main-avec-breloque-de-maison-et-portefeuille-kGE6fLbfKys | Jakub Żerdzicki | 2026-12-16
+- copropriete-interdire-airbnb | photo-1797397727622-136ede1034e1 | https://unsplash.com/fr/photos/escalier-courbe-en-bois-dans-un-batiment-historique-yNjpi0htxAM | Andreas Andreas Conrad | 2026-12-18

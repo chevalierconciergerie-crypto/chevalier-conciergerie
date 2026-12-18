@@ -93,7 +93,7 @@ Certains profils doivent s'y prendre plus tôt que les autres :
 
 - **Les propriétaires de plusieurs logements**, à cause du plafond de deux autorisations par personne.
 - **Les sociétés**, puisque la limite s'applique aussi aux personnes morales et que la demande doit être portée par un représentant habilité.
-- **Les logements en copropriété**, car une attestation sur l'honneur inexacte expose à des sanctions pénales, et un règlement de copropriété restrictif peut fermer la porte à la location courte durée.
+- **Les logements en copropriété**, car une attestation sur l'honneur inexacte expose à des sanctions pénales, et un règlement de copropriété restrictif peut fermer la porte à la location courte durée (voir [ce qu'une copropriété peut interdire](/blog/copropriete-interdire-airbnb)).
 - **Les logements mal classés au diagnostic énergétique**, qui doivent d'abord traiter la question des travaux.
 
 Le règlement rappelle les sanctions encourues : une amende civile par local transformé sans autorisation, avec possibilité d'un retour forcé à l'habitation sous astreinte, et des peines pénales en cas de fausse déclaration.

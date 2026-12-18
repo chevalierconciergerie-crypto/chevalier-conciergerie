@@ -68,7 +68,7 @@ Ces points se règlent avant l'été, pas pendant. Une liste simple, à parcouri
 - **Linge en quantité suffisante**, pour absorber des rotations rapprochées sans dépendre d'une seule lessive.
 - **Fraîcheur du logement**, car les voyageurs jugent vite un appartement qui chauffe en plein été : ventilation, volets, éventuellement climatisation si l'immeuble l'autorise.
 - **Accès clairs**, avec des consignes d'arrivée autonome lisibles, parce que beaucoup de voyageurs arrivent après un spectacle.
-- **Voisinage et règlement de copropriété**, à relire avant toute location de courte durée, car le bruit est la première source de litiges.
+- **Voisinage et règlement de copropriété**, à relire avant toute location de courte durée (une [copropriété peut interdire les meublés de tourisme](/blog/copropriete-interdire-airbnb) à certaines conditions), car le bruit est la première source de litiges.
 - **Équipements en état**, en vérifiant ce qui peut tomber en panne en pleine période : plaques, réfrigérateur, serrure, connexion internet.
 
 Rien de tout cela n'est propre à Avignon, mais c'est en juillet que les défauts coûtent le plus cher : un avis moyen laissé pendant le Festival reste visible toute l'année.
