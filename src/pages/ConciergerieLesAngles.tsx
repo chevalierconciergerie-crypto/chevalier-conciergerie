@@ -1,4 +1,5 @@
 import LocalSeoPage from "./LocalSeoPage";
+import { LOGEMENTS_VILLENEUVE } from "@/data/logementsVitrine";
 import heroImage from "@/assets/seo-les-angles.jpg";
 
 const ConciergerieLesAngles = () => (
@@ -19,7 +20,7 @@ const ConciergerieLesAngles = () => (
         "Le marché de la location saisonnière aux Angles connaît une croissance régulière, porté par l'attractivité de la région et la saturation progressive du centre d'Avignon. Une opportunité pour les propriétaires de valoriser leur patrimoine immobilier.",
       ],
     }}
-    logementEnTete="la-bastide"
+    logementEnTete={LOGEMENTS_VILLENEUVE}
     stats={{
       avgNightPrice: "105€",
       occupancyRate: "68%",

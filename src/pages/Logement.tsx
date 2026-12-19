@@ -260,14 +260,14 @@ function Fiche({ l }: { l: LogementVitrine }) {
 
   const chemin = `/logements/${l.slug}`;
   const canonique = `${SITE}${langue === "en" ? `/en${chemin}` : chemin}`;
-  const titre = l.titrePage ?? `${l.nom} — ${t("Appartement à Avignon intra-muros")} | ${t("Réservation directe")} | Chevalier Conciergerie`;
+  const titre = l.titrePage ? t(l.titrePage) : `${l.nom} — ${t("Appartement à Avignon intra-muros")} | ${t("Réservation directe")} | Chevalier Conciergerie`;
 
   return (
     <>
       <Helmet>
         <title>{titre}</title>
         <meta name="description" content={t(l.accroche)} />
-        <meta property="og:title" content={`${l.nom} — ${t("Appartement à Avignon intra-muros")}`} />
+        <meta property="og:title" content={titre.split(" | ")[0]} />
         <meta property="og:description" content={t(l.accroche)} />
         <meta property="og:type" content="website" />
         <meta property="og:image" content={`${SITE}${photoPleine(l.slug, l.mosaique[0])}`} />

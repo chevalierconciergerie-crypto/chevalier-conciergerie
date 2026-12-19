@@ -941,6 +941,23 @@ const SEO_EN = {
     "Le Paul-Saïn — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
   "Un appartement de deux chambres climatisées entre les Halles et la place des Carmes, à huit minutes à pied du Palais des Papes, pour quatre voyageurs.":
     "A flat with two air-conditioned bedrooms between Les Halles and Place des Carmes, an eight-minute walk from the Palais des Papes, for four guests.",
+  // Logements de Villeneuve-lès-Avignon ajoutés le 19 déc. 2026
+  "Andaon — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
+    "Andaon — House in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
+  "La Canopée — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
+    "La Canopée — Flat in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
+  "Le Logis — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
+    "Le Logis — House in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
+  "L'Alcôve — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
+    "L'Alcôve — Flat in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
+  "Une maison climatisée de 160 m² avec trois suites, une cheminée, des terrasses face au fort Saint-André et une piscine ouverte l'été, pour six voyageurs.":
+    "An air-conditioned 160 m² house with three en-suite bedrooms, a fireplace, terraces facing Fort Saint-André and a pool open in summer, for six guests.",
+  "Un cocon pour deux ouvert sur les arbres : sauna, jacuzzi privatif sur la terrasse, balcon face au fort Saint-André et piscine partagée l'été.":
+    "A cosy retreat for two, open to the trees: sauna, private hot tub on the terrace, balcony facing Fort Saint-André and a shared pool in summer.",
+  "Une maison de village médiévale, pierres et poutres apparentes, cheminée ancienne et cuisine avec vue sur le fort Saint-André, pour quatre voyageurs.":
+    "A medieval village house with exposed stone and beams, an old fireplace and a kitchen looking out on Fort Saint-André, for four guests.",
+  "Un studio voûté au cachet médiéval, avec un lit de 180 cm et une petite terrasse avec vue, caché au cœur de Villeneuve-lès-Avignon, pour deux voyageurs.":
+    "A vaulted studio with medieval character, a 180 cm bed and a small terrace with a view, tucked away in the heart of Villeneuve-lès-Avignon, for two guests.",
   "Le Belvédère des Papes — Appartement à Avignon intra-muros | Réservation directe | Chevalier Conciergerie":
     "Le Belvédère des Papes — Flat in Avignon's old town | Direct booking | Chevalier Conciergerie",
   "Un studio climatisé dans l'intra-muros, avec une terrasse qui donne sur le Palais des Papes, pour deux voyageurs.":

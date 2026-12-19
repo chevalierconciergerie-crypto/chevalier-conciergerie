@@ -6066,6 +6066,2120 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "L'adresse exacte est communiquée après la réservation."
   ],
   "reservation": "https://chevalier-pms.com/shop/cmxhqgkfd000g08jkurbop5gh#reservation"
+},
+{
+  "slug": "andaon",
+  "nom": "Andaon",
+  "lieu": "Villeneuve-lès-Avignon",
+  "type": "Maison entière",
+  "titrePage": "Andaon — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
+  "accroche": "Une maison climatisée de 160 m² avec trois suites, une cheminée, des terrasses face au fort Saint-André et une piscine ouverte l'été, pour six voyageurs.",
+  "details": [
+    "6 voyageurs",
+    "3 chambres",
+    "3 lits",
+    "3 salles de bain"
+  ],
+  "note": {
+    "valeur": "5,00",
+    "avis": 53,
+    "nouveau": false,
+    "categories": [
+      {
+        "nom": "Propreté",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Précision",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Arrivée",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Communication",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Emplacement",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Qualité-prix",
+        "valeur": "4,9"
+      }
+    ]
+  },
+  "photo": {
+    "src": "/logements/andaon/photo-carte.jpg",
+    "largeur": 720,
+    "hauteur": 900,
+    "alt": "Andaon, Villeneuve-lès-Avignon"
+  },
+  "mosaique": [
+    "salon-4",
+    "terrasses-4",
+    "cuisine-2",
+    "chambre-3-3",
+    "chambre-1-1"
+  ],
+  "pieces": [
+    {
+      "piece": "Salon",
+      "photos": [
+        {
+          "fichier": "salon-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-3",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salon-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-5",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-6",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-7",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salon-8",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-9",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-10",
+          "largeur": 1067,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Cuisine",
+      "photos": [
+        {
+          "fichier": "cuisine-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ]
+    },
+    {
+      "piece": "Espace repas",
+      "photos": [
+        {
+          "fichier": "espace-repas-1",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "espace-repas-2",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "espace-repas-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ]
+    },
+    {
+      "piece": "Chambre 1",
+      "photos": [
+        {
+          "fichier": "chambre-1-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-1-2",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "chambre-1-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ],
+      "equipements": [
+        "Lit king size"
+      ]
+    },
+    {
+      "piece": "Chambre 2",
+      "photos": [
+        {
+          "fichier": "chambre-2-1",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "chambre-2-2",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "chambre-2-3",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "chambre-2-4",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "chambre-2-5",
+          "largeur": 1067,
+          "hauteur": 1600
+        }
+      ],
+      "equipements": [
+        "Lit queen size"
+      ]
+    },
+    {
+      "piece": "Chambre 3",
+      "photos": [
+        {
+          "fichier": "chambre-3-1",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "chambre-3-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-3-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-3-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-3-5",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ],
+      "equipements": [
+        "Lit king size"
+      ]
+    },
+    {
+      "piece": "Salle de bain 1",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-1-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salle-de-bain-1-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salle-de-bain-1-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salle-de-bain-1-4",
+          "largeur": 1064,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Salle de bain 2",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-2-1",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-2-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salle-de-bain-2-3",
+          "largeur": 1067,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Salle de bain 3",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-3-1",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-3-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salle-de-bain-3-3",
+          "largeur": 1067,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Terrasses",
+      "photos": [
+        {
+          "fichier": "terrasses-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "terrasses-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "terrasses-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "terrasses-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "terrasses-5",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "terrasses-6",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ]
+    },
+    {
+      "piece": "Piscine",
+      "photos": [
+        {
+          "fichier": "piscine-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "piscine-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "piscine-3",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "piscine-4",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "piscine-5",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    },
+    {
+      "piece": "Autres photos",
+      "photos": [
+        {
+          "fichier": "autres-photos-1",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "autres-photos-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "autres-photos-4",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-5",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-6",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-7",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-8",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "autres-photos-9",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-10",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-11",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-12",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "autres-photos-13",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-14",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "autres-photos-15",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "autres-photos-16",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    }
+  ],
+  "couchages": [
+    {
+      "piece": "Chambre 1",
+      "lit": "1 lit king size",
+      "photo": "chambre-1-1"
+    },
+    {
+      "piece": "Chambre 2",
+      "lit": "1 lit queen size",
+      "photo": "chambre-2-1"
+    },
+    {
+      "piece": "Chambre 3",
+      "lit": "1 lit king size",
+      "photo": "chambre-3-1"
+    }
+  ],
+  "description": {
+    "intro": [
+      "Au cœur du centre historique de Villeneuve-lès-Avignon, cette maison de village de 160 m² réunit un salon avec cheminée, une cuisine haut de gamme, une salle à manger et trois suites, chacune avec sa salle de bains.",
+      "Dehors, plusieurs terrasses avec salons de jardin regardent le fort Saint-André. La piscine au sel, partagée avec La Canopée, est ouverte l'été.",
+      "Idéal pour une famille ou des amis, jusqu'à 6 voyageurs."
+    ],
+    "titre": "Le logement",
+    "texte": "On entre dans un hall qui mène d'un côté au salon, avec sa cheminée et son accès à la terrasse, de l'autre à la cuisine et à la salle à manger. Deux suites sont à l'étage, la troisième au niveau inférieur, sous les voûtes de pierre. Toute la maison est climatisée.",
+    "listes": [
+      {
+        "titre": "Couchage",
+        "elements": [
+          "À l'étage : une suite avec un lit de 180 cm et une baignoire",
+          "À l'étage : une suite avec un lit de 160 cm et une douche",
+          "Au niveau inférieur : une suite voûtée avec un lit de 180 cm et une douche"
+        ]
+      },
+      {
+        "titre": "Cuisine équipée",
+        "elements": [
+          "Plaques de cuisson et four",
+          "Lave-vaisselle",
+          "Réfrigérateur et congélateur",
+          "Micro-ondes",
+          "Machine Nespresso, bouilloire et grille-pain",
+          "Café, thé, sucre et épicerie de base à l'arrivée"
+        ]
+      },
+      {
+        "titre": "Linge de maison fourni",
+        "elements": [
+          "Draps et serviettes de toilette",
+          "Draps de bain",
+          "Produits de toilette"
+        ]
+      },
+      {
+        "titre": "Équipements",
+        "elements": [
+          "Climatisation",
+          "Cheminée",
+          "Wifi et télévision",
+          "Espace de travail",
+          "Lave-linge et sèche-linge"
+        ]
+      },
+      {
+        "titre": "Extérieur",
+        "elements": [
+          "Terrasses avec salons de jardin",
+          "Jardin et chaises longues",
+          "Piscine au sel non chauffée, partagée avec La Canopée, ouverte l'été"
+        ]
+      }
+    ],
+    "fin": []
+  },
+  "equipements": [
+    {
+      "categorie": "Vues panoramiques",
+      "elements": [
+        "Vue panoramique sur la ville",
+        "Vue sur le jardin",
+        "Vue sur la montagne"
+      ]
+    },
+    {
+      "categorie": "Salle de bain",
+      "elements": [
+        "Baignoire",
+        "Sèche-cheveux",
+        "Produits de nettoyage",
+        "Shampoing",
+        "Savon pour le corps",
+        "Eau chaude",
+        "Gel douche"
+      ]
+    },
+    {
+      "categorie": "Chambre et linge",
+      "elements": [
+        "Lave-linge",
+        "Sèche-linge",
+        "Produits de base",
+        "Cintres",
+        "Linge de lit",
+        "Oreillers et couvertures supplémentaires",
+        "Stores ou rideaux occultants",
+        "Fer à repasser",
+        "Étendoir à linge",
+        "Espace de rangement pour les vêtements : placard, armoire et commode"
+      ]
+    },
+    {
+      "categorie": "Divertissement",
+      "elements": [
+        "Télévision"
+      ]
+    },
+    {
+      "categorie": "Chauffage et climatisation",
+      "elements": [
+        "Climatisation centrale",
+        "Cheminée ou poêle (intérieur) : à bois",
+        "Chauffage central"
+      ]
+    },
+    {
+      "categorie": "Sécurité à la maison",
+      "elements": [
+        "Détecteur de fumée"
+      ]
+    },
+    {
+      "categorie": "Internet et bureau",
+      "elements": [
+        "Wifi",
+        "Espace de travail dédié"
+      ]
+    },
+    {
+      "categorie": "Cuisine et salle à manger",
+      "elements": [
+        "Cuisine",
+        "Réfrigérateur",
+        "Four à micro-ondes",
+        "Tout le nécessaire pour cuisiner",
+        "Vaisselle et couverts",
+        "Congélateur",
+        "Lave-vaisselle",
+        "Four en acier inoxydable",
+        "Bouilloire électrique",
+        "Cafetière : Nespresso",
+        "Verres à vin",
+        "Grille-pain",
+        "Plaques de cuisson",
+        "Blender",
+        "Table à manger",
+        "Café"
+      ]
+    },
+    {
+      "categorie": "Caractéristiques de l'emplacement",
+      "elements": [
+        "Entrée privée",
+        "Laverie automatique à proximité"
+      ]
+    },
+    {
+      "categorie": "Extérieur",
+      "elements": [
+        "Privé : patio ou balcon",
+        "Arrière-cour privée – Clôture intégrale",
+        "Mobilier d'extérieur",
+        "Espace repas en plein air",
+        "Chaises longues"
+      ]
+    },
+    {
+      "categorie": "Parking et installations",
+      "elements": [
+        "Stationnement gratuit dans la rue",
+        "Piscine extérieure partagée, ouverte l'été"
+      ]
+    },
+    {
+      "categorie": "Services",
+      "elements": [
+        "Arrivée autonome",
+        "Boîte à clé sécurisée"
+      ]
+    }
+  ],
+  "nonInclus": [],
+  "arrivee": "à partir de 16:00",
+  "depart": "avant 10:00",
+  "annulation": "Annulation gratuite jusqu'à 5 jours avant l'arrivée. Ensuite, 50 % du prix des nuits est remboursé, sauf la première nuit.",
+  "numeroEnregistrement": "",
+  "reglement": [
+    "Jusqu'à 6 voyageurs",
+    "Pas d'animaux",
+    "Non fumeur (le vapotage et les cigarettes électroniques sont également concernés)",
+    "Calme à respecter de 22:00 à 09:00",
+    "Pas de fête ni de soirée"
+  ],
+  "securite": [
+    "Piscine/jacuzzi sans clôture ni verrou",
+    "Aucun détecteur de monoxyde de carbone",
+    "Détecteur de fumée installé",
+    "Certains espaces sont partagés",
+    "Le logement comprend des marches ou escaliers",
+    "Pas d'espace de stationnement sur place"
+  ],
+  "quartier": [
+    "Dans le centre historique médiéval de Villeneuve-lès-Avignon, face à la colline des Mourgues. La Chartreuse, l'abbaye Saint-André et ses jardins, la tour Philippe-le-Bel et le musée Pierre-de-Luxembourg sont tout proches, les commerces et les restaurants à quelques minutes à pied.",
+    "Le marché provençal se tient le jeudi matin place Charles-David, la brocante le samedi matin. Avignon et le Palais des Papes sont juste de l'autre côté du Rhône.",
+    "Stationnement gratuit dans la rue et sur le petit parking en face de l'entrée.",
+    "L'adresse exacte est communiquée après la réservation."
+  ],
+  "reservation": "https://chevalier-pms.com/shop/cmxnpnwjt001h08jwfefj6nyi#reservation"
+},
+{
+  "slug": "la-canopee",
+  "nom": "La Canopée",
+  "lieu": "Villeneuve-lès-Avignon",
+  "type": "Appartement entier",
+  "titrePage": "La Canopée — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
+  "accroche": "Un cocon pour deux ouvert sur les arbres : sauna, jacuzzi privatif sur la terrasse, balcon face au fort Saint-André et piscine partagée l'été.",
+  "details": [
+    "2 voyageurs",
+    "1 chambre",
+    "1 lit",
+    "1 salle de bain"
+  ],
+  "note": {
+    "valeur": "4,94",
+    "avis": 87,
+    "nouveau": false,
+    "categories": [
+      {
+        "nom": "Propreté",
+        "valeur": "4,8"
+      },
+      {
+        "nom": "Précision",
+        "valeur": "4,9"
+      },
+      {
+        "nom": "Arrivée",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Communication",
+        "valeur": "4,9"
+      },
+      {
+        "nom": "Emplacement",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Qualité-prix",
+        "valeur": "4,7"
+      }
+    ]
+  },
+  "photo": {
+    "src": "/logements/la-canopee/photo-carte.jpg",
+    "largeur": 720,
+    "hauteur": 900,
+    "alt": "La Canopée, Villeneuve-lès-Avignon"
+  },
+  "mosaique": [
+    "jacuzzi-5",
+    "cuisine-5",
+    "cuisine-4",
+    "chambre-1",
+    "jacuzzi-7"
+  ],
+  "pieces": [
+    {
+      "piece": "Salon",
+      "photos": [
+        {
+          "fichier": "salon-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-3",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salon-4",
+          "largeur": 1600,
+          "hauteur": 1259
+        },
+        {
+          "fichier": "salon-5",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-6",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salon-7",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-8",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ]
+    },
+    {
+      "piece": "Cuisine",
+      "photos": [
+        {
+          "fichier": "cuisine-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-5",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-6",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ]
+    },
+    {
+      "piece": "Chambre",
+      "photos": [
+        {
+          "fichier": "chambre-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ],
+      "equipements": [
+        "Lit queen size"
+      ]
+    },
+    {
+      "piece": "Salle de bain",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-1",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-2",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-3",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-4",
+          "largeur": 1067,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Patio",
+      "photos": [
+        {
+          "fichier": "patio-1",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "patio-2",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "patio-3",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "patio-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "patio-5",
+          "largeur": 1067,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Extérieur",
+      "photos": [
+        {
+          "fichier": "exterieur-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "exterieur-2",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "exterieur-3",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "exterieur-4",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "exterieur-5",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "exterieur-6",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "exterieur-7",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    },
+    {
+      "piece": "Piscine",
+      "photos": [
+        {
+          "fichier": "piscine-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "piscine-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "piscine-3",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "piscine-4",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "piscine-5",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "piscine-6",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "piscine-7",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "piscine-8",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    },
+    {
+      "piece": "Jacuzzi",
+      "photos": [
+        {
+          "fichier": "jacuzzi-1",
+          "largeur": 1600,
+          "hauteur": 1066
+        },
+        {
+          "fichier": "jacuzzi-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "jacuzzi-3",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "jacuzzi-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "jacuzzi-5",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "jacuzzi-6",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "jacuzzi-7",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "jacuzzi-8",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "jacuzzi-9",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "jacuzzi-10",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ]
+    },
+    {
+      "piece": "Autres photos",
+      "photos": [
+        {
+          "fichier": "autres-photos-1",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "autres-photos-3",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-4",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-5",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-6",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "autres-photos-7",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-8",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-9",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "autres-photos-10",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "autres-photos-11",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    }
+  ],
+  "couchages": [
+    {
+      "piece": "Chambre",
+      "lit": "1 lit queen size",
+      "photo": "chambre-1"
+    }
+  ],
+  "description": {
+    "intro": [
+      "En plein centre historique de Villeneuve-lès-Avignon, cet appartement contemporain s'ouvre sur les arbres par de larges baies vitrées, avec une vue dégagée sur le fort Saint-André.",
+      "Pour se détendre : un sauna à l'intérieur, un jacuzzi privatif sur la terrasse, disponible toute l'année, et la piscine au sel partagée avec Andaon, ouverte l'été.",
+      "Pensé pour deux voyageurs."
+    ],
+    "titre": "Le logement",
+    "texte": "La pièce à vivre réunit un salon confortable et une cuisine haut de gamme. Le balcon, avec sa table et ses chaises, longe le séjour. La chambre a un lit de 160 cm, la salle d'eau une douche à l'italienne. L'appartement est climatisé.",
+    "listes": [
+      {
+        "titre": "Couchage",
+        "elements": [
+          "1 lit 160 cm",
+          "Peignoirs fournis"
+        ]
+      },
+      {
+        "titre": "Cuisine équipée",
+        "elements": [
+          "Plaques de cuisson et four",
+          "Lave-vaisselle",
+          "Réfrigérateur et congélateur",
+          "Micro-ondes",
+          "Machine Nespresso, bouilloire et grille-pain",
+          "Café, thé, sucre et épicerie de base à l'arrivée"
+        ]
+      },
+      {
+        "titre": "Bien-être",
+        "elements": [
+          "Sauna privé, dans l'appartement",
+          "Jacuzzi privé sur la terrasse, toute l'année",
+          "Piscine au sel non chauffée, partagée avec Andaon, ouverte l'été"
+        ]
+      },
+      {
+        "titre": "Linge de maison fourni",
+        "elements": [
+          "Draps et serviettes de toilette",
+          "Draps de bain",
+          "Produits de toilette"
+        ]
+      },
+      {
+        "titre": "Équipements",
+        "elements": [
+          "Climatisation",
+          "Wifi rapide et espace de travail",
+          "Livres et de quoi lire"
+        ]
+      }
+    ],
+    "fin": []
+  },
+  "equipements": [
+    {
+      "categorie": "Vues panoramiques",
+      "elements": [
+        "Vue panoramique sur la ville",
+        "Vue sur la montagne"
+      ]
+    },
+    {
+      "categorie": "Salle de bain",
+      "elements": [
+        "Sèche-cheveux",
+        "Produits de nettoyage",
+        "Shampoing",
+        "Savon pour le corps",
+        "Eau chaude",
+        "Gel douche"
+      ]
+    },
+    {
+      "categorie": "Chambre et linge",
+      "elements": [
+        "Produits de base",
+        "Cintres",
+        "Linge de lit",
+        "Oreillers et couvertures supplémentaires",
+        "Stores ou rideaux occultants",
+        "Fer à repasser",
+        "Espace de rangement pour les vêtements : dressing, placard, armoire et commode"
+      ]
+    },
+    {
+      "categorie": "Divertissement",
+      "elements": [
+        "Livres et de quoi lire"
+      ]
+    },
+    {
+      "categorie": "Chauffage et climatisation",
+      "elements": [
+        "Climatisation centrale",
+        "Chauffage central"
+      ]
+    },
+    {
+      "categorie": "Sécurité à la maison",
+      "elements": [
+        "Détecteur de fumée"
+      ]
+    },
+    {
+      "categorie": "Internet et bureau",
+      "elements": [
+        "Wifi rapide (412 Mbit/s)",
+        "Espace de travail dédié",
+        "Routeur wifi portable"
+      ]
+    },
+    {
+      "categorie": "Cuisine et salle à manger",
+      "elements": [
+        "Cuisine",
+        "Réfrigérateur",
+        "Four à micro-ondes",
+        "Tout le nécessaire pour cuisiner",
+        "Vaisselle et couverts",
+        "Congélateur",
+        "Lave-vaisselle",
+        "Four en acier inoxydable",
+        "Bouilloire électrique",
+        "Cafetière : Nespresso",
+        "Verres à vin",
+        "Grille-pain",
+        "Plaques de cuisson",
+        "Table à manger",
+        "Café"
+      ]
+    },
+    {
+      "categorie": "Caractéristiques de l'emplacement",
+      "elements": [
+        "Entrée privée",
+        "Laverie automatique à proximité"
+      ]
+    },
+    {
+      "categorie": "Extérieur",
+      "elements": [
+        "Privé : patio ou balcon",
+        "Arrière-cour privée – Clôture intégrale",
+        "Mobilier d'extérieur",
+        "Espace repas en plein air",
+        "Chaises longues"
+      ]
+    },
+    {
+      "categorie": "Parking et installations",
+      "elements": [
+        "Stationnement gratuit dans la rue",
+        "Piscine extérieure partagée, ouverte l'été",
+        "Jacuzzi privé, disponible toute l'année",
+        "Sauna privé"
+      ]
+    },
+    {
+      "categorie": "Services",
+      "elements": [
+        "Arrivée autonome",
+        "Boîte à clé sécurisée"
+      ]
+    }
+  ],
+  "nonInclus": [
+    "Télévision",
+    "Lave-linge"
+  ],
+  "arrivee": "à partir de 16:00",
+  "depart": "avant 10:00",
+  "annulation": "Annulation gratuite jusqu'à 5 jours avant l'arrivée. Ensuite, 50 % du prix des nuits est remboursé, sauf la première nuit.",
+  "numeroEnregistrement": "",
+  "reglement": [
+    "Jusqu'à 2 voyageurs",
+    "Pas d'animaux",
+    "Non fumeur (le vapotage et les cigarettes électroniques sont également concernés)",
+    "Calme à respecter de 22:00 à 09:00",
+    "Pas de fête ni de soirée"
+  ],
+  "securite": [
+    "Ne convient pas aux enfants (2-12 ans)",
+    "Piscine/jacuzzi sans clôture ni verrou",
+    "Aucun détecteur de monoxyde de carbone",
+    "Détecteur de fumée installé",
+    "Certains espaces sont partagés",
+    "Le logement comprend des marches ou escaliers",
+    "Pas d'espace de stationnement sur place"
+  ],
+  "quartier": [
+    "Dans le centre historique médiéval de Villeneuve-lès-Avignon, face à la colline des Mourgues. La Chartreuse, l'abbaye Saint-André et ses jardins, la tour Philippe-le-Bel et le musée Pierre-de-Luxembourg sont tout proches, les commerces et les restaurants à quelques minutes à pied.",
+    "Le marché provençal se tient le jeudi matin place Charles-David, la brocante le samedi matin. Avignon et le Palais des Papes sont juste de l'autre côté du Rhône.",
+    "Stationnement gratuit dans la rue et sur le petit parking en face de l'entrée.",
+    "L'adresse exacte est communiquée après la réservation."
+  ],
+  "reservation": "https://chevalier-pms.com/shop/cmxnpmn3r000908jwe8ambltb#reservation"
+},
+{
+  "slug": "le-logis",
+  "nom": "Le Logis",
+  "lieu": "Villeneuve-lès-Avignon",
+  "type": "Maison entière",
+  "titrePage": "Le Logis — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
+  "accroche": "Une maison de village médiévale, pierres et poutres apparentes, cheminée ancienne et cuisine avec vue sur le fort Saint-André, pour quatre voyageurs.",
+  "details": [
+    "4 voyageurs",
+    "2 chambres",
+    "2 lits",
+    "1 salle de bain"
+  ],
+  "note": {
+    "valeur": "5,00",
+    "avis": 12,
+    "nouveau": false,
+    "categories": [
+      {
+        "nom": "Propreté",
+        "valeur": "4,9"
+      },
+      {
+        "nom": "Précision",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Arrivée",
+        "valeur": "4,9"
+      },
+      {
+        "nom": "Communication",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Emplacement",
+        "valeur": "5,0"
+      },
+      {
+        "nom": "Qualité-prix",
+        "valeur": "4,8"
+      }
+    ]
+  },
+  "photo": {
+    "src": "/logements/le-logis/photo-carte.jpg",
+    "largeur": 720,
+    "hauteur": 900,
+    "alt": "Le Logis, Villeneuve-lès-Avignon"
+  },
+  "mosaique": [
+    "salon-5",
+    "salon-6",
+    "cuisine-et-espace-repas-1",
+    "chambre-1-2",
+    "chambre-2-1"
+  ],
+  "pieces": [
+    {
+      "piece": "Salon",
+      "photos": [
+        {
+          "fichier": "salon-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "salon-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "salon-3",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "salon-4",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "salon-5",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-6",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-7",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-8",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salon-9",
+          "largeur": 1067,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Cuisine et espace repas",
+      "photos": [
+        {
+          "fichier": "cuisine-et-espace-repas-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-et-espace-repas-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-et-espace-repas-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-et-espace-repas-4",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "cuisine-et-espace-repas-5",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    },
+    {
+      "piece": "Chambre 1",
+      "photos": [
+        {
+          "fichier": "chambre-1-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-1-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-1-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-1-4",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ],
+      "equipements": [
+        "Lit king size",
+        "Chauffage",
+        "Linge de lit",
+        "Espace de rangement pour les vêtements",
+        "Fer à repasser",
+        "Oreillers et couvertures supplémentaires",
+        "Stores ou rideaux occultants",
+        "Produits de base"
+      ]
+    },
+    {
+      "piece": "Chambre 2",
+      "photos": [
+        {
+          "fichier": "chambre-2-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-2-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-2-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-2-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-2-5",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-2-6",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-2-7",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ],
+      "equipements": [
+        "Lit queen size",
+        "Chauffage",
+        "Linge de lit",
+        "Espace de rangement pour les vêtements",
+        "Fer à repasser",
+        "Stores ou rideaux occultants",
+        "Oreillers et couvertures supplémentaires",
+        "Produits de base"
+      ]
+    },
+    {
+      "piece": "Salle de bain",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salle-de-bain-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salle-de-bain-3",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-4",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-5",
+          "largeur": 1200,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Autres photos",
+      "photos": [
+        {
+          "fichier": "autres-photos-1",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "autres-photos-3",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "autres-photos-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ]
+    }
+  ],
+  "couchages": [
+    {
+      "piece": "Chambre 1",
+      "lit": "1 lit king size",
+      "photo": "chambre-1-1"
+    },
+    {
+      "piece": "Chambre 2",
+      "lit": "1 lit queen size",
+      "photo": "chambre-2-1"
+    }
+  ],
+  "description": {
+    "intro": [
+      "Dans le centre historique de Villeneuve-lès-Avignon, cette maison médiévale allie le cachet de l'ancien, le confort d'aujourd'hui et une décoration soignée.",
+      "Les monuments, les commerces et les restaurants sont à quelques minutes à pied, et le stationnement est gratuit dans la rue, juste en face de l'entrée.",
+      "Jusqu'à 4 voyageurs."
+    ],
+    "titre": "Le logement",
+    "texte": "On entre directement dans le salon, aux pierres et aux poutres apparentes, avec sa cheminée ancienne. Quelques marches descendent à la cuisine, dont la fenêtre donne sur le fort Saint-André. Un escalier ancien mène aux deux chambres et à la salle d'eau.",
+    "listes": [
+      {
+        "titre": "Couchage",
+        "elements": [
+          "Chambre 1 : 1 lit 180 cm",
+          "Chambre 2 : 1 lit 160 cm",
+          "Lit parapluie sur demande"
+        ]
+      },
+      {
+        "titre": "Cuisine équipée",
+        "elements": [
+          "Plaques de cuisson et four",
+          "Lave-vaisselle",
+          "Réfrigérateur et congélateur",
+          "Micro-ondes",
+          "Machine Nespresso, bouilloire et grille-pain",
+          "Café, thé, sucre et épicerie de base à l'arrivée"
+        ]
+      },
+      {
+        "titre": "Salle d'eau",
+        "elements": [
+          "Douche à l'italienne",
+          "Sèche-cheveux"
+        ]
+      },
+      {
+        "titre": "Linge de maison fourni",
+        "elements": [
+          "Draps et serviettes de toilette",
+          "Draps de bain",
+          "Produits de toilette"
+        ]
+      },
+      {
+        "titre": "Équipements",
+        "elements": [
+          "Wifi et télévision",
+          "Lave-linge et étendoir",
+          "Chauffage"
+        ]
+      }
+    ],
+    "fin": []
+  },
+  "equipements": [
+    {
+      "categorie": "Salle de bain",
+      "elements": [
+        "Sèche-cheveux",
+        "Produits de nettoyage",
+        "Shampoing",
+        "Savon pour le corps",
+        "Eau chaude",
+        "Gel douche"
+      ]
+    },
+    {
+      "categorie": "Chambre et linge",
+      "elements": [
+        "Lave-linge",
+        "Produits de base",
+        "Cintres",
+        "Linge de lit",
+        "Oreillers et couvertures supplémentaires",
+        "Stores ou rideaux occultants",
+        "Fer à repasser",
+        "Étendoir à linge",
+        "Espace de rangement pour les vêtements : placard, armoire et commode"
+      ]
+    },
+    {
+      "categorie": "Divertissement",
+      "elements": [
+        "TV HD"
+      ]
+    },
+    {
+      "categorie": "Famille",
+      "elements": [
+        "Lit parapluie (payant) : disponible sur demande"
+      ]
+    },
+    {
+      "categorie": "Chauffage et climatisation",
+      "elements": [
+        "Chauffage radiant"
+      ]
+    },
+    {
+      "categorie": "Sécurité à la maison",
+      "elements": [
+        "Détecteur de fumée"
+      ]
+    },
+    {
+      "categorie": "Internet et bureau",
+      "elements": [
+        "Wifi"
+      ]
+    },
+    {
+      "categorie": "Cuisine et salle à manger",
+      "elements": [
+        "Cuisine",
+        "Réfrigérateur",
+        "Four à micro-ondes",
+        "Tout le nécessaire pour cuisiner",
+        "Vaisselle et couverts",
+        "Congélateur",
+        "Lave-vaisselle",
+        "Four double en acier inoxydable",
+        "Bouilloire électrique",
+        "Cafetière : Nespresso",
+        "Verres à vin",
+        "Grille-pain",
+        "Plaques de cuisson",
+        "Table à manger",
+        "Café"
+      ]
+    },
+    {
+      "categorie": "Parking et installations",
+      "elements": [
+        "Stationnement gratuit dans la rue"
+      ]
+    },
+    {
+      "categorie": "Services",
+      "elements": [
+        "Arrivée autonome",
+        "Boîte à clé sécurisée"
+      ]
+    }
+  ],
+  "nonInclus": [
+    "Climatisation"
+  ],
+  "arrivee": "à partir de 16:00",
+  "depart": "avant 10:00",
+  "annulation": "Annulation gratuite jusqu'à 5 jours avant l'arrivée. Ensuite, 50 % du prix des nuits est remboursé, sauf la première nuit.",
+  "numeroEnregistrement": "",
+  "reglement": [
+    "Jusqu'à 4 voyageurs",
+    "Pas d'animaux",
+    "Non fumeur (le vapotage et les cigarettes électroniques sont également concernés)",
+    "Calme à respecter de 22:00 à 09:00",
+    "Pas de fête ni de soirée"
+  ],
+  "securite": [
+    "Aucune indication de la présence d'un détecteur de monoxyde de carbone",
+    "Détecteur de fumée installé",
+    "Le logement comprend des marches ou escaliers",
+    "Pas d'espace de stationnement sur place"
+  ],
+  "quartier": [
+    "Dans le centre historique médiéval de Villeneuve-lès-Avignon, face à la colline des Mourgues. La Chartreuse, l'abbaye Saint-André et ses jardins, la tour Philippe-le-Bel et le musée Pierre-de-Luxembourg sont tout proches, les commerces et les restaurants à quelques minutes à pied.",
+    "Le marché provençal se tient le jeudi matin place Charles-David, la brocante le samedi matin. Avignon et le Palais des Papes sont juste de l'autre côté du Rhône.",
+    "Stationnement gratuit dans la rue et sur le petit parking en face de l'entrée.",
+    "L'adresse exacte est communiquée après la réservation."
+  ],
+  "reservation": "https://chevalier-pms.com/shop/cmxp8eh4o000308i7y41240dc#reservation"
+},
+{
+  "slug": "l-alcove",
+  "nom": "L'Alcôve",
+  "lieu": "Villeneuve-lès-Avignon",
+  "type": "Appartement entier",
+  "titrePage": "L'Alcôve — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
+  "accroche": "Un studio voûté au cachet médiéval, avec un lit de 180 cm et une petite terrasse avec vue, caché au cœur de Villeneuve-lès-Avignon, pour deux voyageurs.",
+  "details": [
+    "2 voyageurs",
+    "1 chambre",
+    "1 lit",
+    "1 salle de bain"
+  ],
+  "note": {
+    "valeur": "5,00",
+    "avis": 1,
+    "nouveau": true,
+    "categories": []
+  },
+  "photo": {
+    "src": "/logements/l-alcove/photo-carte.jpg",
+    "largeur": 720,
+    "hauteur": 900,
+    "alt": "L'Alcôve, Villeneuve-lès-Avignon"
+  },
+  "mosaique": [
+    "chambre-4",
+    "salon-4",
+    "salon-3",
+    "salle-de-bain-1",
+    "exterieur-1"
+  ],
+  "pieces": [
+    {
+      "piece": "Salon",
+      "photos": [
+        {
+          "fichier": "salon-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-2",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salon-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        }
+      ]
+    },
+    {
+      "piece": "Cuisine",
+      "photos": [
+        {
+          "fichier": "cuisine-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "cuisine-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    },
+    {
+      "piece": "Espace repas",
+      "photos": [
+        {
+          "fichier": "espace-repas-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "espace-repas-2",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "espace-repas-3",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    },
+    {
+      "piece": "Chambre",
+      "photos": [
+        {
+          "fichier": "chambre-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-2",
+          "largeur": 1600,
+          "hauteur": 1200
+        },
+        {
+          "fichier": "chambre-3",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-4",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "chambre-5",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ],
+      "equipements": [
+        "Lit king size"
+      ]
+    },
+    {
+      "piece": "Salle de bain",
+      "photos": [
+        {
+          "fichier": "salle-de-bain-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "salle-de-bain-2",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-3",
+          "largeur": 1200,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "salle-de-bain-4",
+          "largeur": 1200,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Extérieur",
+      "photos": [
+        {
+          "fichier": "exterieur-1",
+          "largeur": 1600,
+          "hauteur": 1067
+        },
+        {
+          "fichier": "exterieur-2",
+          "largeur": 1067,
+          "hauteur": 1600
+        },
+        {
+          "fichier": "exterieur-3",
+          "largeur": 1200,
+          "hauteur": 1600
+        }
+      ]
+    },
+    {
+      "piece": "Autres photos",
+      "photos": [
+        {
+          "fichier": "autres-photos-1",
+          "largeur": 1600,
+          "hauteur": 1200
+        }
+      ]
+    }
+  ],
+  "couchages": [
+    {
+      "piece": "Chambre",
+      "lit": "1 lit king size",
+      "photo": "chambre-1"
+    }
+  ],
+  "description": {
+    "intro": [
+      "Installé dans une pièce voûtée au cachet médiéval, ce studio à l'abri des regards se trouve au cœur du centre historique de Villeneuve-lès-Avignon.",
+      "Une paroi vitrée sépare la cuisine équipée de la chambre. Dehors, une petite terrasse offre une belle vue sur les collines et les monuments.",
+      "Pensé pour deux voyageurs."
+    ],
+    "titre": "Le logement",
+    "texte": "Le grand lit de 180 cm est installé sous les voûtes, la salle d'eau a une douche à l'italienne. On rejoint le studio par un passage privé assez escarpé depuis la rue : il ne convient pas aux personnes à mobilité réduite.",
+    "listes": [
+      {
+        "titre": "Couchage",
+        "elements": [
+          "1 lit 180 cm"
+        ]
+      },
+      {
+        "titre": "Cuisine équipée",
+        "elements": [
+          "Plaques de cuisson et four",
+          "Lave-vaisselle",
+          "Réfrigérateur et congélateur",
+          "Micro-ondes",
+          "Machine Nespresso, bouilloire et grille-pain",
+          "Café, thé, sucre et épicerie de base à l'arrivée"
+        ]
+      },
+      {
+        "titre": "Linge de maison fourni",
+        "elements": [
+          "Draps et serviettes de toilette",
+          "Draps de bain",
+          "Produits de toilette"
+        ]
+      },
+      {
+        "titre": "Équipements",
+        "elements": [
+          "Wifi et télévision",
+          "Chauffage",
+          "Petite terrasse avec vue"
+        ]
+      }
+    ],
+    "fin": []
+  },
+  "equipements": [
+    {
+      "categorie": "Salle de bain",
+      "elements": [
+        "Sèche-cheveux",
+        "Produits de nettoyage",
+        "Shampoing",
+        "Savon pour le corps",
+        "Eau chaude",
+        "Gel douche"
+      ]
+    },
+    {
+      "categorie": "Chambre et linge",
+      "elements": [
+        "Produits de base",
+        "Linge de lit",
+        "Oreillers et couvertures supplémentaires",
+        "Stores ou rideaux occultants",
+        "Espace de rangement pour les vêtements : placard, armoire et commode"
+      ]
+    },
+    {
+      "categorie": "Divertissement",
+      "elements": [
+        "Télévision"
+      ]
+    },
+    {
+      "categorie": "Chauffage et climatisation",
+      "elements": [
+        "Chauffage radiant"
+      ]
+    },
+    {
+      "categorie": "Sécurité à la maison",
+      "elements": [
+        "Détecteur de fumée"
+      ]
+    },
+    {
+      "categorie": "Internet et bureau",
+      "elements": [
+        "Wifi"
+      ]
+    },
+    {
+      "categorie": "Cuisine et salle à manger",
+      "elements": [
+        "Cuisine",
+        "Réfrigérateur",
+        "Four à micro-ondes",
+        "Tout le nécessaire pour cuisiner",
+        "Vaisselle et couverts",
+        "Congélateur",
+        "Lave-vaisselle",
+        "Four double en acier inoxydable",
+        "Bouilloire électrique",
+        "Cafetière : Nespresso",
+        "Verres à vin",
+        "Grille-pain",
+        "Plaques de cuisson",
+        "Table à manger",
+        "Café"
+      ]
+    },
+    {
+      "categorie": "Parking et installations",
+      "elements": [
+        "Stationnement gratuit dans la rue"
+      ]
+    },
+    {
+      "categorie": "Services",
+      "elements": [
+        "Arrivée autonome",
+        "Boîte à clé sécurisée"
+      ]
+    }
+  ],
+  "nonInclus": [
+    "Lave-linge",
+    "Climatisation"
+  ],
+  "arrivee": "à partir de 16:00",
+  "depart": "avant 10:00",
+  "annulation": "Annulation gratuite jusqu'à 5 jours avant l'arrivée. Ensuite, 50 % du prix des nuits est remboursé, sauf la première nuit.",
+  "numeroEnregistrement": "",
+  "reglement": [
+    "Jusqu'à 2 voyageurs",
+    "Pas d'animaux",
+    "Non fumeur (le vapotage et les cigarettes électroniques sont également concernés)",
+    "Calme à respecter de 22:00 à 09:00",
+    "Pas de fête ni de soirée"
+  ],
+  "securite": [
+    "Détecteur de monoxyde de carbone non requis",
+    "Détecteur de fumée installé",
+    "Le logement comprend des marches ou escaliers",
+    "Pas d'espace de stationnement sur place"
+  ],
+  "quartier": [
+    "Dans le centre historique médiéval de Villeneuve-lès-Avignon, face à la colline des Mourgues. La Chartreuse, l'abbaye Saint-André et ses jardins, la tour Philippe-le-Bel et le musée Pierre-de-Luxembourg sont tout proches, les commerces et les restaurants à quelques minutes à pied.",
+    "Le marché provençal se tient le jeudi matin place Charles-David, la brocante le samedi matin. Avignon et le Palais des Papes sont juste de l'autre côté du Rhône.",
+    "Stationnement gratuit dans la rue, à quelques mètres de l'entrée.",
+    "L'adresse exacte est communiquée après la réservation."
+  ],
+  "reservation": "https://chevalier-pms.com/shop/cmxp8fza8000108jr5b8v1ibr#reservation"
 }
 ];
 
@@ -6073,27 +8187,35 @@ export const logementParSlug = (slug: string | undefined) => LOGEMENTS_VITRINE.f
 
 /*
   L'ordre de la grille : les logements les mieux notés et les plus spacieux d'abord,
-  La Bastide (la maison de Villeneuve-lès-Avignon) dans la première rangée de deux.
+  Andaon et La Bastide (Villeneuve-lès-Avignon) dans la deuxième rangée.
   Un logement ajouté sans être nommé ici se range à la fin, dans l'ordre du fichier.
 */
 const ORDRE_AFFICHAGE = [
   "le-saint-charles", "l-adresse", "le-vernet", "le-cornue",
-  "la-bastide", "la-loge", "le-paul-sain", "le-havre",
-  "le-belvedere", "le-guillaume-puy", "le-vernet-lumineux", "l-incontournable", "l-intramuros",
+  "andaon", "la-bastide", "la-canopee", "la-loge",
+  "le-paul-sain", "le-havre", "le-logis", "le-belvedere",
+  "le-guillaume-puy", "le-vernet-lumineux", "l-incontournable", "l-intramuros",
   "la-coulisse", "le-central", "l-ecrin", "la-scene",
-  "le-cocon", "l-epi",
+  "le-cocon", "l-epi", "l-alcove",
 ];
 const rang = (slug: string) => {
   const i = ORDRE_AFFICHAGE.indexOf(slug);
   return i === -1 ? ORDRE_AFFICHAGE.length : i;
 };
 
-/** Les logements dans l'ordre d'affichage ; `premier` passe un logement en tête (La Bastide sur la page de Villeneuve). */
-export const logementsAffiches = (premier?: string) =>
-  [...LOGEMENTS_VITRINE].sort((a, b) => {
-    if (premier && (a.slug === premier || b.slug === premier)) return a.slug === premier ? -1 : 1;
-    return rang(a.slug) - rang(b.slug);
-  });
+/** Les logements dans l'ordre d'affichage ; `premier` passe un ou plusieurs logements en tête, dans cet ordre
+ *  (ceux de Villeneuve-lès-Avignon sur les pages de Villeneuve et des Angles). */
+export const logementsAffiches = (premier?: string | string[]) => {
+  const tete = premier === undefined ? [] : Array.isArray(premier) ? premier : [premier];
+  const place = (slug: string) => {
+    const i = tete.indexOf(slug);
+    return i === -1 ? tete.length + rang(slug) : i;
+  };
+  return [...LOGEMENTS_VITRINE].sort((a, b) => place(a.slug) - place(b.slug));
+};
+
+/** Les logements de Villeneuve-lès-Avignon, dans l'ordre où les pages de Villeneuve et des Angles les montrent. */
+export const LOGEMENTS_VILLENEUVE = ["andaon", "la-canopee", "le-logis", "la-bastide", "l-alcove"];
 
 /*
   Les chiffres du site, tirés des fiches : ils suivent tout seuls l'ajout d'un logement

@@ -67,9 +67,9 @@ function CarteLogement({ logement: l, rang }: { logement: LogementVitrine; rang:
   (toutes restent dans la page, pour Google). Sous le titre, le parc en une ligne : combien
   de logements, et ce qu'en disent les voyageurs sur Airbnb (chiffres calculés depuis les fiches).
 
-  `premier` met un logement en tête : La Bastide sur la page de Villeneuve.
+  `premier` met un ou plusieurs logements en tête : ceux de Villeneuve-lès-Avignon sur la page de Villeneuve.
 */
-export function LogementsAccueil({ premier }: { premier?: string }) {
+export function LogementsAccueil({ premier }: { premier?: string | string[] }) {
   const t = useT();
   const { langue } = useLangue();
   const [tout, setTout] = useState(false);

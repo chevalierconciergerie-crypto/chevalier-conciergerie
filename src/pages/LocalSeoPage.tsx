@@ -49,8 +49,8 @@ interface LocalSeoPageProps {
    * façon d'obtenir des résultats enrichis sur une requête locale.
    */
   faq: { question: string; answer: string }[];
-  /** Logement placé en tête de la grille : La Bastide, la maison de Villeneuve-lès-Avignon. */
-  logementEnTete?: string;
+  /** Logements placés en tête de la grille : ceux de Villeneuve-lès-Avignon. */
+  logementEnTete?: string | string[];
 }
 
 const LocalSeoPage = ({
