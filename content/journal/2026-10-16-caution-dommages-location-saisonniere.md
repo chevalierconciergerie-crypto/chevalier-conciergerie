@@ -101,7 +101,7 @@ Pour comparer les deux formules sur votre adresse, nous établissons gratuitemen
 Airbnb ne fait pas verser de caution à ses voyageurs : la plateforme propose à la place sa Garantie dommages des hôtes. Demander un paiement en dehors de la plateforme vous prive de son assistance en cas de litige. Le plus sûr est de passer par le Centre de résolution.
 
 **Combien de temps ai-je pour signaler un dégât sur Airbnb ?**
-Selon Airbnb, la demande doit être adressée au voyageur dans les 14 jours suivant son départ, et les pièces justificatives envoyées dans les 14 jours qui suivent la constatation du dommage. Mieux vaut agir dès le ménage de départ, preuves à l'appui.
+Selon Airbnb, la demande doit être adressée au voyageur dans les 14 jours suivant son départ, et les pièces justificatives envoyées dans les 14 jours qui suivent la constatation du dommage. Mieux vaut agir dès le [ménage de départ](/blog/menage-airbnb-prix), preuves à l'appui.
 
 **L'usure normale du logement est-elle remboursée ?**
 Non. Un canapé qui se patine, un parquet qui se marque légèrement avec le temps ou un linge qui s'use relèvent de l'usure normale, que ni les plateformes ni les voyageurs ne prennent en charge. Prévoyez-la dans votre budget d'entretien.

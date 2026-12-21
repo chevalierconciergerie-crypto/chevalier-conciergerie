@@ -54,7 +54,7 @@ Prenons un séjour fictif de trois nuits à 120 €, avec 60 € de ménage.
 | TVA sur la commission | − 13,02 € |
 | **Versement au propriétaire** | **341,88 €** |
 
-Les frais de ménage subissent la même retenue que les nuits. Sur 60 € facturés au voyageur, il reste 48,84 €. Si votre prestataire vous demande 60 €, il faut facturer environ 73,70 € pour couvrir exactement cette dépense, ou répartir la différence sur le prix des nuits.
+Les frais de ménage subissent la même retenue que les nuits. Sur 60 € facturés au voyageur, il reste 48,84 €. Si votre prestataire vous demande 60 €, il faut facturer environ 73,70 € pour couvrir exactement cette dépense, ou répartir la différence sur le prix des nuits. Pour estimer ce que coûte réellement un passage, voyez notre article sur le [prix du ménage d'un Airbnb](/blog/menage-airbnb-prix).
 
 ## Comment calculer le nouveau prix à afficher ?
 

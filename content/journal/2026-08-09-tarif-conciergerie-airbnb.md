@@ -111,7 +111,7 @@ Le calcul n'est pas le même : la conciergerie rapporte davantage sur une bonne 
 Entre 15 % et 30 % des revenus encaissés selon le prestataire et l'étendue du service. Chevalier Conciergerie applique 25 % HT du net perçu par le propriétaire, tout compris : annonces, tarification, accueil des voyageurs, ménage, linge et suivi des encaissements, sans abonnement ni frais de dossier.
 
 **Le ménage est-il compris dans la commission d'une conciergerie ?**
-Cela dépend du prestataire, et c'est le poste qui change le plus la facture. Chez nous, le ménage est refacturé au voyageur comme le veut l'usage sur Airbnb et Booking : il n'entame pas vos revenus. Certaines conciergeries le prélèvent sur les vôtres — demandez-le explicitement.
+Cela dépend du prestataire, et c'est le poste qui change le plus la facture. Chez nous, le ménage est refacturé au voyageur comme le veut l'usage sur Airbnb et Booking : il n'entame pas vos revenus. Nous expliquons [qui paie le ménage d'un Airbnb](/blog/menage-airbnb-prix) et ce qu'il coûte. Certaines conciergeries le prélèvent sur les vôtres — demandez-le explicitement.
 
 **Une conciergerie prend-elle une commission sur la taxe de séjour ?**
 Elle ne devrait pas. La taxe de séjour est collectée auprès du voyageur puis reversée à la commune : elle n'est pas un revenu du propriétaire, et aucune commission ne doit s'y appliquer.
