@@ -78,7 +78,7 @@ Il concerne d'abord les propriétaires qui louent leur logement pendant leurs ab
 
 Il concerne ensuite ceux qui avaient pris l'habitude de louer davantage. Si vous dépassiez régulièrement 90 jours, la question n'est plus le suivi mais le statut : soit le logement reste votre résidence principale et vous réduisez vos locations, soit il ne l'est plus et l'autorisation de changement d'usage s'impose. Notre guide pour [déclarer une location saisonnière à Avignon](/blog/declarer-location-saisonniere-avignon) reprend les deux cas.
 
-Les communes voisines ont leurs propres règles. Si votre logement se trouve à [Villeneuve-lès-Avignon](/conciergerie-villeneuve-les-avignon) ou aux [Angles](/conciergerie-les-angles), le plafond d'Avignon ne s'applique pas automatiquement : renseignez-vous auprès de la mairie concernée.
+Les communes voisines ont leurs propres règles. Si votre logement se trouve à [Villeneuve-lès-Avignon](/conciergerie-villeneuve-les-avignon) ou aux [Angles](/conciergerie-les-angles), le plafond d'Avignon ne s'applique pas automatiquement : renseignez-vous auprès de la mairie concernée. À Aix-en-Provence, par exemple, le plafond reste de 120 jours, comme nous l'expliquons dans notre article sur [les règles Airbnb à Aix-en-Provence](/blog/airbnb-aix-en-provence-reglementation).
 
 ## Faire le point sur votre logement
 

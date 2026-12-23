@@ -98,7 +98,7 @@ Certains profils doivent s'y prendre plus tôt que les autres :
 
 Le règlement rappelle les sanctions encourues : une amende civile par local transformé sans autorisation, avec possibilité d'un retour forcé à l'habitation sous astreinte, et des peines pénales en cas de fausse déclaration.
 
-Enfin, ce dispositif est propre à Avignon. [Villeneuve-lès-Avignon](/conciergerie-villeneuve-les-avignon) et [Les Angles](/conciergerie-les-angles), dans le Gard, relèvent de règles distinctes : renseignez-vous auprès de la commune dont dépend votre bien.
+Enfin, ce dispositif est propre à Avignon. [Villeneuve-lès-Avignon](/conciergerie-villeneuve-les-avignon) et [Les Angles](/conciergerie-les-angles), dans le Gard, relèvent de règles distinctes : renseignez-vous auprès de la commune dont dépend votre bien. À titre de comparaison, Aix-en-Provence applique un nouveau règlement à partir du 21 janvier 2027, présenté dans notre article sur [les règles Airbnb à Aix-en-Provence](/blog/airbnb-aix-en-provence-reglementation).
 
 ## Faire le point sur votre logement à Avignon
 

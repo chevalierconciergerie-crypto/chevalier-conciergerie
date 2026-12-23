@@ -46,3 +46,4 @@ Format : `- slug | photo | page Unsplash | photographe | date`
 - commission-airbnb-proprietaire | photo-1743487014165-c26c868b8186 | https://unsplash.com/fr/photos/cle-de-main-avec-breloque-de-maison-et-portefeuille-kGE6fLbfKys | Jakub Żerdzicki | 2026-12-16
 - copropriete-interdire-airbnb | photo-1797397727622-136ede1034e1 | https://unsplash.com/fr/photos/escalier-courbe-en-bois-dans-un-batiment-historique-yNjpi0htxAM | Andreas Andreas Conrad | 2026-12-18
 - menage-airbnb-prix | photo-1758273238415-01ec03d9ef27 | https://unsplash.com/fr/photos/une-femme-nettoie-le-sol-dun-salon-lumineux-et-moderne-2NcTLdFHpH8 | Vitaly Gariev | 2026-12-21
+- airbnb-aix-en-provence-reglementation | photo-1653583835652-ff3b84809edf | https://unsplash.com/fr/photos/un-couple-de-personnes-qui-marchent-dans-une-rue-HMYkfA4y2yI | Sarah Le Guen | 2026-12-23
