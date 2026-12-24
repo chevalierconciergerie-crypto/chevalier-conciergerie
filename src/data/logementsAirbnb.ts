@@ -2378,7 +2378,7 @@ export const INFOS_AIRBNB: Record<string, InfosAirbnb> = {
    }
   ]
  },
- "andaon": {
+ "le-15": {
   "airbnb": "751862591608048903",
   "position": {
    "lat": 43.9614,
@@ -2487,7 +2487,7 @@ export const INFOS_AIRBNB: Record<string, InfosAirbnb> = {
    }
   ]
  },
- "la-canopee": {
+ "le-15-dans-les-arbres": {
   "airbnb": "745435928337440818",
   "position": {
    "lat": 43.9614,
@@ -2596,7 +2596,7 @@ export const INFOS_AIRBNB: Record<string, InfosAirbnb> = {
    }
   ]
  },
- "le-logis": {
+ "le-11": {
   "airbnb": "1117953088284745690",
   "position": {
    "lat": 43.9615,
@@ -2705,7 +2705,7 @@ export const INFOS_AIRBNB: Record<string, InfosAirbnb> = {
    }
   ]
  },
- "l-alcove": {
+ "le-studio-du-11": {
   "airbnb": "1146885092487586461",
   "position": {
    "lat": 43.9615,

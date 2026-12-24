@@ -6068,11 +6068,11 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
   "reservation": "https://chevalier-pms.com/shop/cmxhqgkfd000g08jkurbop5gh#reservation"
 },
 {
-  "slug": "andaon",
-  "nom": "Andaon",
+  "slug": "le-15",
+  "nom": "Le 15",
   "lieu": "Villeneuve-lès-Avignon",
   "type": "Maison entière",
-  "titrePage": "Andaon — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
+  "titrePage": "Le 15 — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
   "accroche": "Une maison climatisée de 160 m² avec trois suites, une cheminée, des terrasses face au fort Saint-André et une piscine ouverte l'été, pour six voyageurs.",
   "details": [
     "6 voyageurs",
@@ -6112,10 +6112,10 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     ]
   },
   "photo": {
-    "src": "/logements/andaon/photo-carte.jpg",
+    "src": "/logements/le-15/photo-carte.jpg",
     "largeur": 720,
     "hauteur": 900,
-    "alt": "Andaon, Villeneuve-lès-Avignon"
+    "alt": "Le 15, Villeneuve-lès-Avignon"
   },
   "mosaique": [
     "salon-4",
@@ -6550,7 +6550,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
   "description": {
     "intro": [
       "Au cœur du centre historique de Villeneuve-lès-Avignon, cette maison de village de 160 m² réunit un salon avec cheminée, une cuisine haut de gamme, une salle à manger et trois suites, chacune avec sa salle de bains.",
-      "Dehors, plusieurs terrasses avec salons de jardin regardent le fort Saint-André. La piscine au sel, partagée avec La Canopée, est ouverte l'été.",
+      "Dehors, plusieurs terrasses avec salons de jardin regardent le fort Saint-André. La piscine au sel, partagée avec Le 15 dans les arbres, est ouverte l'été.",
       "Idéal pour une famille ou des amis, jusqu'à 6 voyageurs."
     ],
     "titre": "Le logement",
@@ -6598,7 +6598,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
         "elements": [
           "Terrasses avec salons de jardin",
           "Jardin et chaises longues",
-          "Piscine au sel non chauffée, partagée avec La Canopée, ouverte l'été"
+          "Piscine au sel non chauffée, partagée avec Le 15 dans les arbres, ouverte l'été"
         ]
       }
     ],
@@ -6749,11 +6749,11 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
   "reservation": "https://chevalier-pms.com/shop/cmxnpnwjt001h08jwfefj6nyi#reservation"
 },
 {
-  "slug": "la-canopee",
-  "nom": "La Canopée",
+  "slug": "le-15-dans-les-arbres",
+  "nom": "Le 15 dans les arbres",
   "lieu": "Villeneuve-lès-Avignon",
   "type": "Appartement entier",
-  "titrePage": "La Canopée — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
+  "titrePage": "Le 15 dans les arbres — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
   "accroche": "Un cocon pour deux ouvert sur les arbres : sauna, jacuzzi privatif sur la terrasse, balcon face au fort Saint-André et piscine partagée l'été.",
   "details": [
     "2 voyageurs",
@@ -6793,10 +6793,10 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     ]
   },
   "photo": {
-    "src": "/logements/la-canopee/photo-carte.jpg",
+    "src": "/logements/le-15-dans-les-arbres/photo-carte.jpg",
     "largeur": 720,
     "hauteur": 900,
-    "alt": "La Canopée, Villeneuve-lès-Avignon"
+    "alt": "Le 15 dans les arbres, Villeneuve-lès-Avignon"
   },
   "mosaique": [
     "jacuzzi-5",
@@ -7180,7 +7180,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
   "description": {
     "intro": [
       "En plein centre historique de Villeneuve-lès-Avignon, cet appartement contemporain s'ouvre sur les arbres par de larges baies vitrées, avec une vue dégagée sur le fort Saint-André.",
-      "Pour se détendre : un sauna à l'intérieur, un jacuzzi privatif sur la terrasse, disponible toute l'année, et la piscine au sel partagée avec Andaon, ouverte l'été.",
+      "Pour se détendre : un sauna à l'intérieur, un jacuzzi privatif sur la terrasse, disponible toute l'année, et la piscine au sel partagée avec Le 15, ouverte l'été.",
       "Pensé pour deux voyageurs."
     ],
     "titre": "Le logement",
@@ -7209,7 +7209,7 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
         "elements": [
           "Sauna privé, dans l'appartement",
           "Jacuzzi privé sur la terrasse, toute l'année",
-          "Piscine au sel non chauffée, partagée avec Andaon, ouverte l'été"
+          "Piscine au sel non chauffée, partagée avec Le 15, ouverte l'été"
         ]
       },
       {
@@ -7376,11 +7376,11 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
   "reservation": "https://chevalier-pms.com/shop/cmxnpmn3r000908jwe8ambltb#reservation"
 },
 {
-  "slug": "le-logis",
-  "nom": "Le Logis",
+  "slug": "le-11",
+  "nom": "Le 11",
   "lieu": "Villeneuve-lès-Avignon",
   "type": "Maison entière",
-  "titrePage": "Le Logis — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
+  "titrePage": "Le 11 — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
   "accroche": "Une maison de village médiévale, pierres et poutres apparentes, cheminée ancienne et cuisine avec vue sur le fort Saint-André, pour quatre voyageurs.",
   "details": [
     "4 voyageurs",
@@ -7420,10 +7420,10 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     ]
   },
   "photo": {
-    "src": "/logements/le-logis/photo-carte.jpg",
+    "src": "/logements/le-11/photo-carte.jpg",
     "largeur": 720,
     "hauteur": 900,
-    "alt": "Le Logis, Villeneuve-lès-Avignon"
+    "alt": "Le 11, Villeneuve-lès-Avignon"
   },
   "mosaique": [
     "salon-5",
@@ -7839,11 +7839,11 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
   "reservation": "https://chevalier-pms.com/shop/cmxp8eh4o000308i7y41240dc#reservation"
 },
 {
-  "slug": "l-alcove",
-  "nom": "L'Alcôve",
+  "slug": "le-studio-du-11",
+  "nom": "Le studio du 11",
   "lieu": "Villeneuve-lès-Avignon",
   "type": "Appartement entier",
-  "titrePage": "L'Alcôve — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
+  "titrePage": "Le studio du 11 — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie",
   "accroche": "Un studio voûté au cachet médiéval, avec un lit de 180 cm et une petite terrasse avec vue, caché au cœur de Villeneuve-lès-Avignon, pour deux voyageurs.",
   "details": [
     "2 voyageurs",
@@ -7858,10 +7858,10 @@ export const LOGEMENTS_VITRINE: LogementVitrine[] = [
     "categories": []
   },
   "photo": {
-    "src": "/logements/l-alcove/photo-carte.jpg",
+    "src": "/logements/le-studio-du-11/photo-carte.jpg",
     "largeur": 720,
     "hauteur": 900,
-    "alt": "L'Alcôve, Villeneuve-lès-Avignon"
+    "alt": "Le studio du 11, Villeneuve-lès-Avignon"
   },
   "mosaique": [
     "chambre-4",
@@ -8187,16 +8187,16 @@ export const logementParSlug = (slug: string | undefined) => LOGEMENTS_VITRINE.f
 
 /*
   L'ordre de la grille : les logements les mieux notés et les plus spacieux d'abord,
-  Andaon et La Bastide (Villeneuve-lès-Avignon) dans la deuxième rangée.
+  Le 15 et La Bastide (Villeneuve-lès-Avignon) dans la deuxième rangée.
   Un logement ajouté sans être nommé ici se range à la fin, dans l'ordre du fichier.
 */
 const ORDRE_AFFICHAGE = [
   "le-saint-charles", "l-adresse", "le-vernet", "le-cornue",
-  "andaon", "la-bastide", "la-canopee", "la-loge",
-  "le-paul-sain", "le-havre", "le-logis", "le-belvedere",
+  "le-15", "la-bastide", "le-15-dans-les-arbres", "la-loge",
+  "le-paul-sain", "le-havre", "le-11", "le-belvedere",
   "le-guillaume-puy", "le-vernet-lumineux", "l-incontournable", "l-intramuros",
   "la-coulisse", "le-central", "l-ecrin", "la-scene",
-  "le-cocon", "l-epi", "l-alcove",
+  "le-cocon", "l-epi", "le-studio-du-11",
 ];
 const rang = (slug: string) => {
   const i = ORDRE_AFFICHAGE.indexOf(slug);
@@ -8215,7 +8215,7 @@ export const logementsAffiches = (premier?: string | string[]) => {
 };
 
 /** Les logements de Villeneuve-lès-Avignon, dans l'ordre où les pages de Villeneuve et des Angles les montrent. */
-export const LOGEMENTS_VILLENEUVE = ["andaon", "la-canopee", "le-logis", "la-bastide", "l-alcove"];
+export const LOGEMENTS_VILLENEUVE = ["le-15", "le-15-dans-les-arbres", "le-11", "la-bastide", "le-studio-du-11"];
 
 /*
   Les chiffres du site, tirés des fiches : ils suivent tout seuls l'ajout d'un logement

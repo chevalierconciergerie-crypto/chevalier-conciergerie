@@ -942,14 +942,14 @@ const SEO_EN = {
   "Un appartement de deux chambres climatisées entre les Halles et la place des Carmes, à huit minutes à pied du Palais des Papes, pour quatre voyageurs.":
     "A flat with two air-conditioned bedrooms between Les Halles and Place des Carmes, an eight-minute walk from the Palais des Papes, for four guests.",
   // Logements de Villeneuve-lès-Avignon ajoutés le 19 déc. 2026
-  "Andaon — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
-    "Andaon — House in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
-  "La Canopée — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
-    "La Canopée — Flat in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
-  "Le Logis — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
-    "Le Logis — House in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
-  "L'Alcôve — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
-    "L'Alcôve — Flat in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
+  "Le 15 — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
+    "Le 15 — House in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
+  "Le 15 dans les arbres — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
+    "Le 15 dans les arbres — Flat in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
+  "Le 11 — Maison à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
+    "Le 11 — House in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
+  "Le studio du 11 — Appartement à Villeneuve-lès-Avignon | Réservation directe | Chevalier Conciergerie":
+    "Le studio du 11 — Flat in Villeneuve-lès-Avignon | Direct booking | Chevalier Conciergerie",
   "Une maison climatisée de 160 m² avec trois suites, une cheminée, des terrasses face au fort Saint-André et une piscine ouverte l'été, pour six voyageurs.":
     "An air-conditioned 160 m² house with three en-suite bedrooms, a fireplace, terraces facing Fort Saint-André and a pool open in summer, for six guests.",
   "Un cocon pour deux ouvert sur les arbres : sauna, jacuzzi privatif sur la terrasse, balcon face au fort Saint-André et piscine partagée l'été.":
