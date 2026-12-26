@@ -47,3 +47,4 @@ Format : `- slug | photo | page Unsplash | photographe | date`
 - copropriete-interdire-airbnb | photo-1797397727622-136ede1034e1 | https://unsplash.com/fr/photos/escalier-courbe-en-bois-dans-un-batiment-historique-yNjpi0htxAM | Andreas Andreas Conrad | 2026-12-18
 - menage-airbnb-prix | photo-1758273238415-01ec03d9ef27 | https://unsplash.com/fr/photos/une-femme-nettoie-le-sol-dun-salon-lumineux-et-moderne-2NcTLdFHpH8 | Vitaly Gariev | 2026-12-21
 - airbnb-aix-en-provence-reglementation | photo-1653583835652-ff3b84809edf | https://unsplash.com/fr/photos/un-couple-de-personnes-qui-marchent-dans-une-rue-HMYkfA4y2yI | Sarah Le Guen | 2026-12-23
+- boite-a-cles-serrure-connectee-airbnb | photo-1687103534644-b25b37f70684 | https://unsplash.com/fr/photos/gros-plan-dune-poignee-de-porte-metallique-sur-une-porte-en-bois-G0OA4BmN6ZA | Jean-Baptiste D. | 2026-12-26

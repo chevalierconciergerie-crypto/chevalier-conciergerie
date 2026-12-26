@@ -70,7 +70,7 @@ Dès que votre logement est déclaré en meublé de tourisme, vous devez en info
 
 L'[Institut national de la consommation](https://www.inc-conso.fr/content/meubles-de-tourisme-au-sein-dune-copropriete-nouveautes) indique que ce point d'information est inscrit à l'ordre du jour de l'assemblée qui suit la déclaration, et que l'information peut passer par le locataire lorsqu'il y a été autorisé.
 
-Cette obligation ne crée pas d'interdiction. Elle permet en revanche à la copropriété de savoir combien de logements sont loués en courte durée, ce qui précède souvent une discussion sur le sujet.
+Cette obligation ne crée pas d'interdiction. Elle permet en revanche à la copropriété de savoir combien de logements sont loués en courte durée, ce qui précède souvent une discussion sur le sujet. La pose d'un boîtier dans le hall demande, elle, un vote de l'assemblée : voyez notre article sur [la boîte à clés et la serrure connectée](/blog/boite-a-cles-serrure-connectee-airbnb).
 
 Pour le numéro d'enregistrement lui-même, voyez notre guide pour [déclarer sa location saisonnière à Avignon](/blog/declarer-location-saisonniere-avignon).
 

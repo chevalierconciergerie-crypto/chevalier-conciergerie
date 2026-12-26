@@ -2,6 +2,7 @@
 title: "Louer sur Airbnb à Avignon : gérer à distance"
 description: "Louer son appartement sur Airbnb à Avignon sans être sur place : les trois options qui marchent — conciergerie, sous-location, gestion mixte — comparées poste par poste."
 date: 2026-08-22
+updated: 2026-12-26
 category: Conciergerie
 image: /journal/louer-sur-airbnb-a-avignon.jpg
 author: Victor Chevalier
@@ -14,7 +15,7 @@ Louer sans être présent suppose de déléguer trois choses à un tiers local :
 
 À Avignon, un propriétaire absent délègue quatre points précis, pas un vague « la conciergerie s'occupe de tout ».
 
-- **La remise des clés** : boîte à clés sécurisée posée en accord avec le syndic (obligatoire dans certaines copropriétés du centre historique), ou remise en main propre par un agent local si le règlement de copropriété l'impose.
+- **La remise des clés** : [boîte à clés ou serrure connectée](/blog/boite-a-cles-serrure-connectee-airbnb), avec l'autorisation de l'assemblée générale si l'installation touche les parties communes, ou remise en main propre par un agent local si le règlement de copropriété l'impose.
 - **Les arrivées tardives** : un check-in encadré jusqu'à une heure limite convenue à l'avance avec le voyageur, avec un référent joignable localement en cas de retard ou de vol annulé.
 - **Les pannes et urgences nocturnes** : un interlocuteur qui peut se déplacer sur Avignon intra-muros, Villeneuve-lès-Avignon ou Les Angles dans un délai court, pas un centre d'appel national qui promet une intervention le lendemain.
 - **Le suivi entre deux séjours** : ménage, contrôle de l'état des lieux et remise en配 conformité avant l'arrivée suivante, vérifiés par quelqu'un qui connaît le bien.
