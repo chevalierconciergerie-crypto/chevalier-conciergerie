@@ -71,7 +71,7 @@ Pour le montant, comparez des logements de même taille, dans le même quartier 
 
 ## Quelles démarches régler avant la première réservation à Avignon ?
 
-Le numéro d'enregistrement est obligatoire dès le premier jour de location, même si vous ne louez que pendant le Festival. La [ville d'Avignon](https://www.avignon.fr/ma-ville/urbanisme/meuble-de-tourisme) l'exige depuis le 1er janvier 2026, pour une résidence principale comme pour une résidence secondaire. Notre guide pour [déclarer sa location saisonnière à Avignon](/blog/declarer-location-saisonniere-avignon) détaille la marche à suivre.
+Le numéro d'enregistrement est obligatoire dès le premier jour de location, même si vous ne louez que pendant le Festival. La [ville d'Avignon](https://www.avignon.fr/ma-ville/urbanisme/meuble-de-tourisme) l'exige depuis le 1er janvier 2026, pour une résidence principale comme pour une résidence secondaire. Notre guide pour [déclarer sa location saisonnière à Avignon](/blog/declarer-location-saisonniere-avignon) détaille la marche à suivre, et notre article sur [le numéro d'enregistrement](/blog/numero-enregistrement-meuble-tourisme) présente le téléservice national attendu début 2027.
 
 L'autorisation de changement d'usage dépend, elle, du nombre de jours loués dans l'année civile :
 

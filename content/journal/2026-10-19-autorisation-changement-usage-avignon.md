@@ -81,7 +81,7 @@ Si vous confiez votre logement en [conciergerie](/conciergerie), ce suivi admini
 
 L'autorisation ne dispense d'aucune autre obligation. Trois démarches se complètent :
 
-- **La déclaration soumise à enregistrement**, obligatoire pour tout meublé de tourisme à Avignon, y compris une résidence principale. Le numéro obtenu doit figurer sur toutes vos annonces.
+- **La déclaration soumise à enregistrement**, obligatoire pour tout meublé de tourisme à Avignon, y compris une résidence principale. Le numéro obtenu doit figurer sur toutes vos annonces ; il devra être renouvelé sur le futur service national, comme l'explique notre article sur [le numéro d'enregistrement d'un meublé de tourisme](/blog/numero-enregistrement-meuble-tourisme).
 - **La taxe de séjour**, collectée auprès du voyageur puis reversée à la collectivité. Ce n'est jamais un revenu, comme nous l'expliquons dans notre article sur [la taxe de séjour à Avignon](/blog/taxe-de-sejour-avignon).
 - **Le suivi des nuitées**, car la commune peut vous demander, jusqu'au 31 décembre de l'année suivante, le nombre de jours de location de l'année écoulée. Vous avez alors un mois pour répondre.
 

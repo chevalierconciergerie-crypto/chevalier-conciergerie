@@ -37,7 +37,7 @@ Trois points souvent mal compris :
 
 - Le numéro est attaché **au logement**, pas à vous. Un second bien nécessite une seconde déclaration.
 - Il doit être **visible sur l'annonce**, pas seulement détenu.
-- Les plateformes vérifient sa validité automatiquement. Un numéro absent ou erroné expose au retrait de l'annonce.
+- Les plateformes vérifient sa validité automatiquement. Un numéro absent ou erroné expose au retrait de l'annonce, et à une amende dont le montant est précisé dans notre article sur [le numéro d'enregistrement](/blog/numero-enregistrement-meuble-tourisme).
 
 La démarche se fait en ligne et ne coûte rien. Le seul vrai risque est de s'y prendre la veille d'une mise en ligne : comptez quelques jours de traitement.
 
