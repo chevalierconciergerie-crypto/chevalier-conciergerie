@@ -49,3 +49,4 @@ Format : `- slug | photo | page Unsplash | photographe | date`
 - airbnb-aix-en-provence-reglementation | photo-1653583835652-ff3b84809edf | https://unsplash.com/fr/photos/un-couple-de-personnes-qui-marchent-dans-une-rue-HMYkfA4y2yI | Sarah Le Guen | 2026-12-23
 - boite-a-cles-serrure-connectee-airbnb | photo-1687103534644-b25b37f70684 | https://unsplash.com/fr/photos/gros-plan-dune-poignee-de-porte-metallique-sur-une-porte-en-bois-G0OA4BmN6ZA | Jean-Baptiste D. | 2026-12-26
 - numero-enregistrement-meuble-tourisme | photo-1777738276021-7799baaede0c | https://unsplash.com/fr/photos/deux-numeros-de-maison-affichant-le-numero-32-L0vrCV4uXVM | iridial | 2026-12-28
+- prix-nuit-airbnb-avignon | photo-1707902665498-a202981fb5ac | https://unsplash.com/fr/photos/une-personne-assise-a-un-bureau-avec-une-calculatrice-et-un-cahier-LNnmSumlwO4 | Jakub Żerdzicki | 2026-12-30

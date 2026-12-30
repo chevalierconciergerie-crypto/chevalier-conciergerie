@@ -68,7 +68,7 @@ Divisez le montant que vous voulez recevoir par 0,814 si vous n'avez pas de num�
 
 Airbnb propose un [outil d'ajustement des prix](https://www.airbnb.fr/help/article/4095) qui corrige toutes les annonces en une fois, suppléments compris, sur les deux prochaines années. Il reste accessible pendant une durée limitée après le passage aux frais uniques. Si vous avez un co-hôte, sachez qu'il ne peut pas effectuer cet ajustement groupé à votre place.
 
-Cette formule donne le prix qui conserve votre versement, pas celui que le marché acceptera. Si votre logement devient plus cher que ses voisins, mieux vaut arbitrer date par date que d'appliquer la hausse partout.
+Cette formule donne le prix qui conserve votre versement, pas celui que le marché acceptera. Si votre logement devient plus cher que ses voisins, mieux vaut arbitrer date par date que d'appliquer la hausse partout : notre article sur [le prix d'une nuit à Avignon](/blog/prix-nuit-airbnb-avignon) donne une méthode mois par mois.
 
 ## Quel est l'effet sur les revenus à déclarer ?
 

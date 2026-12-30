@@ -67,7 +67,7 @@ Non, il vaut mieux partir d'un prix réfléchi dès maintenant et le relire apr�
 
 Certains voyageurs peuvent fixer leurs dates sans connaître le programme, parce qu'ils viennent chaque année ou qu'ils travaillent pendant le Festival. D'autres attendent de savoir quels spectacles ils verront. Garder ses nuits fermées jusqu'en avril revient à ne s'adresser qu'aux seconds.
 
-Pour le montant, comparez des logements de même taille, dans le même quartier et aux mêmes dates. Un prix de juillet ne dit rien du reste de l'année : notre méthode pour [calculer la rentabilité réelle d'une location courte durée](/blog/calculer-rentabilite-reelle-location-courte-duree) raisonne sur douze mois.
+Pour le montant, comparez des logements de même taille, dans le même quartier et aux mêmes dates, comme l'explique notre article sur [le prix d'une nuit Airbnb à Avignon](/blog/prix-nuit-airbnb-avignon). Un prix de juillet ne dit rien du reste de l'année : notre méthode pour [calculer la rentabilité réelle d'une location courte durée](/blog/calculer-rentabilite-reelle-location-courte-duree) raisonne sur douze mois.
 
 ## Quelles démarches régler avant la première réservation à Avignon ?
 
