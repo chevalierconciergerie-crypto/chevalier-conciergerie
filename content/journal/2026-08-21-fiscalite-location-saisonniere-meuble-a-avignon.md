@@ -2,7 +2,7 @@
 title: "Fiscalité LMNP Avignon : impôts réels pour non-pro"
 description: "LMNP à Avignon en 2026 : micro-BIC ou régime réel, abattements et impôts réellement payés par un propriétaire non professionnel. Le calcul complet, poste par poste."
 date: 2026-08-21
-updated: 2026-12-16
+updated: 2027-01-01
 category: Réglementation
 image: /journal/fiscalite-location-saisonniere-meuble-a-avignon.jpg
 author: Victor Chevalier
@@ -13,7 +13,7 @@ keywords: ["fiscalité location saisonnière meublé Avignon", "impôts proprié
 
 ## Micro-BIC ou régime réel : quel régime pour un meublé à Avignon ?
 
-Le régime micro-BIC applique un abattement forfaitaire sur vos revenus locatifs, tandis que le régime réel déduit vos charges réelles (travaux, intérêts d'emprunt, amortissement du bien). Le bon choix dépend de votre taux de charges réel et du classement de votre logement.
+Le régime micro-BIC applique un abattement forfaitaire sur vos revenus locatifs, tandis que le régime réel déduit vos charges réelles (travaux, intérêts d'emprunt, amortissement du bien). Cet amortissement est désormais plafonné à 1,5 % par an et 5 000 € par foyer fiscal pour un meublé de tourisme, comme l'explique notre article sur [la loi de finances 2027 et la location Airbnb](/blog/loi-finances-2027-airbnb). Le bon choix dépend de votre taux de charges réel et du classement de votre logement.
 
 En régime micro-BIC, deux taux d'abattement coexistent :
 - **30 %** pour un meublé de tourisme non classé, jusqu'à 15 000 € de recettes annuelles

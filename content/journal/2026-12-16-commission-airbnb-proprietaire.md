@@ -85,7 +85,7 @@ Voici la différence pour 100 nuits louées uniquement sur Airbnb, à versement 
 
 Le plafond du micro-BIC se rapproche également. Pour les revenus de 2026, il est de 15 000 € de recettes pour un meublé non classé et de 83 600 € pour un meublé classé. Avec la commission actuelle, 15 000 € de recettes sur Airbnb correspondent à 12 210 € de versements, contre 14 460 € avec les frais partagés.
 
-Au régime réel, la commission se déduit comme une charge : la hausse du prix et celle de la commission se compensent. Notre article sur [la fiscalité d'un meublé à Avignon](/blog/fiscalite-location-saisonniere-meuble-a-avignon) compare les deux régimes, et celui sur [le classement en meublé de tourisme](/blog/classement-meuble-de-tourisme) explique comment obtenir l'abattement de 50 %.
+Au régime réel, la commission se déduit comme une charge : la hausse du prix et celle de la commission se compensent. L'amortissement du logement, lui, est limité par [la loi de finances 2027](/blog/loi-finances-2027-airbnb). Notre article sur [la fiscalité d'un meublé à Avignon](/blog/fiscalite-location-saisonniere-meuble-a-avignon) compare les deux régimes, et celui sur [le classement en meublé de tourisme](/blog/classement-meuble-de-tourisme) explique comment obtenir l'abattement de 50 %.
 
 ## Que faut-il vérifier pour un logement à Avignon ?
 
